@@ -1,0 +1,1910 @@
+[
+ {
+  "id": "cell",
+  "title": {
+   "ar": "عالم الخلية",
+   "en": "The cell"
+  },
+  "sub": {
+   "ar": "العضيات وأشكال الخلايا",
+   "en": "Organelles and cell shapes"
+  },
+  "viewer": "cell:generic_cell",
+  "zoomFrom": "liver",
+  "src": [
+   "ap-3-1",
+   "ap-3-2",
+   "ap-3-3"
+  ],
+  "viewerChoices": [
+   {
+    "id": "cell:generic_cell",
+    "name": {
+     "ar": "خلية نموذجية",
+     "en": "Typical cell"
+    }
+   },
+   {
+    "id": "cell:neuron",
+    "name": {
+     "ar": "عصبية",
+     "en": "Neuron"
+    }
+   },
+   {
+    "id": "cell:muscle_fiber",
+    "name": {
+     "ar": "عضلية",
+     "en": "Muscle fibre"
+    }
+   },
+   {
+    "id": "cell:columnar_cell",
+    "name": {
+     "ar": "عمادية",
+     "en": "Columnar"
+    }
+   },
+   {
+    "id": "cell:squamous_cell",
+    "name": {
+     "ar": "حرشفية",
+     "en": "Squamous"
+    }
+   },
+   {
+    "id": "cell:hepatocyte",
+    "name": {
+     "ar": "كبدية",
+     "en": "Liver cell"
+    }
+   },
+   {
+    "id": "cell:oocyte",
+    "name": {
+     "ar": "بويضة",
+     "en": "Egg cell"
+    }
+   },
+   {
+    "id": "cell:sperm",
+    "name": {
+     "ar": "حيوان منوي",
+     "en": "Sperm"
+    }
+   },
+   {
+    "id": "blood",
+    "name": {
+     "ar": "خلايا الدم",
+     "en": "Blood cells"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "h": {
+     "ar": "يعني إيه خلية؟",
+     "en": "What is a cell?"
+    },
+    "t": {
+     "e": {
+      "ar": "الخلية هي أصغر وحدة حية. جسمك كله مبني من خلايا، زي ما البيت مبني من طوب.",
+      "en": "The cell is the smallest living unit. Your whole body is built from cells, like a house built from bricks."
+     },
+     "n": {
+      "ar": "الخلية هي **الوحدة التركيبية والوظيفية** لكل الكائنات الحية. جسم الإنسان فيه عدد هائل من الخلايا من أنواع كتير.\nأي خلية فيها 3 أجزاء أساسية:\n- **الغشاء البلازمي:** بيحدد الخلية ويتحكم في الداخل والخارج.\n- **السيتوبلازم:** السائل والعضيات اللي جوه.\n- **النواة:** فيها الـDNA (ماعدا خلايا قليلة زي كرات الدم الحمراء الناضجة).",
+      "en": "The cell is the **basic unit of structure and function** of all living things. The human body contains an enormous number of cells of many types.\nEvery cell has three main parts:\n- **Plasma membrane:** encloses the cell and controls what enters and leaves.\n- **Cytoplasm:** the fluid and organelles inside.\n- **Nucleus:** holds the DNA (except a few cells such as mature red blood cells)."
+     },
+     "h": {
+      "ar": "خلايا الإنسان **حقيقية النواة**: الـDNA محاط بغلاف نووي، وفيها عضيات محاطة بأغشية. ده بيفرقها عن البكتيريا (أولية النواة).\nكل الخلايا في الجسم فيها نفس الجينات تقريبًا، لكن كل نوع بيشغّل جينات مختلفة، فبيتخصص في شكل ووظيفة.",
+      "en": "Human cells are **eukaryotic**: DNA is enclosed by a nuclear envelope and there are membrane-bound organelles, unlike bacteria (prokaryotes).\nAlmost all body cells carry the same genes, but each type switches on different ones, so it specialises in shape and function."
+     },
+     "x": {
+      "ar": "نظرية الخلية: كل الكائنات مكوّنة من خلايا، والخلية أصغر وحدة للحياة، وكل خلية جاية من خلية قبلها بالانقسام.\nالتخصص (التمايز) بيحصل لما خلايا جذعية تشغّل مجموعة جينات معينة وتطفّي غيرها.",
+      "en": "Cell theory: all organisms are made of cells, the cell is the smallest unit of life, and every cell comes from a pre-existing cell by division.\nSpecialisation (differentiation) happens as stem cells switch on certain gene sets and silence others."
+     }
+    },
+    "parts": [
+     "cell",
+     "cell_membrane",
+     "cytoplasm",
+     "nucleus"
+    ]
+   },
+   {
+    "h": {
+     "ar": "العضيات: مصانع صغيرة جوه الخلية",
+     "en": "Organelles: tiny factories inside the cell"
+    },
+    "t": {
+     "e": {
+      "ar": "العضيات هي أجزاء صغيرة جوه الخلية، كل واحدة ليها شغلانة، زي أوض المصنع.",
+      "en": "Organelles are tiny parts inside the cell, each with a job, like rooms in a factory."
+     },
+     "n": {
+      "ar": "- **الميتوكوندريا:** بتنتج الطاقة (ATP) بالتنفس الخلوي.\n- **الريبوسومات:** بتصنع البروتين.\n- **الشبكة الإندوبلازمية الخشنة:** عليها ريبوسومات، بتصنع البروتينات وتنقلها.\n- **الشبكة الملساء:** بتصنع الدهون.\n- **جهاز جولجي:** بيعدّل البروتينات ويغلفها ويوزعها.\n- **الليسوسومات:** بتهضم الفضلات والأجزاء القديمة.\n- **الهيكل الخلوي:** بيدّي الخلية شكلها ويساعدها تتحرك.\n- **الجسم المركزي:** بيساعد في انقسام الخلية.",
+      "en": "- **Mitochondria:** make energy (ATP) by cellular respiration.\n- **Ribosomes:** make proteins.\n- **Rough ER:** studded with ribosomes, makes and transports proteins.\n- **Smooth ER:** makes lipids.\n- **Golgi apparatus:** modifies, packages and ships proteins.\n- **Lysosomes:** digest waste and worn-out parts.\n- **Cytoskeleton:** gives shape and helps movement.\n- **Centrosome:** helps cell division."
+     },
+     "h": {
+      "ar": "العضيات بتشتغل كخط إنتاج: الريبوسومات على الشبكة الخشنة بتصنع البروتين، يتنقل لجهاز جولجي في حويصلات، يتعدّل ويتغلف، وبعدين يطلع برّه الخلية أو يروح لعضية تانية زي الليسوسوم.\nالخلايا اللي بتحتاج طاقة كتير (زي العضلات) فيها ميتوكوندريا أكتر.",
+      "en": "Organelles work as an assembly line: ribosomes on rough ER make protein, it travels in vesicles to the Golgi, gets modified and packaged, then leaves the cell or goes to another organelle such as a lysosome.\nCells needing lots of energy (like muscle) have more mitochondria."
+     },
+     "x": {
+      "ar": "الميتوكوندريا ليها DNA خاص بيها وغشاءين، والداخلي مطوي (أعراف) عشان يزوّد المساحة لإنزيمات إنتاج الطاقة.\nالغشاء البلازمي طبقتين من الفوسفوليبيدات بينهم بروتينات (نموذج الفسيفساء المائع)، وبيسمح بمرور مواد بشكل اختياري.",
+      "en": "Mitochondria have their own DNA and two membranes; the inner one is folded (cristae) to increase area for energy-producing enzymes.\nThe plasma membrane is a phospholipid bilayer with embedded proteins (fluid mosaic model) and is selectively permeable."
+     }
+    },
+    "parts": [
+     "mitochondria",
+     "ribosome",
+     "rough_er",
+     "smooth_er",
+     "golgi",
+     "lysosome",
+     "cytoskeleton",
+     "centrosome"
+    ]
+   },
+   {
+    "h": {
+     "ar": "شكل الخلية على حسب مكانها",
+     "en": "Cell shape depends on location"
+    },
+    "t": {
+     "e": {
+      "ar": "كل خلية شكلها مناسب لشغلها: العصبية طويلة عشان توصّل رسايل، والحمرا مفلطحة عشان تشيل أكسجين.",
+      "en": "Each cell's shape fits its job: nerve cells are long to carry messages; red cells are flat discs to carry oxygen."
+     },
+     "n": {
+      "ar": "- **العصبية:** ليها فروع ومحور طويل لنقل الإشارات لمسافات بعيدة.\n- **العضلية الهيكلية:** طويلة وفيها أنوية كتير، بتنقبض.\n- **الحرشفية:** مسطحة ورفيعة، مناسبة للتبادل (زي الحويصلات الهوائية).\n- **العمادية:** طويلة، مناسبة للإفراز والامتصاص (زي الأمعاء).\n- **البويضة:** كبيرة ومستديرة ومليانة غذا.\n- **الحيوان المنوي:** صغير وليه ذيل بيعوم بيه.\n- **كرة الدم الحمراء:** قرص مقعر الوجهين ومرن.",
+      "en": "- **Neuron:** branches and a long axon to send signals far.\n- **Skeletal muscle fibre:** long with many nuclei, contracts.\n- **Squamous:** flat and thin, suited to exchange (alveoli).\n- **Columnar:** tall, suited to secretion and absorption (intestine).\n- **Egg:** large, round, full of nutrients.\n- **Sperm:** tiny with a swimming tail.\n- **Red blood cell:** flexible biconcave disc."
+     },
+     "h": {
+      "ar": "الشكل مرتبط بالمساحة السطحية: الخلية الرفيعة أو المطوية بيبقى سطحها كبير بالنسبة لحجمها، فالتبادل أسرع. الزغيبات في خلايا الأمعاء بتكبّر سطح الامتصاص جدًا.",
+      "en": "Shape relates to surface area: thin or folded cells have a large surface for their volume, so exchange is faster. Microvilli on intestinal cells greatly enlarge the absorbing surface."
+     },
+     "x": {
+      "ar": "الهيكل الخلوي (خيوط الأكتين والأنيبيبات الدقيقة والخيوط الوسطية) هو اللي بيحافظ على الشكل المتخصص، وبيحدد فين العضيات بتتحط جوه الخلية.",
+      "en": "The cytoskeleton (actin filaments, microtubules and intermediate filaments) maintains each specialised shape and positions organelles."
+     }
+    },
+    "parts": [
+     "neuron",
+     "muscle_fiber",
+     "squamous_cell",
+     "columnar_cell",
+     "oocyte",
+     "sperm",
+     "rbc"
+    ]
+   },
+   {
+    "h": {
+     "ar": "ليه كرة الدم الحمراء الناضجة مافيهاش نواة؟",
+     "en": "Why does a mature red blood cell have no nucleus?"
+    },
+    "t": {
+     "e": {
+      "ar": "كرة الدم الحمراء بتتخلص من نواتها وهي بتكبر، عشان تفضّي مكان للهيموجلوبين اللي بيشيل الأكسجين.",
+      "en": "A red blood cell gets rid of its nucleus as it matures, to make room for haemoglobin, which carries oxygen."
+     },
+     "n": {
+      "ar": "وهي بتتكوّن في نخاع العظم، كرة الدم الحمراء **بتطرد نواتها** ومعظم عضياتها.\n**الفايدة:**\n- مكان أكتر للهيموجلوبين (حوالي 300 مليون جزيء في كل خلية).\n- شكل قرص مقعر مرن بيعدّي في الشعيرات الضيقة.\n- مافيهاش ميتوكوندريا، فمش بتستهلك الأكسجين اللي شايلاه.\n**التمن:** ما تقدرش تنقسم ولا تصلّح نفسها، فبتعيش حوالي 120 يوم بس.",
+      "en": "While forming in bone marrow, a red cell **ejects its nucleus** and most organelles.\n**Benefits:**\n- More room for haemoglobin (about 300 million molecules per cell).\n- A flexible biconcave disc that squeezes through narrow capillaries.\n- No mitochondria, so it doesn't use up the oxygen it carries.\n**The cost:** it cannot divide or repair itself, so it lives only about 120 days."
+     },
+     "h": {
+      "ar": "لأنها مافيهاش ميتوكوندريا، كرة الدم الحمراء بتاخد طاقتها من تكسير الجلوكوز من غير أكسجين. الكرات القديمة بيتخلص منها الطحال والكبد، والحديد بيتعاد استخدامه.",
+      "en": "Lacking mitochondria, the red cell gets energy by breaking down glucose without oxygen. Old cells are removed by the spleen and liver, and the iron is recycled."
+     },
+     "x": {
+      "ar": "الكرة الحمراء الصغيرة لسه بتحتفظ ببقايا ريبوسومات لمدة قصيرة بعد ما تنزل الدم (اسمها الخلية الشبكية)، وعددها بيدل على نشاط نخاع العظم.",
+      "en": "Young red cells retain ribosome remnants for a short time after entering the blood (reticulocytes); their count reflects bone marrow activity."
+     }
+    },
+    "parts": [
+     "rbc",
+     "hemoglobin",
+     "bone_marrow"
+    ],
+    "src": [
+     "ap-18-3"
+    ],
+    "note": {
+     "ar": "خلايا تانية كمان بتفقد النواة لما تنضج، بس كرة الدم الحمراء هي أشهر مثال.",
+     "en": "Some other cells also lose their nucleus as they mature, but the red blood cell is the best-known example."
+    }
+   }
+  ]
+ },
+ {
+  "id": "tissues",
+  "title": {
+   "ar": "الأنسجة الأربعة",
+   "en": "The four tissue types"
+  },
+  "sub": {
+   "ar": "طلائي، ضام، عضلي، عصبي",
+   "en": "Epithelial, connective, muscle, nervous"
+  },
+  "viewer": "tissue:columnar",
+  "zoomFrom": "small_intestine",
+  "src": [
+   "ap-4-1",
+   "ap-4-2",
+   "ap-4-3",
+   "ap-4-4",
+   "ap-4-5"
+  ],
+  "viewerChoices": [
+   {
+    "id": "tissue:columnar",
+    "name": {
+     "ar": "طلائي عمادي",
+     "en": "Columnar epithelium"
+    }
+   },
+   {
+    "id": "tissue:stratified",
+    "name": {
+     "ar": "طلائي مصفّف",
+     "en": "Stratified epithelium"
+    }
+   },
+   {
+    "id": "tissue:connective",
+    "name": {
+     "ar": "ضام",
+     "en": "Connective"
+    }
+   },
+   {
+    "id": "tissue:bone",
+    "name": {
+     "ar": "عظم",
+     "en": "Bone"
+    }
+   },
+   {
+    "id": "tissue:blood",
+    "name": {
+     "ar": "دم",
+     "en": "Blood"
+    }
+   },
+   {
+    "id": "tissue:skeletal",
+    "name": {
+     "ar": "عضلي هيكلي",
+     "en": "Skeletal muscle"
+    }
+   },
+   {
+    "id": "tissue:cardiac",
+    "name": {
+     "ar": "عضلي قلبي",
+     "en": "Cardiac muscle"
+    }
+   },
+   {
+    "id": "tissue:smooth",
+    "name": {
+     "ar": "عضلي أملس",
+     "en": "Smooth muscle"
+    }
+   },
+   {
+    "id": "tissue:nervous",
+    "name": {
+     "ar": "عصبي",
+     "en": "Nervous"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "h": {
+     "ar": "يعني إيه نسيج؟",
+     "en": "What is a tissue?"
+    },
+    "t": {
+     "e": {
+      "ar": "النسيج مجموعة خلايا شبه بعض بتشتغل مع بعض في نفس الشغلانة.",
+      "en": "A tissue is a group of similar cells working together on the same job."
+     },
+     "n": {
+      "ar": "**النسيج** مجموعة خلايا متشابهة في الشكل والوظيفة، ومعاها المادة اللي بينها (المادة بين الخلوية).\nمستويات التنظيم في الجسم: خلية ← نسيج ← عضو ← جهاز ← كائن حي.\nفي جسم الإنسان **4 أنواع أساسية** من الأنسجة: الطلائي، والضام، والعضلي، والعصبي.",
+      "en": "A **tissue** is a group of cells similar in structure and function, plus the material between them (extracellular matrix).\nLevels of organisation: cell → tissue → organ → system → organism.\nThe human body has **four main tissue types**: epithelial, connective, muscle and nervous."
+     },
+     "h": {
+      "ar": "العضو بيتكون عادة من الأربع أنواع مع بعض: المعدة مثلًا فيها طلائي بيبطنها، وضام بيدعمها، وعضلي بيحركها، وعصبي بيتحكم فيها.",
+      "en": "An organ usually contains all four types: the stomach, for instance, has epithelium lining it, connective tissue supporting it, muscle moving it and nerves controlling it."
+     },
+     "x": {
+      "ar": "الأنسجة بتتكون في الجنين من 3 طبقات أولية: الخارجية (بتدي الجلد والجهاز العصبي)، والوسطى (العضلات والعظام والدم)، والداخلية (بطانة القناة الهضمية والتنفسية).",
+      "en": "Tissues arise in the embryo from three germ layers: ectoderm (skin and nervous system), mesoderm (muscle, bone, blood) and endoderm (lining of gut and airways)."
+     }
+    }
+   },
+   {
+    "h": {
+     "ar": "1) النسيج الطلائي",
+     "en": "1) Epithelial tissue"
+    },
+    "t": {
+     "e": {
+      "ar": "النسيج الطلائي زي الغلاف: بيغطي الجسم من برّه ويبطن الأعضاء من جوه.",
+      "en": "Epithelium is like a wrapping: it covers the body outside and lines organs inside."
+     },
+     "n": {
+      "ar": "خلاياه **متلاصقة جدًا** وفيه مادة بين خلوية قليلة، ومافيهوش أوعية دموية.\n**وظايفه:** الحماية، والامتصاص، والإفراز، والترشيح.\n**بيتسمى حسب:**\n- عدد الطبقات: **بسيط** (طبقة واحدة) أو **مصفّف** (طبقات).\n- شكل الخلية: **حرشفي** (مسطح)، **مكعب**، **عمادي** (طويل).\nأمثلة: الحرشفي البسيط في الحويصلات الهوائية، والعمادي في الأمعاء، والحرشفي المصفّف في الجلد.",
+      "en": "Its cells are **tightly packed** with little matrix, and it has no blood vessels.\n**Functions:** protection, absorption, secretion and filtration.\n**Named by:**\n- Layers: **simple** (one) or **stratified** (several).\n- Cell shape: **squamous** (flat), **cuboidal**, **columnar** (tall).\nExamples: simple squamous in alveoli, columnar in the intestine, stratified squamous in skin."
+     },
+     "h": {
+      "ar": "الطبقات بتناسب الوظيفة: البسيط رفيع فبيسهّل التبادل، والمصفّف سميك فبيحمي من الاحتكاك. فيه كمان **الانتقالي** في المثانة (بيتمدد)، و**العمادي الكاذب التصفّف** في المجاري التنفسية (شكله طبقات بس هو طبقة واحدة).\nالغدد أصلها نسيج طلائي.",
+      "en": "Layering fits function: simple is thin for easy exchange; stratified is thick for protection. There is also **transitional** epithelium in the bladder (stretches) and **pseudostratified columnar** in airways (looks layered but is one layer).\nGlands are made of epithelium."
+     },
+     "x": {
+      "ar": "النسيج الطلائي قاعد على **غشاء قاعدي** بيفصله عن النسيج الضام، وبيتغذى بالانتشار منه. خلاياه متربطة بوصلات محكمة بتمنع تسريب المواد بين الخلايا، وبيتجدد بسرعة.",
+      "en": "Epithelium rests on a **basement membrane** separating it from connective tissue, which feeds it by diffusion. Its cells are linked by tight junctions that block leakage between cells, and it renews quickly."
+     }
+    },
+    "parts": [
+     "epithelial_tissue",
+     "squamous_cell",
+     "cuboidal_cell",
+     "columnar_cell"
+    ]
+   },
+   {
+    "h": {
+     "ar": "2) النسيج الضام",
+     "en": "2) Connective tissue"
+    },
+    "t": {
+     "e": {
+      "ar": "النسيج الضام بيربط ويدعم أجزاء الجسم. العظم والدم والدهون كلهم أنسجة ضامة!",
+      "en": "Connective tissue links and supports body parts. Bone, blood and fat are all connective tissues!"
+     },
+     "n": {
+      "ar": "خلاياه **متباعدة** وبينها **مادة بين خلوية كتير** (ألياف + مادة أساسية).\n**وظايفه:** الربط، والدعم، والحماية، والتخزين، والنقل.\n**أنواعه:**\n- **المفكك والدهني:** تحت الجلد وحوالين الأعضاء.\n- **الكثيف:** الأوتار والأربطة.\n- **الغضروف.**\n- **العظم.**\n- **الدم:** نسيج ضام سايل مادته البلازما.",
+      "en": "Its cells are **spread apart** in **abundant matrix** (fibres + ground substance).\n**Functions:** binding, support, protection, storage and transport.\n**Types:**\n- **Loose and adipose:** under the skin and around organs.\n- **Dense:** tendons and ligaments.\n- **Cartilage.**\n- **Bone.**\n- **Blood:** fluid connective tissue whose matrix is plasma."
+     },
+     "h": {
+      "ar": "الألياف 3 أنواع: **كولاجين** (قوي)، و**مرنة** (بتتمط وترجع)، و**شبكية** (بتعمل هيكل رفيع زي اللي في الطحال والعقد الليمفاوية). المادة بين الخلوية هي اللي بتحدد خواص النسيج: سايلة في الدم، وجيلاتينية في الغضروف، وصلبة في العظم.",
+      "en": "Fibres are of three kinds: **collagen** (strong), **elastic** (stretch and recoil) and **reticular** (a fine framework, as in spleen and lymph nodes). The matrix determines tissue properties: fluid in blood, gel-like in cartilage, hard in bone."
+     },
+     "x": {
+      "ar": "الخلية الأساسية في الضام المفكك هي **الخلية الليفية** اللي بتفرز الألياف. معظم الأنسجة الضامة أصلها خلايا جنينية اسمها الميزنكيم، وفيه نسيج ضام (زي الغضروف) مافيهوش أوعية دموية تقريبًا.",
+      "en": "The main cell of loose connective tissue is the **fibroblast**, which secretes fibres. Most connective tissues come from embryonic mesenchyme, and some (cartilage) are nearly avascular."
+     }
+    },
+    "parts": [
+     "connective_tissue",
+     "adipocyte",
+     "compact_bone",
+     "cartilage",
+     "blood"
+    ]
+   },
+   {
+    "h": {
+     "ar": "3) النسيج العضلي",
+     "en": "3) Muscle tissue"
+    },
+    "t": {
+     "e": {
+      "ar": "النسيج العضلي بينقبض عشان يحرك. فيه 3 أنواع: عضلات الجسم، وعضلة القلب، والعضلات الملساء.",
+      "en": "Muscle tissue contracts to move things. There are three kinds: body muscle, heart muscle and smooth muscle."
+     },
+     "n": {
+      "ar": "خلاياه بتقدر **تنقبض**.\n- **الهيكلي:** متصل بالعظام، مخطط، إرادي، خلاياه طويلة بأنوية كتير.\n- **القلبي:** في القلب بس، مخطط، لا إرادي، خلاياه متفرعة بنواة واحدة (أحيانًا اتنين) ومتصلة بأقراص بينية.\n- **الأملس:** في جدران الأعضاء المجوفة والأوعية، مش مخطط، لا إرادي، خلاياه مغزلية بنواة واحدة.",
+      "en": "Its cells can **contract**.\n- **Skeletal:** attached to bones, striated, voluntary, long multinucleated cells.\n- **Cardiac:** only in the heart, striated, involuntary, branched cells with one (sometimes two) nuclei joined by intercalated discs.\n- **Smooth:** in hollow organ and vessel walls, non-striated, involuntary, spindle-shaped cells with one nucleus."
+     },
+     "h": {
+      "ar": "التخطيط بيجي من ترتيب خيوط الأكتين والميوسين في ساركوميرات منتظمة. العضلات الملساء فيها نفس الخيوط بس مش مترتبة، فما بتبانش مخططة.",
+      "en": "Striations come from actin and myosin arranged in regular sarcomeres. Smooth muscle has the same filaments but not in rows, so it does not look striped."
+     },
+     "x": {
+      "ar": "الأقراص البينية في عضلة القلب فيها وصلات فجوية بتسمح للإشارة الكهربائية تعدّي بسرعة من خلية للتانية، فالقلب كله بينقبض كوحدة واحدة.",
+      "en": "Intercalated discs contain gap junctions that let electrical signals pass quickly between cells, so the heart contracts as one unit."
+     }
+    },
+    "parts": [
+     "skeletal_muscle_tissue",
+     "cardiac_muscle_tissue",
+     "smooth_muscle_tissue",
+     "muscle_fiber",
+     "cardiomyocyte",
+     "smooth_muscle_cell"
+    ],
+    "table": {
+     "ar": [
+      [
+       "",
+       "هيكلي",
+       "قلبي",
+       "أملس"
+      ],
+      [
+       "التخطيط",
+       "مخطط",
+       "مخطط",
+       "غير مخطط"
+      ],
+      [
+       "التحكم",
+       "إرادي",
+       "لا إرادي",
+       "لا إرادي"
+      ],
+      [
+       "الأنوية",
+       "كتير",
+       "واحدة أو اتنين",
+       "واحدة"
+      ],
+      [
+       "المكان",
+       "مربوط بالعظام",
+       "القلب",
+       "جدران الأعضاء المجوفة"
+      ]
+     ],
+     "en": [
+      [
+       "",
+       "Skeletal",
+       "Cardiac",
+       "Smooth"
+      ],
+      [
+       "Striations",
+       "Yes",
+       "Yes",
+       "No"
+      ],
+      [
+       "Control",
+       "Voluntary",
+       "Involuntary",
+       "Involuntary"
+      ],
+      [
+       "Nuclei",
+       "Many",
+       "One or two",
+       "One"
+      ],
+      [
+       "Location",
+       "Attached to bones",
+       "Heart",
+       "Hollow organ walls"
+      ]
+     ]
+    }
+   },
+   {
+    "h": {
+     "ar": "4) النسيج العصبي",
+     "en": "4) Nervous tissue"
+    },
+    "t": {
+     "e": {
+      "ar": "النسيج العصبي بينقل رسايل كهربائية بسرعة بين أجزاء الجسم.",
+      "en": "Nervous tissue carries fast electrical messages between body parts."
+     },
+     "n": {
+      "ar": "موجود في المخ والحبل الشوكي والأعصاب.\nفيه نوعين خلايا:\n- **العصبونات:** بتستقبل وتنقل الإشارات (جسم خلية + زوائد شجيرية + محور).\n- **الخلايا الدبقية:** بتدعم وتغذي وتحمي العصبونات وبتعمل الميلين.",
+      "en": "Found in the brain, spinal cord and nerves.\nTwo cell types:\n- **Neurons:** receive and transmit signals (cell body + dendrites + axon).\n- **Glial cells:** support, nourish and protect neurons and form myelin."
+     },
+     "h": {
+      "ar": "الميلين غلاف دهني حوالين المحور بيسرّع الإشارة جدًا، لأن الإشارة بتنط بين الفراغات الصغيرة اللي ما بين أجزاء الغلاف.",
+      "en": "Myelin is a fatty sheath around the axon that greatly speeds the signal, which jumps between small gaps in the sheath."
+     },
+     "x": {
+      "ar": "العصبونات بتتواصل عند **التشابكات العصبية**: الإشارة الكهربائية بتخلي نهاية المحور تفرز نواقل كيميائية بتعدّي الفراغ وترتبط بمستقبلات على الخلية التالية.",
+      "en": "Neurons communicate at **synapses**: the electrical signal makes the axon terminal release chemical neurotransmitters that cross the gap and bind receptors on the next cell."
+     }
+    },
+    "parts": [
+     "nervous_tissue",
+     "neuron",
+     "dendrite",
+     "axon",
+     "myelin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "genetics",
+  "title": {
+   "ar": "الوراثة والـDNA",
+   "en": "Genetics & DNA"
+  },
+  "sub": {
+   "ar": "من النواة لحد الذرّة",
+   "en": "From the nucleus to the atom"
+  },
+  "viewer": "nucleus",
+  "zoomFrom": "liver",
+  "src": [
+   "mp-chromosome",
+   "mp-dna",
+   "mp-gene",
+   "ap-3-3"
+  ],
+  "viewerChoices": [
+   {
+    "id": "nucleus",
+    "name": {
+     "ar": "النواة",
+     "en": "Nucleus"
+    }
+   },
+   {
+    "id": "chromosome",
+    "name": {
+     "ar": "كروموسوم",
+     "en": "Chromosome"
+    }
+   },
+   {
+    "id": "dna",
+    "name": {
+     "ar": "DNA",
+     "en": "DNA"
+    }
+   },
+   {
+    "id": "gene",
+    "name": {
+     "ar": "جين",
+     "en": "Gene"
+    }
+   },
+   {
+    "id": "nucleotide",
+    "name": {
+     "ar": "نيوكليوتيدة",
+     "en": "Nucleotide"
+    }
+   },
+   {
+    "id": "parts",
+    "name": {
+     "ar": "مكوّناتها",
+     "en": "Its parts"
+    }
+   },
+   {
+    "id": "atoms",
+    "name": {
+     "ar": "الذرّات",
+     "en": "Atoms"
+    }
+   }
+  ],
+  "sections": [
+   {
+    "h": {
+     "ar": "النواة: مركز التحكم",
+     "en": "The nucleus: control centre"
+    },
+    "t": {
+     "e": {
+      "ar": "النواة هي 'المخ' الصغير بتاع الخلية، وجواها الـDNA اللي فيه كل التعليمات.",
+      "en": "The nucleus is the cell's little 'brain', holding the DNA with all the instructions."
+     },
+     "n": {
+      "ar": "النواة محاطة بـ**غلاف نووي** من غشاءين فيه **ثقوب** بتسمح بمرور مواد زي الـRNA.\nجواها:\n- **الكروماتين:** DNA ملفوف على بروتينات.\n- **النوية:** بتصنع مكونات الريبوسومات.\nخلايا الجسم فيها **46 كروموسوم** = **23 زوج**، زوج جه من الأم وزوج من الأب.",
+      "en": "The nucleus is enclosed by a double-membrane **nuclear envelope** with **pores** that let substances like RNA pass.\nInside:\n- **Chromatin:** DNA wound on proteins.\n- **Nucleolus:** makes ribosome components.\nBody cells have **46 chromosomes** = **23 pairs**, one of each pair from the mother and one from the father."
+     },
+     "h": {
+      "ar": "من الـ23 زوج، فيه 22 زوج **جسمي** وزوج واحد **جنسي**: XX في الأنثى وXY في الذكر. الخلايا الجنسية (البويضة والحيوان المنوي) فيها 23 كروموسوم بس (نسخة واحدة من كل زوج).",
+      "en": "Of the 23 pairs, 22 are **autosomes** and one pair is the **sex chromosomes**: XX in females and XY in males. Gametes (egg and sperm) carry just 23 chromosomes (one of each pair)."
+     },
+     "x": {
+      "ar": "ترتيب كروموسومات الخلية بالحجم والشكل اسمه **الطراز الكروموسومي (Karyotype)**، وبيُستخدم لاكتشاف لو فيه كروموسوم زيادة أو ناقص.",
+      "en": "Arranging a cell's chromosomes by size and shape gives a **karyotype**, used to detect an extra or missing chromosome."
+     }
+    },
+    "parts": [
+     "nucleus",
+     "nuclear_envelope",
+     "nuclear_pore",
+     "nucleolus"
+    ],
+    "src": [
+     "mp-chromosome",
+     "gg-chromosome",
+     "ap-3-3"
+    ]
+   },
+   {
+    "h": {
+     "ar": "الكروموسوم",
+     "en": "The chromosome"
+    },
+    "t": {
+     "e": {
+      "ar": "الكروموسوم هو DNA ملفوف ومكبوس كويس زي خيط على بكرة.",
+      "en": "A chromosome is DNA wound up tightly, like thread on a spool."
+     },
+     "n": {
+      "ar": "الـDNA طويل جدًا، فبيتلف حوالين بروتينات اسمها **الهستونات** وبعدين يتكبس أكتر لحد ما يبقى كروموسوم.\nقبل الانقسام، كل كروموسوم بيتنسخ، فيبقى شكله زي حرف X: **كروماتيدين شقيقين** متماسكين عند **السنترومير**.",
+      "en": "DNA is extremely long, so it winds around proteins called **histones** and then coils further into a chromosome.\nBefore division each chromosome is copied, giving an X shape: two **sister chromatids** held together at the **centromere**."
+     },
+     "h": {
+      "ar": "وحدة اللف الأساسية اسمها **النيوكليوسوم**: الـDNA ملفوف حوالين 8 هستونات. النيوكليوسومات شكلها زي الخرز على خيط، وبعدين بتلتف على بعض أكتر.\nالكروماتيدين الشقيقين نسخ متطابقة.",
+      "en": "The basic packing unit is the **nucleosome**: DNA wrapped around 8 histones. Nucleosomes look like beads on a string, then coil further.\nSister chromatids are identical copies."
+     },
+     "x": {
+      "ar": "السنترومير هو المكان اللي بتتمسك فيه خيوط المغزل وقت الانقسام عن طريق بروتينات (الكينيتوكور)، عشان تشد الكروماتيدات للقطبين. أطراف الكروموسوم (التيلوميرات) بتحمي نهاياته.",
+      "en": "The centromere is where spindle fibres attach via proteins (the kinetochore) to pull chromatids to the poles during division. The chromosome ends (telomeres) protect it."
+     }
+    },
+    "parts": [
+     "chromosome",
+     "histone",
+     "chromatid",
+     "centromere"
+    ],
+    "src": [
+     "gg-histone",
+     "gg-centromere",
+     "gg-chromosome"
+    ]
+   },
+   {
+    "h": {
+     "ar": "الـDNA والقواعد المتكاملة",
+     "en": "DNA and base pairing"
+    },
+    "t": {
+     "e": {
+      "ar": "الـDNA شكله زي سلم ملفوف. درجاته أزواج من الحروف: A مع T، وC مع G.",
+      "en": "DNA looks like a twisted ladder. Its rungs are letter pairs: A with T, and C with G."
+     },
+     "n": {
+      "ar": "الـDNA **حلزون مزدوج**: شريطين ملفوفين حوالين بعض.\n- **جانبي السلم:** سكر وفوسفات بالتبادل.\n- **الدرجات:** قواعد نيتروجينية متقابلة.\nالقواعد 4: **A** (أدينين)، **T** (ثايمين)، **C** (سيتوزين)، **G** (جوانين).\n**قاعدة التكامل:** A دايمًا قصاد T، وC دايمًا قصاد G.",
+      "en": "DNA is a **double helix**: two strands twisted around each other.\n- **Ladder sides:** alternating sugar and phosphate.\n- **Rungs:** paired nitrogenous bases.\nThe four bases are **A** (adenine), **T** (thymine), **C** (cytosine) and **G** (guanine).\n**Pairing rule:** A always pairs with T, and C always with G."
+     },
+     "h": {
+      "ar": "القواعد مربوطة ببعض بـ**روابط هيدروجينية**: زوج A–T بينه رابطتين، وزوج C–G بينه تلاتة. الروابط دي ضعيفة نسبيًا، فالشريطين يقدروا ينفصلوا وقت النسخ.\nبسبب التكامل، لو عرفت ترتيب شريط تقدر تعرف التاني.",
+      "en": "Bases are held by **hydrogen bonds**: A–T has two and C–G has three. These are relatively weak, so the strands can separate for copying.\nBecause of pairing, knowing one strand tells you the other."
+     },
+     "x": {
+      "ar": "الشريطين **متعاكسين في الاتجاه**. نسخ الـDNA **شبه محافظ**: كل DNA جديد فيه شريط قديم وشريط جديد. A وG قواعد كبيرة (بيورينات) وC وT صغيرة (بيريميدينات)، فكل زوج فيه واحدة كبيرة وواحدة صغيرة، فعرض الحلزون ثابت.",
+      "en": "The strands run in **opposite directions**. DNA replication is **semi-conservative**: each new DNA has one old and one new strand. A and G are larger (purines), C and T smaller (pyrimidines), so each pair has one large and one small base and the helix width stays constant."
+     }
+    },
+    "parts": [
+     "dna",
+     "base_A",
+     "base_T",
+     "base_C",
+     "base_G",
+     "hydrogen_bond"
+    ],
+    "src": [
+     "mp-dna",
+     "gg-dh",
+     "bio-14-2"
+    ]
+   },
+   {
+    "h": {
+     "ar": "الجين وتصنيع البروتين",
+     "en": "Genes and protein synthesis"
+    },
+    "t": {
+     "e": {
+      "ar": "الجين جزء من الـDNA فيه وصفة لعمل بروتين معين. البروتينات هي اللي بتبني جسمك وتشغّله.",
+      "en": "A gene is a piece of DNA holding the recipe for a certain protein. Proteins build and run your body."
+     },
+     "n": {
+      "ar": "**الجين** جزء من الـDNA بيحمل تعليمات تصنيع بروتين معين. عند الإنسان تقريبًا 20,000 جين.\nتصنيع البروتين خطوتين:\n1) **النسخ** (في النواة): بيتعمل نسخة من الجين على هيئة **mRNA**.\n2) **الترجمة** (في الريبوسوم): الريبوسوم بيقرا الـmRNA كل **3 حروف (كودون)** ويضيف **حمض أميني** مناسب، لحد ما تتكوّن سلسلة البروتين.",
+      "en": "A **gene** is a stretch of DNA with instructions for making a particular protein. Humans have roughly 20,000 genes.\nProtein synthesis has two steps:\n1) **Transcription** (in the nucleus): a copy of the gene is made as **mRNA**.\n2) **Translation** (at the ribosome): the ribosome reads the mRNA **three letters (a codon)** at a time, adding the matching **amino acid** until the protein chain is complete."
+     },
+     "h": {
+      "ar": "الـRNA يختلف عن الـDNA: شريط واحد، والسكر فيه ريبوز، وفيه **U** (يوراسيل) بدل T.\nفيه 64 كودون: معظمها بيحدد أحماض أمينية، وفيه كودون بداية وكودونات نهاية. الـtRNA هو اللي بيجيب الأحماض الأمينية للريبوسوم.",
+      "en": "RNA differs from DNA: single-stranded, ribose sugar, and **U** (uracil) instead of T.\nThere are 64 codons: most specify amino acids, plus a start codon and stop codons. tRNA brings amino acids to the ribosome."
+     },
+     "x": {
+      "ar": "الكود الوراثي **متكرر**: أكتر من كودون ممكن يحدد نفس الحمض الأميني (20 حمض و64 كودون). في الخلايا حقيقية النواة، الـmRNA بيتعدّل قبل ما يخرج من النواة: بيتشال منه أجزاء (الإنترونات) وتتوصل الأجزاء اللي بتتترجم (الإكسونات).\nتقديرات عدد الجينات بتختلف حسب المصدر وطريقة العد.",
+      "en": "The genetic code is **redundant**: several codons can specify the same amino acid (20 amino acids, 64 codons). In eukaryotes mRNA is processed before leaving the nucleus: introns are removed and exons joined.\nEstimates of gene number vary by source and counting method."
+     }
+    },
+    "parts": [
+     "gene",
+     "mrna",
+     "ribosome",
+     "protein"
+    ],
+    "src": [
+     "mp-gene",
+     "mp-protein",
+     "gg-gene",
+     "gg-rna",
+     "ap-3-4"
+    ],
+    "note": {
+     "ar": "عدد الجينات: OpenStax بيقول تقريبًا 22,000، وMedlinePlus بيقول بين 20,000 و25,000. الاختلاف سببه إن العلما لسه بيحددوا إيه اللي يتحسب جين، فبنقول 'حوالي 20,000'.",
+     "en": "Gene count: OpenStax says almost 22,000; MedlinePlus says 20,000–25,000. The difference comes from how scientists define and count genes, so we say 'about 20,000'."
+    }
+   },
+   {
+    "h": {
+     "ar": "الوراثة: إزاي الصفات بتتنقل؟",
+     "en": "Heredity: how traits are passed on"
+    },
+    "t": {
+     "e": {
+      "ar": "إنت واخد نص جيناتك من مامتك ونصها من باباك، عشان كده شبههم بس مش نسخة منهم.",
+      "en": "You get half your genes from your mother and half from your father, so you resemble them but aren't a copy."
+     },
+     "n": {
+      "ar": "كل جين ليه **نسختين (أليلين)**: واحدة من الأم وواحدة من الأب.\n- الأليل **السائد** بيظهر أثره حتى لو موجود نسخة واحدة.\n- الأليل **المتنحي** بيظهر بس لو النسختين متنحيين.\nالشكل الظاهر اسمه **الطراز المظهري**، والجينات نفسها اسمها **الطراز الجيني**.",
+      "en": "Each gene has **two copies (alleles)**: one from each parent.\n- A **dominant** allele shows its effect even with one copy.\n- A **recessive** allele shows only when both copies are recessive.\nThe visible trait is the **phenotype**; the genes themselves are the **genotype**."
+     },
+     "h": {
+      "ar": "الانقسام الميوزي بيخلط الجينات بطريقتين: **العبور** (تبادل أجزاء بين الكروموسومات المتماثلة) و**التوزيع الحر** للكروموسومات، فكل خلية جنسية فريدة. ده سبب إن الإخوات مختلفين.",
+      "en": "Meiosis shuffles genes in two ways: **crossing over** (swapping segments between homologous chromosomes) and **independent assortment**, so every gamete is unique. That is why siblings differ."
+     },
+     "x": {
+      "ar": "صفات كتير **متعددة الجينات** (زي الطول ولون الجلد) وبتتأثر بالبيئة كمان، فمش دايمًا سائد ومتنحي بسيط. **الطفرة** تغيير في تسلسل الـDNA؛ ممكن ما تأثرش، أو تأثر على البروتين.",
+      "en": "Many traits are **polygenic** (height, skin colour) and affected by environment, so they are not simple dominant/recessive. A **mutation** is a change in DNA sequence; it may have no effect or alter a protein."
+     }
+    },
+    "parts": [
+     "chromosome",
+     "gene"
+    ],
+    "src": [
+     "mp-gene",
+     "bio-11-1",
+     "mp-celldiv"
+    ]
+   },
+   {
+    "h": {
+     "ar": "النيوكليوتيدة والذرّات",
+     "en": "The nucleotide and its atoms"
+    },
+    "t": {
+     "e": {
+      "ar": "الـDNA مبني من وحدات صغيرة اسمها نيوكليوتيدات، وكل واحدة مكوّنة من ذرّات C وH وO وN وP.",
+      "en": "DNA is built from small units called nucleotides, each made of C, H, O, N and P atoms."
+     },
+     "n": {
+      "ar": "**النيوكليوتيدة** هي وحدة بناء الـDNA، ومكوّنة من 3 أجزاء:\n- **مجموعة فوسفات.**\n- **سكر خماسي** (ديوكسي ريبوز في الـDNA).\n- **قاعدة نيتروجينية** (A أو T أو C أو G).\nوكلها مبنية من 5 عناصر: **الكربون C**، و**الهيدروجين H**، و**الأكسجين O**، و**النيتروجين N**، و**الفوسفور P**.",
+      "en": "The **nucleotide** is DNA's building block, with three parts:\n- **A phosphate group.**\n- **A five-carbon sugar** (deoxyribose in DNA).\n- **A nitrogenous base** (A, T, C or G).\nAll of it is built from five elements: **carbon C**, **hydrogen H**, **oxygen O**, **nitrogen N** and **phosphorus P**."
+     },
+     "h": {
+      "ar": "النيوكليوتيدات بتتربط ببعض **بروابط تساهمية** بين فوسفات واحدة وسكر اللي بعدها، فبيتكوّن العمود الفقري (سكر-فوسفات-سكر...). القواعد بتطلع من السكر لجوه.\nالفوسفور موجود بس في الفوسفات، والنيتروجين أغلبه في القواعد.",
+      "en": "Nucleotides join by **covalent bonds** between one nucleotide's phosphate and the next one's sugar, forming the sugar–phosphate backbone. Bases point inward from the sugars.\nPhosphorus is found only in the phosphate; nitrogen is mainly in the bases."
+     },
+     "x": {
+      "ar": "الروابط التساهمية في العمود الفقري قوية (مشاركة إلكترونات)، والروابط الهيدروجينية بين القواعد ضعيفة. التوليفة دي بتخلي الـDNA ثابت ومع ذلك يقدر يتفتح للنسخ.\nالنموذج اللي في التطبيق للذرّات تخطيطي مبسّط، بألوان متعارف عليها (C رمادي، O أحمر، N أزرق، P برتقالي، H أبيض).",
+      "en": "Backbone covalent bonds (shared electrons) are strong; hydrogen bonds between bases are weak. This combination makes DNA stable yet able to unzip for copying.\nThe atom model in the app is a simplified schematic with conventional colours (C grey, O red, N blue, P orange, H white)."
+     }
+    },
+    "parts": [
+     "nucleotide",
+     "phosphate",
+     "deoxyribose",
+     "nitrogenous_base",
+     "covalent_bond",
+     "atom_C",
+     "atom_H",
+     "atom_O",
+     "atom_N",
+     "atom_P"
+    ],
+    "src": [
+     "gg-nucleotide",
+     "bio-14-2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "division",
+  "title": {
+   "ar": "انقسام الخلية",
+   "en": "Cell division"
+  },
+  "sub": {
+   "ar": "الانقسام المتساوي والميوزي",
+   "en": "Mitosis and meiosis"
+  },
+  "src": [
+   "mp-celldiv",
+   "gg-mitosis",
+   "gg-meiosis",
+   "ap-3-5"
+  ],
+  "mitosis": [
+   {
+    "n": {
+     "ar": "الطور البيني",
+     "en": "Interphase"
+    },
+    "t": {
+     "e": {
+      "ar": "الخلية بتكبر وبتنسخ الـDNA بتاعها استعدادًا للانقسام.",
+      "en": "The cell grows and copies its DNA to get ready."
+     },
+     "n": {
+      "ar": "الخلية بتكبر وبتعمل نسخة من كل الـDNA. الكروموسومات لسه مفرودة (كروماتين) فمش باينة.",
+      "en": "The cell grows and copies all its DNA. Chromosomes are still loose chromatin, so they aren't visible."
+     },
+     "h": {
+      "ar": "الطور البيني أطول جزء في حياة الخلية، وفيه 3 مراحل: نمو، ثم نسخ الـDNA، ثم نمو وتحضير.",
+      "en": "Interphase is the longest part of a cell's life, with three phases: growth, DNA copying, then more growth and preparation."
+     },
+     "x": {
+      "ar": "الخلية بتراجع عند نقاط تفتيش إن الـDNA اتنسخ صح ومافيهوش ضرر قبل ما تدخل الانقسام.",
+      "en": "Checkpoints confirm DNA was copied correctly and is undamaged before the cell enters division."
+     }
+    }
+   },
+   {
+    "n": {
+     "ar": "الطور التمهيدي",
+     "en": "Prophase"
+    },
+    "t": {
+     "e": {
+      "ar": "الكروموسومات بتتكبس وتبان.",
+      "en": "Chromosomes coil up and become visible."
+     },
+     "n": {
+      "ar": "الكروموسومات بتتكثف وتبان، كل واحد فيه كروماتيدين. الغلاف النووي بيختفي وخيوط المغزل بتبدأ تتكون.",
+      "en": "Chromosomes condense and become visible, each with two chromatids. The nuclear envelope breaks down and the spindle starts to form."
+     },
+     "h": {
+      "ar": "الجسمين المركزيين بيتحركوا للقطبين وبيطلع منهم خيوط المغزل (أنيبيبات دقيقة).",
+      "en": "The two centrosomes move to the poles and spindle fibres (microtubules) grow from them."
+     },
+     "x": {
+      "ar": "خيوط المغزل بتتمسك في الكينيتوكور عند السنترومير.",
+      "en": "Spindle fibres attach at kinetochores on the centromeres."
+     }
+    }
+   },
+   {
+    "n": {
+     "ar": "الطور الاستوائي",
+     "en": "Metaphase"
+    },
+    "t": {
+     "e": {
+      "ar": "الكروموسومات بتقف في صف في نص الخلية.",
+      "en": "Chromosomes line up in the middle."
+     },
+     "n": {
+      "ar": "الكروموسومات بتصطف في **خط الاستواء** (نص الخلية)، وخيوط المغزل متمسكة في سنترومير كل واحد.",
+      "en": "Chromosomes line up along the **equator** (middle) of the cell, with spindle fibres attached to each centromere."
+     },
+     "h": {
+      "ar": "ده أوضح وقت تشوف فيه الكروموسومات، وعشان كده بيستخدموه في عمل الطراز الكروموسومي.",
+      "en": "This is when chromosomes are clearest, so it's used to make karyotypes."
+     },
+     "x": {
+      "ar": "الخلية ما بتكملش لحد ما تتأكد إن كل كروموسوم متمسك صح من الناحيتين.",
+      "en": "The cell waits until every chromosome is properly attached from both sides."
+     }
+    }
+   },
+   {
+    "n": {
+     "ar": "الطور الانفصالي",
+     "en": "Anaphase"
+    },
+    "t": {
+     "e": {
+      "ar": "كل كروموسوم بيتقسم نصين، وكل نص بيروح ناحية.",
+      "en": "Each chromosome splits and the halves move apart."
+     },
+     "n": {
+      "ar": "السنترومير بينفصل، والكروماتيدين الشقيقين بيتشدّوا لقطبين متعاكسين. كل كروماتيدة بقت كروموسوم مستقل.",
+      "en": "Centromeres split and sister chromatids are pulled to opposite poles. Each chromatid is now its own chromosome."
+     },
+     "h": {
+      "ar": "خيوط المغزل بتقصر فتشد الكروموسومات، والخلية نفسها بتطول.",
+      "en": "Spindle fibres shorten to pull the chromosomes, and the cell elongates."
+     },
+     "x": {
+      "ar": "لو الكروماتيدات ما انفصلتش صح، الخلايا الناتجة ممكن يبقى فيها عدد كروموسومات غلط.",
+      "en": "If chromatids fail to separate properly, daughter cells may get the wrong chromosome number."
+     }
+    }
+   },
+   {
+    "n": {
+     "ar": "الطور النهائي",
+     "en": "Telophase"
+    },
+    "t": {
+     "e": {
+      "ar": "بيتكوّن نواتين جداد.",
+      "en": "Two new nuclei form."
+     },
+     "n": {
+      "ar": "عند كل قطب بيتكوّن غلاف نووي جديد، والكروموسومات بترجع تتفرد.",
+      "en": "A new nuclear envelope forms at each pole and the chromosomes uncoil."
+     },
+     "h": {
+      "ar": "المغزل بيختفي والنوية بترجع تظهر في كل نواة.",
+      "en": "The spindle disappears and a nucleolus reappears in each nucleus."
+     },
+     "x": {
+      "ar": "كل نواة فيها نفس العدد والنوع من الكروموسومات زي الخلية الأصلية.",
+      "en": "Each nucleus has the same number and type of chromosomes as the original cell."
+     }
+    }
+   },
+   {
+    "n": {
+     "ar": "انقسام السيتوبلازم",
+     "en": "Cytokinesis"
+    },
+    "t": {
+     "e": {
+      "ar": "الخلية بتتقسم لخليتين شبه بعض بالظبط.",
+      "en": "The cell splits into two identical cells."
+     },
+     "n": {
+      "ar": "السيتوبلازم بيتقسم والخلية بتتخنق من النص، فتطلع **خليتين متطابقتين**، كل واحدة فيها 46 كروموسوم.",
+      "en": "The cytoplasm divides and the cell pinches in the middle, giving **two identical cells**, each with 46 chromosomes."
+     },
+     "h": {
+      "ar": "في خلايا الحيوان حلقة من خيوط الأكتين بتنقبض وتعمل 'تخنيقة' (أخدود الانقسام).",
+      "en": "In animal cells a ring of actin filaments contracts to form a cleavage furrow."
+     },
+     "x": {
+      "ar": "الانقسام المتساوي مسؤول عن النمو وتعويض الخلايا التالفة والتئام الجروح.",
+      "en": "Mitosis drives growth, replacement of damaged cells and wound healing."
+     }
+    }
+   }
+  ],
+  "meiosis": [
+   {
+    "n": {
+     "ar": "الطور البيني",
+     "en": "Interphase"
+    },
+    "t": {
+     "e": {
+      "ar": "الخلية بتنسخ الـDNA مرة واحدة.",
+      "en": "The cell copies its DNA once."
+     },
+     "n": {
+      "ar": "زي الانقسام المتساوي، الـDNA بيتنسخ مرة واحدة بس قبل الانقسامين.",
+      "en": "As in mitosis, DNA is copied once, before both divisions."
+     },
+     "h": {
+      "ar": "الانقسام الميوزي بيحصل بس في الخلايا اللي هتكوّن البويضات والحيوانات المنوية.",
+      "en": "Meiosis happens only in cells that will form eggs and sperm."
+     },
+     "x": {
+      "ar": "نسخة واحدة يليها انقسامين، وده سبب إن العدد بيقل للنص.",
+      "en": "One round of copying followed by two divisions is why the number is halved."
+     }
+    }
+   },
+   {
+    "n": {
+     "ar": "التمهيدي الأول + العبور",
+     "en": "Prophase I + crossing over"
+    },
+    "t": {
+     "e": {
+      "ar": "الكروموسومات المتشابهة بتقف جنب بعض وبتبادل حتت.",
+      "en": "Matching chromosomes pair up and swap pieces."
+     },
+     "n": {
+      "ar": "كل كروموسومين متماثلين (واحد من الأم وواحد من الأب) بيتقابلوا ويتبادلوا أجزاء، وده اسمه **العبور**.",
+      "en": "Each pair of homologous chromosomes (one maternal, one paternal) comes together and swaps segments: **crossing over**."
+     },
+     "h": {
+      "ar": "العبور بيعمل توليفات جينات جديدة على نفس الكروموسوم، وده مصدر مهم للتنوع.",
+      "en": "Crossing over makes new gene combinations on the same chromosome, a key source of variety."
+     },
+     "x": {
+      "ar": "الكروموسومين المتماثلين مع بعض بيكوّنوا 'رباعي' (4 كروماتيدات)، ونقط التبادل بتبان زي حرف X.",
+      "en": "The paired homologues form a tetrad (four chromatids), and exchange points look like X shapes."
+     }
+    }
+   },
+   {
+    "n": {
+     "ar": "الاستوائي الأول",
+     "en": "Metaphase I"
+    },
+    "t": {
+     "e": {
+      "ar": "الأزواج بتقف في نص الخلية.",
+      "en": "The pairs line up in the middle."
+     },
+     "n": {
+      "ar": "الكروموسومات بتصطف **أزواج** في خط الاستواء (مش فرادى زي الانقسام المتساوي).",
+      "en": "Chromosomes line up in **pairs** at the equator (not singly as in mitosis)."
+     },
+     "h": {
+      "ar": "اتجاه كل زوج عشوائي (التوزيع الحر)، فالخلايا الناتجة بتاخد خليط مختلف من كروموسومات الأم والأب.",
+      "en": "Each pair's orientation is random (independent assortment), so daughter cells get different mixes of maternal and paternal chromosomes."
+     },
+     "x": {
+      "ar": "مع 23 زوج، التوزيع الحر لوحده بيدي أكتر من 8 مليون توليفة ممكنة.",
+      "en": "With 23 pairs, independent assortment alone gives over 8 million possible combinations."
+     }
+    }
+   },
+   {
+    "n": {
+     "ar": "الانفصالي الأول",
+     "en": "Anaphase I"
+    },
+    "t": {
+     "e": {
+      "ar": "كل زوج بيتفرق.",
+      "en": "Each pair separates."
+     },
+     "n": {
+      "ar": "الكروموسومين المتماثلين بينفصلوا ويروحوا لقطبين متعاكسين، لكن الكروماتيدات لسه مربوطة ببعض.",
+      "en": "Homologous chromosomes separate to opposite poles, but sister chromatids stay together."
+     },
+     "h": {
+      "ar": "هنا العدد بيقل للنص: كل قطب بياخد كروموسوم واحد من كل زوج.",
+      "en": "Here the number is halved: each pole gets one chromosome from each pair."
+     },
+     "x": {
+      "ar": "عدم الانفصال في المرحلة دي ممكن يعمل خلية جنسية فيها كروموسوم زيادة أو ناقص.",
+      "en": "Non-disjunction here can produce a gamete with an extra or missing chromosome."
+     }
+    }
+   },
+   {
+    "n": {
+     "ar": "النهائي الأول",
+     "en": "Telophase I"
+    },
+    "t": {
+     "e": {
+      "ar": "بتطلع خليتين.",
+      "en": "Two cells form."
+     },
+     "n": {
+      "ar": "الخلية بتتقسم لخليتين، كل واحدة فيها **23 كروموسوم** (كل كروموسوم لسه فيه كروماتيدين).",
+      "en": "The cell divides into two, each with **23 chromosomes** (each still made of two chromatids)."
+     },
+     "h": {
+      "ar": "الخليتين مش متطابقتين، بسبب العبور والتوزيع الحر.",
+      "en": "The two cells are not identical, due to crossing over and independent assortment."
+     },
+     "x": {
+      "ar": "مافيش نسخ DNA بين الانقسام الأول والتاني.",
+      "en": "There is no DNA copying between meiosis I and II."
+     }
+    }
+   },
+   {
+    "n": {
+     "ar": "الاستوائي الثاني",
+     "en": "Metaphase II"
+    },
+    "t": {
+     "e": {
+      "ar": "الكروموسومات بتقف في صف في الخليتين.",
+      "en": "Chromosomes line up in both cells."
+     },
+     "n": {
+      "ar": "في كل خلية، الكروموسومات بتصطف فرادى في نص الخلية، زي الانقسام المتساوي.",
+      "en": "In each cell, chromosomes line up singly at the middle, like mitosis."
+     },
+     "h": {
+      "ar": "الانقسام التاني شبه الانقسام المتساوي، بس بعدد كروموسومات نص.",
+      "en": "Meiosis II resembles mitosis, but with half the chromosome number."
+     },
+     "x": {
+      "ar": "بسبب العبور، الكروماتيدين الشقيقين ما بقوش متطابقين تمامًا.",
+      "en": "Because of crossing over, sister chromatids are no longer fully identical."
+     }
+    }
+   },
+   {
+    "n": {
+     "ar": "الانفصالي الثاني",
+     "en": "Anaphase II"
+    },
+    "t": {
+     "e": {
+      "ar": "الكروماتيدات بتتفرق.",
+      "en": "Chromatids separate."
+     },
+     "n": {
+      "ar": "الكروماتيدات الشقيقة بتنفصل وتروح للقطبين في كل خلية.",
+      "en": "Sister chromatids separate and move to the poles in each cell."
+     },
+     "h": {
+      "ar": "كل كروماتيدة بقت كروموسوم مستقل.",
+      "en": "Each chromatid becomes its own chromosome."
+     },
+     "x": {
+      "ar": "ده نفس اللي بيحصل في الطور الانفصالي للانقسام المتساوي.",
+      "en": "This mirrors anaphase of mitosis."
+     }
+    }
+   },
+   {
+    "n": {
+     "ar": "النهائي الثاني: 4 خلايا",
+     "en": "Telophase II: four cells"
+    },
+    "t": {
+     "e": {
+      "ar": "بيطلع 4 خلايا جنسية، كل واحدة فيها نص الكروموسومات.",
+      "en": "Four sex cells form, each with half the chromosomes."
+     },
+     "n": {
+      "ar": "النتيجة **4 خلايا** كل واحدة فيها **23 كروموسوم** (أحادية المجموعة)، ومختلفة عن بعض وراثيًا.",
+      "en": "The result is **four cells**, each with **23 chromosomes** (haploid) and genetically different."
+     },
+     "h": {
+      "ar": "لما حيوان منوي (23) يخصّب بويضة (23)، الزيجوت بيرجع فيه 46. من غير الميوزي العدد كان هيتضاعف كل جيل.",
+      "en": "When a sperm (23) fertilises an egg (23), the zygote has 46 again. Without meiosis the number would double each generation."
+     },
+     "x": {
+      "ar": "في الأنثى، الانقسام بيدي بويضة واحدة كبيرة وأجسام قطبية صغيرة، مش 4 بويضات متساوية.",
+      "en": "In females, meiosis yields one large egg and small polar bodies, not four equal eggs."
+     }
+    }
+   }
+  ],
+  "sections": [
+   {
+    "h": {
+     "ar": "المقارنة بين الانقسامين",
+     "en": "Comparing the two divisions"
+    },
+    "t": {
+     "e": {
+      "ar": "المتساوي بيعمل خلايا جسم جديدة، والميوزي بيعمل خلايا جنسية.",
+      "en": "Mitosis makes new body cells; meiosis makes sex cells."
+     },
+     "n": {
+      "ar": "**الانقسام المتساوي:** للنمو والتعويض، انقسام واحد، بيدي خليتين متطابقتين فيهم 46 كروموسوم.\n**الانقسام الميوزي:** لتكوين الجاميتات، انقسامين، بيدي 4 خلايا مختلفة فيها 23 كروموسوم.",
+      "en": "**Mitosis:** for growth and repair, one division, two identical cells with 46 chromosomes.\n**Meiosis:** to make gametes, two divisions, four different cells with 23 chromosomes."
+     },
+     "h": {
+      "ar": "الفرق الأساسي في الانقسام الأول من الميوزي: المتماثلات بتتزاوج وتعبر وتنفصل. الانقسام التاني شبه المتساوي.",
+      "en": "The key difference is meiosis I: homologues pair, cross over and separate. Meiosis II resembles mitosis."
+     },
+     "x": {
+      "ar": "الميوزي بيحافظ على عدد الكروموسومات ثابت عبر الأجيال وبيزوّد التنوع الوراثي، والمتساوي بيحافظ على نفس المحتوى الوراثي في خلايا الجسم.",
+      "en": "Meiosis keeps chromosome number constant across generations and increases genetic variety; mitosis preserves the same genetic content in body cells."
+     }
+    },
+    "table": {
+     "ar": [
+      [
+       "",
+       "المتساوي",
+       "الميوزي"
+      ],
+      [
+       "الهدف",
+       "النمو والتعويض",
+       "تكوين الخلايا الجنسية"
+      ],
+      [
+       "عدد الانقسامات",
+       "1",
+       "2"
+      ],
+      [
+       "عدد الخلايا الناتجة",
+       "2",
+       "4"
+      ],
+      [
+       "الكروموسومات في كل خلية",
+       "46",
+       "23"
+      ],
+      [
+       "الخلايا الناتجة",
+       "متطابقة",
+       "مختلفة"
+      ],
+      [
+       "العبور",
+       "لا",
+       "أيوه"
+      ]
+     ],
+     "en": [
+      [
+       "",
+       "Mitosis",
+       "Meiosis"
+      ],
+      [
+       "Purpose",
+       "Growth and repair",
+       "Making gametes"
+      ],
+      [
+       "Divisions",
+       "1",
+       "2"
+      ],
+      [
+       "Cells produced",
+       "2",
+       "4"
+      ],
+      [
+       "Chromosomes per cell",
+       "46",
+       "23"
+      ],
+      [
+       "Daughter cells",
+       "Identical",
+       "Different"
+      ],
+      [
+       "Crossing over",
+       "No",
+       "Yes"
+      ]
+     ]
+    }
+   },
+   {
+    "h": {
+     "ar": "ليه الانقسام مهم؟",
+     "en": "Why is division important?"
+    },
+    "t": {
+     "e": {
+      "ar": "من غير انقسام ما كنتش هتكبر، ولا جرحك هيلم.",
+      "en": "Without division you wouldn't grow, and cuts wouldn't heal."
+     },
+     "n": {
+      "ar": "- **النمو:** من خلية واحدة (الزيجوت) لجسم كامل.\n- **التعويض:** خلايا الجلد وبطانة الأمعاء والدم بتتجدد باستمرار.\n- **التئام الجروح.**\n- **التكاثر:** الميوزي بيكوّن الجاميتات.",
+      "en": "- **Growth:** from one cell (the zygote) to a whole body.\n- **Replacement:** skin, gut lining and blood cells renew constantly.\n- **Wound healing.**\n- **Reproduction:** meiosis forms gametes."
+     },
+     "h": {
+      "ar": "الانقسام بيتنظم بدقة. لو الخلية بقت تنقسم من غير تحكم ممكن يحصل ورم.",
+      "en": "Division is tightly regulated; uncontrolled division can lead to a tumour."
+     },
+     "x": {
+      "ar": "السرطان غالبًا بيبدأ بطفرات في جينات بتتحكم في دورة الخلية ونقط التفتيش.",
+      "en": "Cancer often begins with mutations in genes that control the cell cycle and its checkpoints."
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "blood",
+  "title": {
+   "ar": "الدم والدورة الدموية",
+   "en": "Blood & circulation"
+  },
+  "sub": {
+   "ar": "القلب والأوعية ومكونات الدم",
+   "en": "Heart, vessels and blood components"
+  },
+  "src": [
+   "ap-18-1",
+   "ap-19-1",
+   "ap-20-1",
+   "nh-bloodflow"
+  ],
+  "pathHint": {
+   "ar": "دوس على أي خطوة (أو 'التالي') عشان تمشي مع الدم جوه القلب خطوة بخطوة.",
+   "en": "Tap any step (or 'Next') to follow blood through the heart step by step."
+  },
+  "path": [
+   {
+    "k": "body",
+    "c": "#3f6fe0",
+    "n": {
+     "ar": "الجسم",
+     "en": "Body"
+    },
+    "t": {
+     "e": {
+      "ar": "الدم بيرجع من الجسم بعد ما سلّم الأكسجين.",
+      "en": "Blood returns from the body after delivering oxygen."
+     },
+     "n": {
+      "ar": "الدم بيرجع من أنسجة الجسم **قليل الأكسجين** وفيه ثاني أكسيد كربون، عن طريق الوريدين الأجوفين العلوي والسفلي.",
+      "en": "Blood returns from body tissues **low in oxygen** and carrying CO₂, through the superior and inferior venae cavae."
+     },
+     "h": {
+      "ar": "الأوردة فيها صمامات بتمنع رجوع الدم، وانقباض العضلات حواليها بيساعد في دفعه للقلب.",
+      "en": "Veins have valves preventing backflow, and surrounding muscle contractions help push blood to the heart."
+     },
+     "x": {
+      "ar": "الضغط في الأوردة الكبيرة قريب من القلب قليل جدًا، والتنفس بيساعد في سحب الدم للصدر.",
+      "en": "Pressure in large veins near the heart is very low, and breathing helps draw blood into the chest."
+     }
+    }
+   },
+   {
+    "k": "ra",
+    "c": "#3f6fe0",
+    "n": {
+     "ar": "الأذين الأيمن",
+     "en": "Right atrium"
+    },
+    "t": {
+     "e": {
+      "ar": "الدم بيدخل الأوضة اللي فوق على اليمين.",
+      "en": "Blood enters the upper right chamber."
+     },
+     "n": {
+      "ar": "الدم غير المؤكسج بيدخل **الأذين الأيمن**.",
+      "en": "Deoxygenated blood enters the **right atrium**."
+     },
+     "h": {
+      "ar": "الأذين الأيمن بيستقبل كمان دم من عضلة القلب نفسها بعد ما غذّاها.",
+      "en": "The right atrium also receives blood returning from the heart muscle itself."
+     },
+     "x": {
+      "ar": "الأذين بينقبض في آخر ملء البطين ويدّيله دفعة دم إضافية.",
+      "en": "The atrium contracts at the end of ventricular filling, adding a final push of blood."
+     }
+    }
+   },
+   {
+    "k": "tv",
+    "c": "#3f6fe0",
+    "n": {
+     "ar": "الصمام ثلاثي الشرفات",
+     "en": "Tricuspid valve"
+    },
+    "t": {
+     "e": {
+      "ar": "باب بيفتح عشان الدم ينزل لتحت.",
+      "en": "A door opens so blood can go down."
+     },
+     "n": {
+      "ar": "الدم بيعدّي من **الصمام ثلاثي الشرفات** للبطين الأيمن. الصمام بيقفل عشان الدم ما يرجعش.",
+      "en": "Blood passes through the **tricuspid valve** into the right ventricle; the valve then shuts to stop backflow."
+     },
+     "h": {
+      "ar": "قفل الصمامات الأذينية البطينية هو الصوت الأول للقلب ('لَب').",
+      "en": "Closure of the atrioventricular valves makes the first heart sound ('lub')."
+     },
+     "x": {
+      "ar": "أوتار رفيعة متصلة بعضلات صغيرة بتمنع الشرفات تنقلب للأذين وقت انقباض البطين.",
+      "en": "Thin cords attached to small muscles stop the cusps from flipping into the atrium as the ventricle contracts."
+     }
+    }
+   },
+   {
+    "k": "rv",
+    "c": "#3f6fe0",
+    "n": {
+     "ar": "البطين الأيمن",
+     "en": "Right ventricle"
+    },
+    "t": {
+     "e": {
+      "ar": "البطين الأيمن بيزق الدم للرئتين.",
+      "en": "The right ventricle pushes blood to the lungs."
+     },
+     "n": {
+      "ar": "**البطين الأيمن** بينقبض ويضخ الدم للرئتين.",
+      "en": "The **right ventricle** contracts and pumps blood toward the lungs."
+     },
+     "h": {
+      "ar": "جداره أرفع من الشمال لأنه بيضخ لمسافة قصيرة (الرئتين) بضغط أقل.",
+      "en": "Its wall is thinner than the left's because it pumps a short distance (the lungs) at lower pressure."
+     },
+     "x": {
+      "ar": "الاتنين بطين بيضخوا نفس كمية الدم تقريبًا في كل ضربة، رغم فرق الضغط.",
+      "en": "Both ventricles pump about the same volume per beat despite the pressure difference."
+     }
+    }
+   },
+   {
+    "k": "pv",
+    "c": "#3f6fe0",
+    "n": {
+     "ar": "الصمام الرئوي",
+     "en": "Pulmonary valve"
+    },
+    "t": {
+     "e": {
+      "ar": "باب تاني بيفتح للشريان الرئوي.",
+      "en": "Another door opens to the lung artery."
+     },
+     "n": {
+      "ar": "الدم بيعدّي من **الصمام الرئوي** للشريان الرئوي.",
+      "en": "Blood passes the **pulmonary valve** into the pulmonary trunk."
+     },
+     "h": {
+      "ar": "قفل الصمامين الهلاليين (الرئوي والأورطي) هو الصوت التاني ('دَب').",
+      "en": "Closing of the two semilunar valves (pulmonary and aortic) makes the second sound ('dub')."
+     },
+     "x": {
+      "ar": "الصمامات الهلالية مالهاش أوتار؛ شكل الجيوب بيقفلها لما الدم يحاول يرجع.",
+      "en": "Semilunar valves have no cords; their pocket shape snaps shut when blood tries to flow back."
+     }
+    }
+   },
+   {
+    "k": "lungs",
+    "c": "#8a5bd6",
+    "n": {
+     "ar": "الرئتين",
+     "en": "Lungs"
+    },
+    "t": {
+     "e": {
+      "ar": "في الرئتين الدم بياخد أكسجين ويسيب ثاني أكسيد الكربون.",
+      "en": "In the lungs, blood picks up oxygen and drops CO₂."
+     },
+     "n": {
+      "ar": "الشريان الرئوي بيوصّل الدم للرئتين. في الشعيرات حوالين الحويصلات بيحصل **تبادل الغازات**: الأكسجين بيدخل الدم وثاني أكسيد الكربون بيخرج.",
+      "en": "The pulmonary arteries carry blood to the lungs. In capillaries around the alveoli **gas exchange** happens: oxygen enters the blood and CO₂ leaves."
+     },
+     "h": {
+      "ar": "ده الشريان الوحيد (مع فروعه) اللي بينقل دم غير مؤكسج بعد الولادة.",
+      "en": "After birth these are the only arteries carrying deoxygenated blood."
+     },
+     "x": {
+      "ar": "الانتشار بيحصل لأن الضغط الجزئي للأكسجين في الحويصلات أعلى منه في الدم، والعكس لثاني أكسيد الكربون.",
+      "en": "Diffusion occurs because oxygen's partial pressure is higher in the alveoli than in the blood, and the reverse for CO₂."
+     }
+    }
+   },
+   {
+    "k": "la",
+    "c": "#e8304a",
+    "n": {
+     "ar": "الأذين الأيسر",
+     "en": "Left atrium"
+    },
+    "t": {
+     "e": {
+      "ar": "الدم الأحمر الغني بالأكسجين بيرجع للقلب.",
+      "en": "Oxygen-rich red blood returns to the heart."
+     },
+     "n": {
+      "ar": "الأوردة الرئوية بترجّع الدم **المؤكسج** للأذين الأيسر.",
+      "en": "The pulmonary veins return **oxygenated** blood to the left atrium."
+     },
+     "h": {
+      "ar": "دي الأوردة الوحيدة اللي بتنقل دم مؤكسج.",
+      "en": "These are the only veins carrying oxygenated blood."
+     },
+     "x": {
+      "ar": "عادة فيه 4 أوردة رئوية، اتنين من كل رئة.",
+      "en": "There are usually four pulmonary veins, two from each lung."
+     }
+    }
+   },
+   {
+    "k": "mv",
+    "c": "#e8304a",
+    "n": {
+     "ar": "الصمام الميترالي",
+     "en": "Mitral valve"
+    },
+    "t": {
+     "e": {
+      "ar": "باب بشرفتين بيفتح للبطين الشمال.",
+      "en": "A two-flap door opens to the left ventricle."
+     },
+     "n": {
+      "ar": "الدم بيعدّي من **الصمام الميترالي (ثنائي الشرفات)** للبطين الأيسر.",
+      "en": "Blood flows through the **mitral (bicuspid) valve** into the left ventricle."
+     },
+     "h": {
+      "ar": "الصمام ده فيه شرفتين بس، وعشان كده اسمه كمان ثنائي الشرفات، على عكس الأيمن اللي فيه تلاتة.",
+      "en": "This valve has only two cusps, hence 'bicuspid', unlike the three-cusped valve on the right."
+     },
+     "x": {
+      "ar": "بيقفل مع ثلاثي الشرفات في نفس الوقت تقريبًا ويعملوا الصوت الأول.",
+      "en": "It closes at about the same time as the tricuspid, producing the first sound."
+     }
+    }
+   },
+   {
+    "k": "lv",
+    "c": "#e8304a",
+    "n": {
+     "ar": "البطين الأيسر",
+     "en": "Left ventricle"
+    },
+    "t": {
+     "e": {
+      "ar": "أقوى أوضة في القلب، بتزق الدم لكل الجسم.",
+      "en": "The strongest chamber pushes blood to the whole body."
+     },
+     "n": {
+      "ar": "**البطين الأيسر** بينقبض بقوة ويضخ الدم لكل الجسم.",
+      "en": "The **left ventricle** contracts strongly and pumps blood to the whole body."
+     },
+     "h": {
+      "ar": "جداره أسمك جدار في القلب لأنه لازم يولّد ضغط عالي يوصّل الدم لحد أطراف الجسم.",
+      "en": "Its wall is the thickest in the heart because it must create high pressure to reach the farthest parts of the body."
+     },
+     "x": {
+      "ar": "الضغط اللي بيولّده البطين الأيسر هو اللي بنقيسه كضغط انقباضي.",
+      "en": "The pressure generated by the left ventricle is what we measure as systolic pressure."
+     }
+    }
+   },
+   {
+    "k": "av",
+    "c": "#e8304a",
+    "n": {
+     "ar": "الصمام الأورطي",
+     "en": "Aortic valve"
+    },
+    "t": {
+     "e": {
+      "ar": "آخر باب قبل ما الدم يطلع للجسم.",
+      "en": "The last door before blood leaves for the body."
+     },
+     "n": {
+      "ar": "الدم بيطلع من **الصمام الأورطي** للأورطي.",
+      "en": "Blood leaves through the **aortic valve** into the aorta."
+     },
+     "h": {
+      "ar": "بعد الصمام على طول بيطلع الشريانين التاجيين اللي بيغذوا عضلة القلب نفسها.",
+      "en": "Just past the valve arise the coronary arteries, which feed the heart muscle itself."
+     },
+     "x": {
+      "ar": "الشرايين التاجية بتتملي أساسًا وقت ارتخاء القلب.",
+      "en": "The coronary arteries fill mainly while the heart relaxes."
+     }
+    }
+   },
+   {
+    "k": "aorta",
+    "c": "#e8304a",
+    "n": {
+     "ar": "الأورطي والجسم",
+     "en": "Aorta → body"
+    },
+    "t": {
+     "e": {
+      "ar": "الأورطي بيوزّع الدم على كل الجسم، وبعدين الرحلة تبدأ من جديد.",
+      "en": "The aorta sends blood all over the body, and the journey starts again."
+     },
+     "n": {
+      "ar": "**الأورطي** أكبر شريان، بيتفرع لشرايين أصغر لحد الشعيرات في كل الأنسجة، وبعدين الدم يرجع للقلب في الأوردة. وكده الدورة تكمل!",
+      "en": "The **aorta**, the largest artery, branches into smaller arteries down to capillaries in all tissues; blood then returns in veins, completing the circuit!"
+     },
+     "h": {
+      "ar": "جدار الأورطي مرن جدًا، بيتمدد مع كل ضربة وبيرجع، فبيخلي سريان الدم مستمر حتى وقت ارتخاء القلب.",
+      "en": "The aortic wall is very elastic, stretching with each beat and recoiling, keeping blood flowing even while the heart relaxes."
+     },
+     "x": {
+      "ar": "ده اللي بيخلي النبض يتحس في الشرايين: موجة ضغط بتمشي في الجدار.",
+      "en": "This is why we feel a pulse in arteries: a pressure wave travelling along the wall."
+     }
+    }
+   }
+  ],
+  "sections": [
+   {
+    "h": {
+     "ar": "مكونات الدم",
+     "en": "What blood is made of"
+    },
+    "t": {
+     "e": {
+      "ar": "الدم فيه سايل أصفر اسمه البلازما، وفيه كرات حمراء وبيضاء وصفائح.",
+      "en": "Blood has a yellow liquid called plasma, plus red cells, white cells and platelets."
+     },
+     "n": {
+      "ar": "الدم **نسيج ضام سايل**، حوالي 8% من وزن الجسم (4–6 لتر عند البالغين).\n- **البلازما (حوالي 55%):** معظمها مية، وفيها بروتينات وأملاح وغذاء وهرمونات وفضلات.\n- **كرات الدم الحمراء (حوالي 45%):** نقل الأكسجين.\n- **كرات الدم البيضاء والصفائح:** أقل من 1%.",
+      "en": "Blood is a **fluid connective tissue**, about 8% of body weight (4–6 L in adults).\n- **Plasma (about 55%):** mostly water, with proteins, salts, nutrients, hormones and wastes.\n- **Red blood cells (about 45%):** carry oxygen.\n- **White blood cells and platelets:** under 1%."
+     },
+     "h": {
+      "ar": "نسبة الكرات الحمراء في الدم اسمها **الهيماتوكريت**: تقريبًا 37–47% في الإناث و42–52% في الذكور. عدد الكرات الحمراء حوالي 4.8 مليون/ميكرولتر في الإناث و5.4 مليون في الذكور.",
+      "en": "The red cell percentage is the **haematocrit**: about 37–47% in females and 42–52% in males. RBC count is about 4.8 million/µL in females and 5.4 million in males."
+     },
+     "x": {
+      "ar": "أهم بروتينات البلازما: الألبيومين (بيحافظ على الضغط الأسموزي)، والجلوبيولينات (منها الأجسام المضادة)، والفيبرينوجين (للتجلط). البلازما من غير عوامل التجلط اسمها **السيرم**.",
+      "en": "Main plasma proteins: albumin (maintains osmotic pressure), globulins (including antibodies) and fibrinogen (clotting). Plasma without clotting factors is **serum**."
+     }
+    },
+    "parts": [
+     "plasma",
+     "rbc",
+     "wbc",
+     "platelets"
+    ],
+    "src": [
+     "ap-18-1",
+     "ap-18-3"
+    ]
+   },
+   {
+    "h": {
+     "ar": "الشرايين والأوردة والشعيرات",
+     "en": "Arteries, veins and capillaries"
+    },
+    "t": {
+     "e": {
+      "ar": "الشرايين بتاخد الدم من القلب، والأوردة بترجّعه، والشعيرات صغيرة جدًا وبتوصّله لكل خلية.",
+      "en": "Arteries take blood from the heart, veins bring it back, and tiny capillaries reach every cell."
+     },
+     "n": {
+      "ar": "- **الشرايين:** بتنقل الدم **بعيد عن القلب**، جدارها سميك ومرن ومستحمل ضغط عالي.\n- **الأوردة:** بترجّع الدم **للقلب**، جدارها أرفع، وفيها **صمامات** بتمنع رجوع الدم.\n- **الشعيرات:** جدارها طبقة خلايا واحدة، وفيها بيحصل تبادل المواد بين الدم والخلايا.",
+      "en": "- **Arteries:** carry blood **away from the heart**; thick, elastic walls withstand high pressure.\n- **Veins:** return blood **to the heart**; thinner walls and **valves** that prevent backflow.\n- **Capillaries:** walls one cell thick; exchange between blood and cells happens here."
+     },
+     "h": {
+      "ar": "الأوردة بتشيل معظم دم الجسم في أي وقت، فبتشتغل كمخزن. الدم في أوردة الرجلين بيطلع لفوق بمساعدة 'مضخة العضلات' والصمامات.",
+      "en": "Veins hold most of the body's blood at any moment, acting as a reservoir. Blood in leg veins rises with help from the 'muscle pump' and valves."
+     },
+     "x": {
+      "ar": "الشرينات هي اللي بتحدد المقاومة وكمية الدم الداخلة لكل شبكة شعيرات، عن طريق انقباض وارتخاء العضلات الملساء في جدارها.",
+      "en": "Arterioles set resistance and how much blood enters each capillary bed by contracting or relaxing their smooth muscle."
+     }
+    },
+    "parts": [
+     "arteries",
+     "veins",
+     "capillaries",
+     "aorta",
+     "vena_cava",
+     "endothelium"
+    ],
+    "src": [
+     "ap-20-1"
+    ]
+   },
+   {
+    "h": {
+     "ar": "تبادل الغازات والهيموجلوبين",
+     "en": "Gas exchange and haemoglobin"
+    },
+    "t": {
+     "e": {
+      "ar": "الهيموجلوبين جوه كرات الدم الحمراء هو اللي بيمسك الأكسجين، وفيه حديد، وده سبب لون الدم الأحمر.",
+      "en": "Haemoglobin in red cells grabs oxygen; it contains iron, which makes blood red."
+     },
+     "n": {
+      "ar": "**الهيموجلوبين** بروتين جوه كرات الدم الحمراء، كل جزيء فيه **4 سلاسل** بروتين، وكل سلسلة فيها مجموعة **هيم** فيها **حديد** بيرتبط بالأكسجين.\nفي الرئتين الهيموجلوبين بياخد الأكسجين، وفي الأنسجة بيسيبه.\nالدم المؤكسج لونه أحمر فاتح، وغير المؤكسج أحمر غامق، **مش أزرق**.",
+      "en": "**Haemoglobin** is a protein in red cells; each molecule has **four protein chains**, each with a **haem** group containing **iron** that binds oxygen.\nIn the lungs haemoglobin picks up oxygen; in tissues it releases it.\nOxygenated blood is bright red and deoxygenated blood dark red, **not blue**."
+     },
+     "h": {
+      "ar": "كل جزيء هيموجلوبين يقدر يشيل 4 جزيئات أكسجين. وكل كرة حمراء فيها حوالي 300 مليون جزيء هيموجلوبين.",
+      "en": "Each haemoglobin molecule can carry four O₂ molecules, and each red cell holds about 300 million haemoglobin molecules."
+     },
+     "x": {
+      "ar": "ارتباط الأكسجين بالهيموجلوبين بيتأثر بالحمضية والحرارة وثاني أكسيد الكربون: في العضلات النشيطة (أحمض وأسخن) الهيموجلوبين بيسيب أكسجين أكتر.",
+      "en": "Oxygen binding is affected by acidity, temperature and CO₂: in active muscle (more acidic and warmer) haemoglobin releases more oxygen."
+     }
+    },
+    "parts": [
+     "hemoglobin",
+     "rbc",
+     "alveoli",
+     "capillaries"
+    ],
+    "src": [
+     "ap-18-3",
+     "ap-22-4"
+    ],
+    "note": {
+     "ar": "في التطبيق بنلوّن الدم غير المؤكسج بالأزرق للتوضيح بس؛ في الحقيقة لونه أحمر غامق.",
+     "en": "In this app deoxygenated blood is coloured blue only for clarity; in reality it is dark red."
+    }
+   },
+   {
+    "h": {
+     "ar": "فصائل الدم وعامل Rh",
+     "en": "Blood groups and Rh factor"
+    },
+    "t": {
+     "e": {
+      "ar": "فيه 4 فصائل دم أساسية: A وB وAB وO. وكمان ممكن تكون موجب أو سالب.",
+      "en": "There are four main blood groups: A, B, AB and O, and each can be positive or negative."
+     },
+     "n": {
+      "ar": "الفصيلة بتتحدد بـ**الأنتيجينات** (علامات) على سطح كرات الدم الحمراء:\n- **A:** أنتيجين A، وفي البلازما أجسام مضادة لـB.\n- **B:** أنتيجين B، وأجسام مضادة لـA.\n- **AB:** الاتنين، ومافيش أجسام مضادة لـA أو B.\n- **O:** مافيش أنتيجين، وفيه أجسام مضادة للاتنين.\n**عامل Rh:** لو فيه أنتيجين D تبقى **موجب**، ولو مش موجود تبقى **سالب**.",
+      "en": "The group is set by **antigens** (markers) on red cell surfaces:\n- **A:** A antigen, anti-B antibodies in plasma.\n- **B:** B antigen, anti-A antibodies.\n- **AB:** both antigens, no anti-A or anti-B.\n- **O:** neither antigen, both antibodies.\n**Rh factor:** with the D antigen you are **positive**; without it, **negative**."
+     },
+     "h": {
+      "ar": "لو حد اتنقلّه دم من فصيلة غير مناسبة، الأجسام المضادة بتهاجم الكرات المنقولة فتتلزق في بعض وتتكسر، وده خطير. عشان كده لازم اختبار توافق قبل نقل الدم.\nO سالب كان بيتسمى 'المعطي العام' لأن كراته مافيهاش A ولا B ولا D.",
+      "en": "If someone receives an incompatible type, antibodies attack the donated cells, making them clump and burst, which is dangerous. Compatibility testing is needed before transfusion.\nO negative has been called the 'universal donor' because its cells lack A, B and D."
+     },
+     "x": {
+      "ar": "الأجسام المضادة لـRh مش موجودة طبيعيًا؛ بتتكوّن بس بعد التعرض لدم موجب. لو أم سالبة حملت في جنين موجب، ممكن جسمها يكوّن أجسام مضادة تأثر على حمل بعد كده، وفيه علاج وقائي بيمنع ده.",
+      "en": "Anti-Rh antibodies are not naturally present; they form only after exposure to Rh-positive blood. An Rh-negative mother carrying an Rh-positive baby may form antibodies affecting a later pregnancy; preventive treatment exists."
+     }
+    },
+    "src": [
+     "ap-18-6",
+     "mp-bloodtype",
+     "mp-rh"
+    ],
+    "table": {
+     "ar": [
+      [
+       "الفصيلة",
+       "الأنتيجين على الكرات",
+       "الأجسام المضادة في البلازما"
+      ],
+      [
+       "A",
+       "A",
+       "ضد B"
+      ],
+      [
+       "B",
+       "B",
+       "ضد A"
+      ],
+      [
+       "AB",
+       "A و B",
+       "مافيش"
+      ],
+      [
+       "O",
+       "مافيش",
+       "ضد A وضد B"
+      ]
+     ],
+     "en": [
+      [
+       "Group",
+       "Antigen on RBCs",
+       "Antibodies in plasma"
+      ],
+      [
+       "A",
+       "A",
+       "Anti-B"
+      ],
+      [
+       "B",
+       "B",
+       "Anti-A"
+      ],
+      [
+       "AB",
+       "A and B",
+       "None"
+      ],
+      [
+       "O",
+       "None",
+       "Anti-A and anti-B"
+      ]
+     ]
+    },
+    "note": {
+     "ar": "نسبة الناس اللي فصيلتهم موجبة بتختلف من بلد لبلد؛ مثلًا OpenStax بيذكر إن حوالي 85% من الأمريكان موجب.",
+     "en": "The share of Rh-positive people varies by population; OpenStax cites about 85% of Americans."
+    }
+   },
+   {
+    "h": {
+     "ar": "تجلط الدم",
+     "en": "Blood clotting"
+    },
+    "t": {
+     "e": {
+      "ar": "لما تتعور، الصفائح بتتجمع وتقفل الجرح زي اللزقة.",
+      "en": "When you get cut, platelets gather and plug the wound like a sticker."
+     },
+     "n": {
+      "ar": "وقف النزيف بيحصل في 3 خطوات:\n1) **انقباض الوعاء** المجروح عشان يقلل الدم الخارج.\n2) **سدادة الصفائح:** الصفائح بتلزق في مكان الجرح وفي بعض.\n3) **التجلط:** سلسلة تفاعلات بتحوّل الفيبرينوجين لخيوط **فيبرين** بتمسك الكرات وتعمل جلطة.",
+      "en": "Stopping bleeding has three steps:\n1) **Vascular spasm:** the damaged vessel narrows to reduce blood loss.\n2) **Platelet plug:** platelets stick to the injury and each other.\n3) **Coagulation:** a chain of reactions turns fibrinogen into **fibrin** threads that trap cells and form a clot."
+     },
+     "h": {
+      "ar": "الصفائح أجزاء من خلايا كبيرة في نخاع العظم، قطرها 2–4 ميكرومتر، وعددها بالآلاف في كل ميكرولتر دم (حوالي 150,000 حسب OpenStax). التجلط محتاج أيونات كالسيوم وفيتامين K.",
+      "en": "Platelets are fragments of large marrow cells, 2–4 µm across, numbering in the hundreds of thousands per µL of blood (about 150,000 per OpenStax). Clotting requires calcium ions and vitamin K."
+     },
+     "x": {
+      "ar": "عوامل التجلط بتنشّط بعض في سلسلة متضخمة، آخرها الثرومبين اللي بيحوّل الفيبرينوجين لفيبرين. بعد التئام الجرح، الجلطة بتتكسر بعملية اسمها تحلل الفيبرين.",
+      "en": "Clotting factors activate each other in an amplifying cascade ending with thrombin converting fibrinogen to fibrin. After healing, the clot is broken down by fibrinolysis."
+     }
+    },
+    "parts": [
+     "platelets",
+     "plasma"
+    ],
+    "src": [
+     "ap-18-5"
+    ]
+   },
+   {
+    "h": {
+     "ar": "ضغط الدم والنبض",
+     "en": "Blood pressure and pulse"
+    },
+    "t": {
+     "e": {
+      "ar": "ضغط الدم هو قوة زق الدم على جدار الشرايين. النبض هو إحساسك بضربة القلب في الشريان.",
+      "en": "Blood pressure is how hard blood pushes on artery walls. Your pulse is the heartbeat felt in an artery."
+     },
+     "n": {
+      "ar": "**ضغط الدم** بيتكتب رقمين، زي 120/80:\n- **الانقباضي (الرقم الكبير):** وقت ما القلب بيضخ.\n- **الانبساطي (الرقم الصغير):** وقت ما القلب بيرتاح.\nالطبيعي عند البالغين أقل من 120/80.\n**النبض** موجة بتتحس في شريان قريب من الجلد (زي الرسغ أو الرقبة)، والطبيعي للبالغ في الراحة 60–100 نبضة في الدقيقة.",
+      "en": "**Blood pressure** is written as two numbers, like 120/80:\n- **Systolic (top):** while the heart pumps.\n- **Diastolic (bottom):** while the heart rests.\nNormal for adults is below 120/80.\nThe **pulse** is a wave felt in an artery near the skin (wrist or neck); a normal adult resting rate is 60–100 beats per minute."
+     },
+     "h": {
+      "ar": "الضغط العالي على مدى طويل بيجهد القلب والأوعية والكلى. الرياضة والأكل الصحي وتقليل الملح بيساعدوا.\nحدود 'الضغط العالي' بتختلف حسب الجهة (شوف الملحوظة).",
+      "en": "Long-term high pressure strains the heart, vessels and kidneys; exercise, healthy eating and less salt help.\nThe threshold for 'high' differs between organisations (see the note)."
+     },
+     "x": {
+      "ar": "ضغط الدم بيعتمد على كمية الدم اللي القلب بيضخها في الدقيقة × مقاومة الأوعية. الجسم بينظمه بسرعة عن طريق مستقبلات الضغط والجهاز العصبي، وعلى المدى الطويل عن طريق الكلى والهرمونات.",
+      "en": "Blood pressure depends on cardiac output × vascular resistance. The body adjusts it quickly through baroreceptors and the nervous system, and long-term through the kidneys and hormones."
+     }
+    },
+    "src": [
+     "mp-bp",
+     "mp-pulse",
+     "nh-hbp",
+     "who-htn",
+     "ap-20-2"
+    ],
+    "note": {
+     "ar": "منظمة الصحة العالمية (WHO) بتعتبر الضغط عالي من 140/90 وأكتر، أما NHLBI الأمريكي فبيعتبره عالي من 130/80. الفرق سببه اختلاف الإرشادات بين الجهات. التطبيق تعليمي ومش بديل عن الدكتور.",
+     "en": "The WHO defines hypertension as 140/90 or higher, while the US NHLBI uses 130/80. The difference reflects differing guidelines. This app is educational and not a substitute for a doctor."
+    }
+   },
+   {
+    "h": {
+     "ar": "القلب: المضخة المزدوجة",
+     "en": "The heart: a double pump"
+    },
+    "t": {
+     "e": {
+      "ar": "القلب فيه 4 أوض: 2 فوق (أذينين) و2 تحت (بطينين). الجنب اليمين للرئتين، والشمال للجسم.",
+      "en": "The heart has four chambers: two upper (atria) and two lower (ventricles). The right side serves the lungs, the left the body."
+     },
+     "n": {
+      "ar": "القلب عضلة مجوفة في الصدر بين الرئتين، مايل شوية ناحية الشمال.\n- **الجانب الأيمن:** بيستقبل دم غير مؤكسج ويضخه للرئتين.\n- **الجانب الأيسر:** بيستقبل دم مؤكسج ويضخه للجسم.\n- **الحاجز** بيفصل الجانبين.\n- **4 صمامات** بتخلي الدم يمشي في اتجاه واحد.\nالقلب عند البالغ في الراحة بيدق بين 60 و100 مرة في الدقيقة.",
+      "en": "The heart is a hollow muscle in the chest between the lungs, tilted slightly left.\n- **Right side:** receives deoxygenated blood and pumps it to the lungs.\n- **Left side:** receives oxygenated blood and pumps it to the body.\n- The **septum** separates the sides.\n- **Four valves** keep blood flowing one way.\nAt rest an adult heart beats 60–100 times a minute."
+     },
+     "h": {
+      "ar": "الضربة الواحدة فيها **انقباض** (systole) و**ارتخاء** (diastole). صوت 'لَب' = قفل الصمامات الأذينية البطينية، و'دَب' = قفل الصمامات الهلالية.",
+      "en": "Each beat has **contraction** (systole) and **relaxation** (diastole). 'Lub' = AV valves closing; 'dub' = semilunar valves closing."
+     },
+     "x": {
+      "ar": "القلب بيولّد إشارته الكهربائية بنفسه من خلايا متخصصة في الأذين الأيمن، والإشارة بتعدّي الأذينين الأول وبعدين تتأخر لحظة قبل ما توصل للبطينين، عشان البطينين يلحقوا يتملوا. رسم القلب (ECG) بيسجل الإشارة دي.",
+      "en": "The heart makes its own electrical signal in specialised cells of the right atrium; the signal crosses the atria first and pauses briefly before reaching the ventricles, giving them time to fill. An ECG records this signal."
+     }
+    },
+    "parts": [
+     "heart",
+     "right_atrium",
+     "left_atrium",
+     "right_ventricle",
+     "left_ventricle",
+     "septum",
+     "tricuspid_valve",
+     "pulmonary_valve",
+     "mitral_valve",
+     "aortic_valve"
+    ],
+    "src": [
+     "ap-19-1",
+     "ap-19-3"
+    ]
+   }
+  ]
+ }
+]

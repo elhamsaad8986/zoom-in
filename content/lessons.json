@@ -1,0 +1,2133 @@
+[
+ {
+  "id": "cell",
+  "unit": {
+   "ar": "الخلية والوراثة",
+   "en": "Cell & genetics"
+  },
+  "title": {
+   "ar": "الخلية وعضياتها",
+   "en": "The cell and its organelles"
+  },
+  "ref": "topic:cell",
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "أنهي عضية بتنتج معظم طاقة الخلية (ATP)؟",
+     "en": "Which organelle makes most of the cell's energy (ATP)?"
+    },
+    "o": {
+     "ar": [
+      "الريبوسوم",
+      "الميتوكوندريا",
+      "جهاز جولجي",
+      "الليسوسوم"
+     ],
+     "en": [
+      "Ribosome",
+      "Mitochondrion",
+      "Golgi apparatus",
+      "Lysosome"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "الميتوكوندريا بتعمل التنفس الخلوي وتنتج الـATP.",
+     "en": "Mitochondria carry out cellular respiration and produce ATP."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "فين بيتصنع البروتين؟",
+     "en": "Where are proteins made?"
+    },
+    "o": {
+     "ar": [
+      "الريبوسومات",
+      "النوية",
+      "الليسوسومات",
+      "الغشاء البلازمي"
+     ],
+     "en": [
+      "Ribosomes",
+      "Nucleolus",
+      "Lysosomes",
+      "Plasma membrane"
+     ]
+    },
+    "a": 0,
+    "ex": {
+     "ar": "الريبوسومات بتترجم الـmRNA لسلسلة أحماض أمينية.",
+     "en": "Ribosomes translate mRNA into a chain of amino acids."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "مين بيعدّل البروتينات ويغلّفها ويوزعها؟",
+     "en": "Which organelle modifies, packages and ships proteins?"
+    },
+    "o": {
+     "ar": [
+      "الشبكة الملساء",
+      "جهاز جولجي",
+      "الجسم المركزي",
+      "الميتوكوندريا"
+     ],
+     "en": [
+      "Smooth ER",
+      "Golgi apparatus",
+      "Centrosome",
+      "Mitochondrion"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "جهاز جولجي هو 'مكتب البريد' بتاع الخلية.",
+     "en": "The Golgi apparatus is the cell's 'post office'."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "شكل الخلية الحرشفية مناسب لـ:",
+     "en": "The squamous cell's shape is suited to:"
+    },
+    "o": {
+     "ar": [
+      "الانقباض",
+      "تبادل المواد بسرعة",
+      "تخزين الدهون",
+      "نقل الإشارات لمسافات طويلة"
+     ],
+     "en": [
+      "Contraction",
+      "Fast exchange of materials",
+      "Storing fat",
+      "Sending signals far"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "الخلية المسطحة الرفيعة بتخلي المسافة قصيرة فالانتشار أسرع.",
+     "en": "A flat, thin cell keeps distances short so diffusion is fast."
+    }
+   },
+   {
+    "type": "why",
+    "q": {
+     "ar": "علل: كرة الدم الحمراء الناضجة مافيهاش نواة.",
+     "en": "Give a reason: a mature red blood cell has no nucleus."
+    },
+    "ans": {
+     "ar": "عشان تفضّي مكان لكمية أكبر من الهيموجلوبين اللي بيشيل الأكسجين، وتبقى قرص مرن يعدّي في الشعيرات الضيقة.",
+     "en": "To make room for more oxygen-carrying haemoglobin and to be a flexible disc that squeezes through narrow capillaries."
+    }
+   },
+   {
+    "type": "whatif",
+    "q": {
+     "ar": "ماذا يحدث لو الليسوسومات وقفت عن الشغل؟",
+     "en": "What happens if lysosomes stop working?"
+    },
+    "ans": {
+     "ar": "الفضلات والأجزاء القديمة هتتراكم جوه الخلية لأن مافيش حد بيهضمها، وده يضر الخلية.",
+     "en": "Waste and worn-out parts build up inside the cell because nothing digests them, damaging the cell."
+    }
+   }
+  ]
+ },
+ {
+  "id": "genetics",
+  "unit": {
+   "ar": "الخلية والوراثة",
+   "en": "Cell & genetics"
+  },
+  "title": {
+   "ar": "الـDNA والجينات والوراثة",
+   "en": "DNA, genes and heredity"
+  },
+  "ref": "topic:genetics",
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "كام كروموسوم في خلية جسم الإنسان العادية؟",
+     "en": "How many chromosomes are in a typical human body cell?"
+    },
+    "o": {
+     "ar": [
+      "23",
+      "44",
+      "46",
+      "92"
+     ],
+     "en": [
+      "23",
+      "44",
+      "46",
+      "92"
+     ]
+    },
+    "a": 2,
+    "ex": {
+     "ar": "46 كروموسوم = 23 زوج، نص من الأم ونص من الأب.",
+     "en": "46 chromosomes = 23 pairs, half from each parent."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "القاعدة A في الـDNA بتتزاوج مع:",
+     "en": "In DNA, base A pairs with:"
+    },
+    "o": {
+     "ar": [
+      "C",
+      "G",
+      "T",
+      "U"
+     ],
+     "en": [
+      "C",
+      "G",
+      "T",
+      "U"
+     ]
+    },
+    "a": 2,
+    "ex": {
+     "ar": "A مع T (رابطتين هيدروجينيتين) وC مع G (تلاتة).",
+     "en": "A pairs with T (two hydrogen bonds) and C with G (three)."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "البروتينات اللي الـDNA بيتلف حواليها اسمها:",
+     "en": "The proteins DNA winds around are called:"
+    },
+    "o": {
+     "ar": [
+      "هستونات",
+      "إنزيمات",
+      "أجسام مضادة",
+      "هرمونات"
+     ],
+     "en": [
+      "Histones",
+      "Enzymes",
+      "Antibodies",
+      "Hormones"
+     ]
+    },
+    "a": 0,
+    "ex": {
+     "ar": "الـDNA بيتلف حوالين الهستونات ويعمل نيوكليوسومات.",
+     "en": "DNA wraps around histones to form nucleosomes."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "أنهي عنصر من دول مش من العناصر الأساسية في النيوكليوتيدة؟",
+     "en": "Which element is NOT one of the main elements of a nucleotide?"
+    },
+    "o": {
+     "ar": [
+      "الكربون",
+      "الفوسفور",
+      "الحديد",
+      "النيتروجين"
+     ],
+     "en": [
+      "Carbon",
+      "Phosphorus",
+      "Iron",
+      "Nitrogen"
+     ]
+    },
+    "a": 2,
+    "ex": {
+     "ar": "النيوكليوتيدة مكوّنة من C وH وO وN وP. الحديد موجود في الهيموجلوبين.",
+     "en": "Nucleotides are made of C, H, O, N and P; iron is found in haemoglobin."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الخطوة اللي بيتعمل فيها mRNA من الجين اسمها:",
+     "en": "The step that makes mRNA from a gene is called:"
+    },
+    "o": {
+     "ar": [
+      "الترجمة",
+      "النسخ",
+      "العبور",
+      "الإخصاب"
+     ],
+     "en": [
+      "Translation",
+      "Transcription",
+      "Crossing over",
+      "Fertilisation"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "النسخ بيحصل في النواة، والترجمة في الريبوسوم.",
+     "en": "Transcription happens in the nucleus; translation at the ribosome."
+    }
+   },
+   {
+    "type": "why",
+    "q": {
+     "ar": "علل: الشريطين في الـDNA يقدروا ينفصلوا بسهولة وقت النسخ.",
+     "en": "Give a reason: DNA's two strands can separate easily for copying."
+    },
+    "ans": {
+     "ar": "لأن القواعد المتقابلة مربوطة بروابط هيدروجينية ضعيفة نسبيًا، بينما العمود الفقري مربوط بروابط تساهمية قوية.",
+     "en": "Because paired bases are held by relatively weak hydrogen bonds, while the backbone has strong covalent bonds."
+    }
+   },
+   {
+    "type": "whatif",
+    "q": {
+     "ar": "ماذا يحدث لو حصل تغيير (طفرة) في حرف واحد من جين؟",
+     "en": "What happens if one letter of a gene changes (a mutation)?"
+    },
+    "ans": {
+     "ar": "ممكن ما يحصلش أي تأثير لو الكودون الجديد بيدي نفس الحمض الأميني، أو ممكن يتغيّر حمض أميني فيتغيّر شكل البروتين ووظيفته.",
+     "en": "There may be no effect if the new codon gives the same amino acid, or one amino acid may change, altering the protein's shape and function."
+    }
+   }
+  ]
+ },
+ {
+  "id": "division",
+  "unit": {
+   "ar": "الخلية والوراثة",
+   "en": "Cell & genetics"
+  },
+  "title": {
+   "ar": "انقسام الخلية",
+   "en": "Cell division"
+  },
+  "ref": "topic:division",
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الانقسام المتساوي بيدي:",
+     "en": "Mitosis produces:"
+    },
+    "o": {
+     "ar": [
+      "4 خلايا مختلفة",
+      "خليتين متطابقتين",
+      "خلية واحدة",
+      "4 خلايا متطابقة"
+     ],
+     "en": [
+      "4 different cells",
+      "2 identical cells",
+      "1 cell",
+      "4 identical cells"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "خليتين متطابقتين فيهم 46 كروموسوم.",
+     "en": "Two identical cells with 46 chromosomes each."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "في أنهي طور الكروموسومات بتصطف في نص الخلية؟",
+     "en": "In which phase do chromosomes line up in the middle?"
+    },
+    "o": {
+     "ar": [
+      "التمهيدي",
+      "الاستوائي",
+      "الانفصالي",
+      "النهائي"
+     ],
+     "en": [
+      "Prophase",
+      "Metaphase",
+      "Anaphase",
+      "Telophase"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "في الطور الاستوائي بتقف على خط الاستواء.",
+     "en": "In metaphase they line up on the equator."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "العبور بيحصل في:",
+     "en": "Crossing over happens in:"
+    },
+    "o": {
+     "ar": [
+      "الانقسام المتساوي",
+      "التمهيدي الأول من الميوزي",
+      "الطور البيني",
+      "انقسام السيتوبلازم"
+     ],
+     "en": [
+      "Mitosis",
+      "Prophase I of meiosis",
+      "Interphase",
+      "Cytokinesis"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "الكروموسومات المتماثلة بتتبادل أجزاء في التمهيدي الأول.",
+     "en": "Homologous chromosomes swap segments in prophase I."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "كام كروموسوم في الحيوان المنوي؟",
+     "en": "How many chromosomes does a sperm cell have?"
+    },
+    "o": {
+     "ar": [
+      "46",
+      "23",
+      "22",
+      "92"
+     ],
+     "en": [
+      "46",
+      "23",
+      "22",
+      "92"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "الخلايا الجنسية فيها نص العدد: 23.",
+     "en": "Gametes have half the number: 23."
+    }
+   },
+   {
+    "type": "why",
+    "q": {
+     "ar": "علل: الخلايا الجنسية لازم تتكوّن بالانقسام الميوزي.",
+     "en": "Give a reason: gametes must form by meiosis."
+    },
+    "ans": {
+     "ar": "عشان يبقى فيها 23 كروموسوم، فلما تحصل إخصاب الزيجوت يرجع فيه 46، والعدد يفضل ثابت من جيل لجيل.",
+     "en": "So they carry 23 chromosomes; at fertilisation the zygote returns to 46, keeping the number constant across generations."
+    }
+   },
+   {
+    "type": "whatif",
+    "q": {
+     "ar": "ماذا يحدث لو الكروماتيدات ما انفصلتش صح في الطور الانفصالي؟",
+     "en": "What happens if chromatids fail to separate properly in anaphase?"
+    },
+    "ans": {
+     "ar": "الخلايا الناتجة ممكن يبقى فيها كروموسوم زيادة أو ناقص، وده ممكن يأثر على وظيفتها.",
+     "en": "Daughter cells may end up with an extra or missing chromosome, which can affect how they work."
+    }
+   }
+  ]
+ },
+ {
+  "id": "tissues",
+  "unit": {
+   "ar": "الأنسجة",
+   "en": "Tissues"
+  },
+  "title": {
+   "ar": "الأنسجة الأربعة",
+   "en": "The four tissue types"
+  },
+  "ref": "topic:tissues",
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "أنهي نسيج بيغطي الجسم ويبطن الأعضاء؟",
+     "en": "Which tissue covers the body and lines organs?"
+    },
+    "o": {
+     "ar": [
+      "الضام",
+      "الطلائي",
+      "العضلي",
+      "العصبي"
+     ],
+     "en": [
+      "Connective",
+      "Epithelial",
+      "Muscle",
+      "Nervous"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "النسيج الطلائي خلاياه متلاصقة وبيعمل أغطية وبطانات.",
+     "en": "Epithelium has tightly packed cells forming coverings and linings."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الدم يعتبر نسيج:",
+     "en": "Blood is a type of:"
+    },
+    "o": {
+     "ar": [
+      "طلائي",
+      "عضلي",
+      "ضام",
+      "عصبي"
+     ],
+     "en": [
+      "Epithelial tissue",
+      "Muscle tissue",
+      "Connective tissue",
+      "Nervous tissue"
+     ]
+    },
+    "a": 2,
+    "ex": {
+     "ar": "الدم نسيج ضام سايل، مادته بين الخلوية هي البلازما.",
+     "en": "Blood is a fluid connective tissue whose matrix is plasma."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "أنهي نوع عضلات مخطط ولا إرادي؟",
+     "en": "Which muscle type is striated and involuntary?"
+    },
+    "o": {
+     "ar": [
+      "الهيكلي",
+      "القلبي",
+      "الأملس",
+      "مافيش"
+     ],
+     "en": [
+      "Skeletal",
+      "Cardiac",
+      "Smooth",
+      "None"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "عضلة القلب مخططة لكنها لا إرادية.",
+     "en": "Cardiac muscle is striated but involuntary."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الخلايا اللي بتدعم وتحمي العصبونات اسمها:",
+     "en": "The cells that support and protect neurons are:"
+    },
+    "o": {
+     "ar": [
+      "الخلايا الدبقية",
+      "الخلايا الليفية",
+      "الخلايا الكأسية",
+      "الخلايا البانية"
+     ],
+     "en": [
+      "Glial cells",
+      "Fibroblasts",
+      "Goblet cells",
+      "Osteoblasts"
+     ]
+    },
+    "a": 0,
+    "ex": {
+     "ar": "الخلايا الدبقية بتغذي وتحمي العصبونات وبعضها بيعمل الميلين.",
+     "en": "Glial cells nourish and protect neurons; some make myelin."
+    }
+   },
+   {
+    "type": "why",
+    "q": {
+     "ar": "علل: جدار الحويصلات الهوائية مكوّن من نسيج طلائي حرشفي بسيط.",
+     "en": "Give a reason: alveolar walls are simple squamous epithelium."
+    },
+    "ans": {
+     "ar": "لأنه طبقة واحدة من خلايا مسطحة رفيعة، فالغازات بتنتشر من خلاله بسرعة.",
+     "en": "Because it is a single layer of thin, flat cells, so gases diffuse across quickly."
+    }
+   },
+   {
+    "type": "whatif",
+    "q": {
+     "ar": "ماذا يحدث لو العظم فقد الكولاجين اللي فيه؟",
+     "en": "What happens if bone loses its collagen?"
+    },
+    "ans": {
+     "ar": "العظم هيبقى هش وسهل يتكسر، لأن الكولاجين هو اللي بيدّيه مرونة.",
+     "en": "Bone becomes brittle and breaks easily, because collagen gives it flexibility."
+    }
+   }
+  ]
+ },
+ {
+  "id": "blood1",
+  "unit": {
+   "ar": "الأعضاء والدم",
+   "en": "Organs & blood"
+  },
+  "title": {
+   "ar": "مكونات الدم",
+   "en": "What blood is made of"
+  },
+  "ref": "topic:blood",
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "أكبر نسبة من حجم الدم هي:",
+     "en": "The largest share of blood volume is:"
+    },
+    "o": {
+     "ar": [
+      "كرات حمراء",
+      "بلازما",
+      "صفائح",
+      "كرات بيضاء"
+     ],
+     "en": [
+      "Red cells",
+      "Plasma",
+      "Platelets",
+      "White cells"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "البلازما حوالي 55% من حجم الدم.",
+     "en": "Plasma is about 55% of blood volume."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "العنصر اللي في الهيم وبيرتبط بالأكسجين:",
+     "en": "The element in haem that binds oxygen is:"
+    },
+    "o": {
+     "ar": [
+      "الكالسيوم",
+      "الحديد",
+      "الصوديوم",
+      "البوتاسيوم"
+     ],
+     "en": [
+      "Calcium",
+      "Iron",
+      "Sodium",
+      "Potassium"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "كل هيم فيه ذرة حديد.",
+     "en": "Each haem contains an iron atom."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "شخص فصيلته AB، في البلازما بتاعته:",
+     "en": "A person with type AB has in their plasma:"
+    },
+    "o": {
+     "ar": [
+      "ضد A",
+      "ضد B",
+      "ضد A وضد B",
+      "مافيش ضد A ولا ضد B"
+     ],
+     "en": [
+      "Anti-A",
+      "Anti-B",
+      "Anti-A and anti-B",
+      "Neither anti-A nor anti-B"
+     ]
+    },
+    "a": 3,
+    "ex": {
+     "ar": "كراته فيها A وB، فمافيش أجسام مضادة ليهم.",
+     "en": "Their cells carry A and B, so there are no antibodies against them."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الخيوط اللي بتمسك خلايا الدم وتعمل الجلطة اسمها:",
+     "en": "The threads that trap cells to form a clot are:"
+    },
+    "o": {
+     "ar": [
+      "كولاجين",
+      "فيبرين",
+      "أكتين",
+      "كيراتين"
+     ],
+     "en": [
+      "Collagen",
+      "Fibrin",
+      "Actin",
+      "Keratin"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "الفيبرينوجين بيتحوّل لفيبرين في آخر سلسلة التجلط.",
+     "en": "Fibrinogen turns into fibrin at the end of the clotting cascade."
+    }
+   },
+   {
+    "type": "why",
+    "q": {
+     "ar": "علل: لازم يتعمل اختبار توافق قبل نقل الدم.",
+     "en": "Give a reason: a compatibility test is needed before a transfusion."
+    },
+    "ans": {
+     "ar": "لأن الأجسام المضادة في دم المستقبل ممكن تهاجم كرات المتبرع لو الفصيلة مش مناسبة، فتتلزق وتتكسر.",
+     "en": "Because the recipient's antibodies may attack donor cells of an incompatible type, making them clump and burst."
+    }
+   },
+   {
+    "type": "whatif",
+    "q": {
+     "ar": "ماذا يحدث لو عدد الصفائح قل جدًا؟",
+     "en": "What happens if platelet numbers fall very low?"
+    },
+    "ans": {
+     "ar": "الدم مش هيتجلط كويس، فالنزيف هيبقى أطول وممكن تظهر كدمات بسهولة.",
+     "en": "Blood won't clot well, so bleeding lasts longer and bruises form easily."
+    }
+   }
+  ],
+  "sections": [
+   0,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "blood2",
+  "unit": {
+   "ar": "الأعضاء والدم",
+   "en": "Organs & blood"
+  },
+  "title": {
+   "ar": "القلب والأوعية وضغط الدم",
+   "en": "Heart, vessels and blood pressure"
+  },
+  "ref": "topic:blood",
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "أنهي حجرة بتضخ الدم لكل الجسم؟",
+     "en": "Which chamber pumps blood to the whole body?"
+    },
+    "o": {
+     "ar": [
+      "الأذين الأيمن",
+      "البطين الأيمن",
+      "الأذين الأيسر",
+      "البطين الأيسر"
+     ],
+     "en": [
+      "Right atrium",
+      "Right ventricle",
+      "Left atrium",
+      "Left ventricle"
+     ]
+    },
+    "a": 3,
+    "ex": {
+     "ar": "البطين الأيسر جداره أسمك عشان يضخ للجسم كله.",
+     "en": "The left ventricle has the thickest wall to pump to the whole body."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الأوعية اللي جدارها طبقة خلايا واحدة:",
+     "en": "Vessels whose wall is one cell thick:"
+    },
+    "o": {
+     "ar": [
+      "الشرايين",
+      "الأوردة",
+      "الشعيرات",
+      "الأورطي"
+     ],
+     "en": [
+      "Arteries",
+      "Veins",
+      "Capillaries",
+      "Aorta"
+     ]
+    },
+    "a": 2,
+    "ex": {
+     "ar": "الشعيرات رفيعة جدًا عشان التبادل.",
+     "en": "Capillaries are very thin to allow exchange."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "صوت 'دَب' سببه:",
+     "en": "The 'dub' sound is caused by:"
+    },
+    "o": {
+     "ar": [
+      "قفل الصمامات الهلالية",
+      "قفل الصمامات الأذينية البطينية",
+      "انقباض الأذين",
+      "فتح الأورطي"
+     ],
+     "en": [
+      "Semilunar valves closing",
+      "AV valves closing",
+      "Atrial contraction",
+      "The aorta opening"
+     ]
+    },
+    "a": 0,
+    "ex": {
+     "ar": "'لَب' = الأذينية البطينية، 'دَب' = الهلالية.",
+     "en": "'Lub' = AV valves; 'dub' = semilunar valves."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الأوعية الوحيدة اللي بتنقل دم مؤكسج من الرئة للقلب:",
+     "en": "The vessels carrying oxygenated blood from lungs to heart are:"
+    },
+    "o": {
+     "ar": [
+      "الشريان الرئوي",
+      "الأوردة الرئوية",
+      "الوريد الأجوف",
+      "الأورطي"
+     ],
+     "en": [
+      "Pulmonary artery",
+      "Pulmonary veins",
+      "Vena cava",
+      "Aorta"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "الأوردة الرئوية بتنقل دم مؤكسج، لأن الوريد بيتعرّف باتجاه الدم ناحية القلب.",
+     "en": "Pulmonary veins carry oxygenated blood; veins are defined by flowing toward the heart."
+    }
+   },
+   {
+    "type": "why",
+    "q": {
+     "ar": "علل: جدار البطين الأيسر أسمك من الأيمن.",
+     "en": "Give a reason: the left ventricle wall is thicker than the right."
+    },
+    "ans": {
+     "ar": "لأنه بيضخ الدم لكل الجسم بضغط عالي، أما الأيمن فبيضخ للرئتين القريبين بضغط أقل.",
+     "en": "Because it pumps blood to the whole body at high pressure, while the right pumps only to the nearby lungs at lower pressure."
+    }
+   },
+   {
+    "type": "whatif",
+    "q": {
+     "ar": "ماذا يحدث لو صمامات أوردة الرجل ضعفت؟",
+     "en": "What happens if the valves in leg veins weaken?"
+    },
+    "ans": {
+     "ar": "الدم هيرجع لتحت ويتجمع في الأوردة، فممكن تتمدد وتنتفخ (دوالي) والرجل تورم.",
+     "en": "Blood flows back and pools in the veins, which may stretch and bulge (varicose veins), with leg swelling."
+    }
+   }
+  ],
+  "sections": [
+   1,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "skeletal",
+  "unit": {
+   "ar": "أجهزة الجسم",
+   "en": "Body systems"
+  },
+  "title": {
+   "ar": "الجهاز الهيكلي",
+   "en": "Skeletal system"
+  },
+  "ref": "sys:skeletal",
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "كام عظمة في جسم الإنسان البالغ؟",
+     "en": "How many bones does an adult have?"
+    },
+    "o": {
+     "ar": [
+      "106",
+      "206",
+      "306",
+      "256"
+     ],
+     "en": [
+      "106",
+      "206",
+      "306",
+      "256"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "البالغ عنده 206 عظمة.",
+     "en": "An adult has 206 bones."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "فين بتتكوّن خلايا الدم؟",
+     "en": "Where are blood cells made?"
+    },
+    "o": {
+     "ar": [
+      "النخاع الأحمر",
+      "الغضروف",
+      "النخاع الأصفر",
+      "الأربطة"
+     ],
+     "en": [
+      "Red marrow",
+      "Cartilage",
+      "Yellow marrow",
+      "Ligaments"
+     ]
+    },
+    "a": 0,
+    "ex": {
+     "ar": "النخاع الأحمر بيكوّن الكرات الحمراء والبيضاء والصفائح.",
+     "en": "Red marrow makes red cells, white cells and platelets."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الخلايا اللي بتكسر العظم القديم:",
+     "en": "Cells that break down old bone:"
+    },
+    "o": {
+     "ar": [
+      "البانية",
+      "الهادمة",
+      "العظمية",
+      "الغضروفية"
+     ],
+     "en": [
+      "Osteoblasts",
+      "Osteoclasts",
+      "Osteocytes",
+      "Chondrocytes"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "الخلايا الهادمة بتكسر، والبانية بتبني.",
+     "en": "Osteoclasts break down; osteoblasts build."
+    }
+   },
+   {
+    "type": "why",
+    "q": {
+     "ar": "علل: الغضروف بطيء في الالتئام.",
+     "en": "Give a reason: cartilage heals slowly."
+    },
+    "ans": {
+     "ar": "لأنه مافيهوش أوعية دموية، فبيتغذى بالانتشار ببطء.",
+     "en": "Because it has no blood vessels and is fed slowly by diffusion."
+    }
+   },
+   {
+    "type": "whatif",
+    "q": {
+     "ar": "ماذا يحدث لو الكالسيوم في الدم قل لفترة طويلة؟",
+     "en": "What happens if blood calcium stays low for a long time?"
+    },
+    "ans": {
+     "ar": "الجسم هيسحب كالسيوم من العظام، فتضعف وتبقى أسهل في الكسر.",
+     "en": "The body draws calcium from bones, which weaken and break more easily."
+    }
+   }
+  ]
+ },
+ {
+  "id": "muscular",
+  "unit": {
+   "ar": "أجهزة الجسم",
+   "en": "Body systems"
+  },
+  "title": {
+   "ar": "الجهاز العضلي",
+   "en": "Muscular system"
+  },
+  "ref": "sys:muscular",
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "العضلات بتشتغل في أزواج متضادة لأنها:",
+     "en": "Muscles work in opposing pairs because they:"
+    },
+    "o": {
+     "ar": [
+      "بتزق بس",
+      "بتشد بس",
+      "مش بتتعب",
+      "بتشد وتزق"
+     ],
+     "en": [
+      "Can only push",
+      "Can only pull",
+      "Never tire",
+      "Pull and push"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "العضلة بتنقبض وتشد بس، فمحتاجة عضلة تانية تشد في الاتجاه العكسي.",
+     "en": "A muscle can only contract and pull, so another must pull the opposite way."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "العضلة بتتصل بالعظم عن طريق:",
+     "en": "Muscle attaches to bone by a:"
+    },
+    "o": {
+     "ar": [
+      "رباط",
+      "وتر",
+      "غضروف",
+      "عصب"
+     ],
+     "en": [
+      "Ligament",
+      "Tendon",
+      "Cartilage",
+      "Nerve"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "الوتر بيربط العضلة بالعظم، والرباط بيربط عظم بعظم.",
+     "en": "A tendon links muscle to bone; a ligament links bone to bone."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الطاقة اللازمة لانقباض العضلة تيجي من:",
+     "en": "Energy for muscle contraction comes from:"
+    },
+    "o": {
+     "ar": [
+      "ATP",
+      "DNA",
+      "الكالسيوم",
+      "الكولاجين"
+     ],
+     "en": [
+      "ATP",
+      "DNA",
+      "Calcium",
+      "Collagen"
+     ]
+    },
+    "a": 0,
+    "ex": {
+     "ar": "رؤوس الميوسين بتستخدم الـATP، والكالسيوم بيبدأ العملية.",
+     "en": "Myosin heads use ATP; calcium triggers the process."
+    }
+   },
+   {
+    "type": "why",
+    "q": {
+     "ar": "علل: بنترعش لما نبرد.",
+     "en": "Give a reason: we shiver when cold."
+    },
+    "ans": {
+     "ar": "لأن انقباض العضلات السريع بيولّد حرارة بتدفّي الجسم.",
+     "en": "Because rapid muscle contractions produce heat that warms the body."
+    }
+   },
+   {
+    "type": "whatif",
+    "q": {
+     "ar": "ماذا يحدث لو الإشارة العصبية ما وصلتش لعضلة هيكلية؟",
+     "en": "What happens if nerve signals stop reaching a skeletal muscle?"
+    },
+    "ans": {
+     "ar": "العضلة مش هتقدر تنقبض إراديًا، فالجزء ده مش هيتحرك (شلل).",
+     "en": "The muscle cannot contract voluntarily, so that part cannot move (paralysis)."
+    }
+   }
+  ]
+ },
+ {
+  "id": "nervous",
+  "unit": {
+   "ar": "أجهزة الجسم",
+   "en": "Body systems"
+  },
+  "title": {
+   "ar": "الجهاز العصبي",
+   "en": "Nervous system"
+  },
+  "ref": "sys:nervous",
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الجهاز العصبي المركزي بيتكون من:",
+     "en": "The central nervous system consists of:"
+    },
+    "o": {
+     "ar": [
+      "المخ والأعصاب",
+      "المخ والحبل الشوكي",
+      "الحبل الشوكي والأعصاب",
+      "المخ بس"
+     ],
+     "en": [
+      "Brain and nerves",
+      "Brain and spinal cord",
+      "Spinal cord and nerves",
+      "Brain only"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "المركزي = المخ والحبل الشوكي، والطرفي = الأعصاب.",
+     "en": "CNS = brain and spinal cord; PNS = nerves."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الجزء اللي بيستقبل الإشارة في العصبون:",
+     "en": "The part of a neuron that receives signals:"
+    },
+    "o": {
+     "ar": [
+      "المحور",
+      "الزوائد الشجيرية",
+      "الميلين",
+      "النهاية المحورية"
+     ],
+     "en": [
+      "Axon",
+      "Dendrites",
+      "Myelin",
+      "Axon terminal"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "الزوائد الشجيرية بتستقبل، والمحور بيوصّل.",
+     "en": "Dendrites receive; the axon transmits."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الجزء اللي بيتحكم في القلب والهضم من غير ما نفكر:",
+     "en": "The part controlling heart and digestion without thought:"
+    },
+    "o": {
+     "ar": [
+      "الجسمي",
+      "الذاتي",
+      "المخيخ",
+      "الحبل الشوكي"
+     ],
+     "en": [
+      "Somatic",
+      "Autonomic",
+      "Cerebellum",
+      "Spinal cord"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "الجهاز الذاتي لا إرادي.",
+     "en": "The autonomic system is involuntary."
+    }
+   },
+   {
+    "type": "why",
+    "q": {
+     "ar": "علل: إصابات الحبل الشوكي صعب تتعالج.",
+     "en": "Give a reason: spinal cord injuries are hard to repair."
+    },
+    "ans": {
+     "ar": "لأن معظم العصبونات الناضجة ما بتنقسمش، فمبتتعوضش بسهولة.",
+     "en": "Because most mature neurons do not divide, so they are not easily replaced."
+    }
+   },
+   {
+    "type": "whatif",
+    "q": {
+     "ar": "ماذا يحدث لو الميلين حوالين المحاور اتضرر؟",
+     "en": "What happens if the myelin around axons is damaged?"
+    },
+    "ans": {
+     "ar": "الإشارات العصبية هتبطأ أو تتقطع، فممكن يحصل ضعف أو مشاكل في الإحساس والحركة.",
+     "en": "Nerve signals slow down or fail, possibly causing weakness or problems with sensation and movement."
+    }
+   }
+  ]
+ },
+ {
+  "id": "circulatory",
+  "unit": {
+   "ar": "أجهزة الجسم",
+   "en": "Body systems"
+  },
+  "title": {
+   "ar": "الجهاز الدوري",
+   "en": "Circulatory system"
+  },
+  "ref": "sys:circulatory",
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الدورة الصغرى (الرئوية) بتودّي الدم من القلب لـ:",
+     "en": "The pulmonary circuit carries blood from the heart to the:"
+    },
+    "o": {
+     "ar": [
+      "المخ",
+      "الرئتين",
+      "الكلى",
+      "الكبد"
+     ],
+     "en": [
+      "Brain",
+      "Lungs",
+      "Kidneys",
+      "Liver"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "الدورة الرئوية: قلب ← رئتين ← قلب.",
+     "en": "Pulmonary circuit: heart → lungs → heart."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الشرايين بتتعرّف بإنها:",
+     "en": "Arteries are defined as vessels that:"
+    },
+    "o": {
+     "ar": [
+      "بتنقل دم مؤكسج",
+      "بتنقل دم بعيد عن القلب",
+      "فيها صمامات",
+      "جدارها رفيع"
+     ],
+     "en": [
+      "Carry oxygenated blood",
+      "Carry blood away from the heart",
+      "Have valves",
+      "Have thin walls"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "التعريف بالاتجاه مش بالأكسجين.",
+     "en": "The definition is by direction, not oxygen."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "خلايا الدم بتتكوّن في:",
+     "en": "Blood cells are made in:"
+    },
+    "o": {
+     "ar": [
+      "القلب",
+      "الطحال",
+      "نخاع العظم الأحمر",
+      "الكبد"
+     ],
+     "en": [
+      "The heart",
+      "The spleen",
+      "Red bone marrow",
+      "The liver"
+     ]
+    },
+    "a": 2,
+    "ex": {
+     "ar": "كل خلايا الدم أصلها خلايا جذعية في النخاع الأحمر.",
+     "en": "All blood cells come from stem cells in red marrow."
+    }
+   },
+   {
+    "type": "why",
+    "q": {
+     "ar": "علل: الشعيرات الدموية هي مكان تبادل المواد.",
+     "en": "Give a reason: capillaries are where exchange happens."
+    },
+    "ans": {
+     "ar": "لأن جدارها طبقة خلايا واحدة رفيعة، والدم بيمشي فيها ببطء، فالمواد تنتشر بسهولة.",
+     "en": "Because their walls are a single thin layer of cells and blood moves slowly through them, so substances diffuse easily."
+    }
+   },
+   {
+    "type": "whatif",
+    "q": {
+     "ar": "ماذا يحدث لو القلب وقف عن الضخ دقايق؟",
+     "en": "What happens if the heart stops pumping for minutes?"
+    },
+    "ans": {
+     "ar": "الأكسجين مش هيوصل للخلايا، والمخ بالذات بيتأثر بسرعة لأنه محتاج إمداد مستمر.",
+     "en": "Oxygen stops reaching cells; the brain is affected quickly because it needs a constant supply."
+    }
+   }
+  ]
+ },
+ {
+  "id": "respiratory",
+  "unit": {
+   "ar": "أجهزة الجسم",
+   "en": "Body systems"
+  },
+  "title": {
+   "ar": "الجهاز التنفسي",
+   "en": "Respiratory system"
+  },
+  "ref": "sys:respiratory",
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "فين بيحصل تبادل الغازات؟",
+     "en": "Where does gas exchange happen?"
+    },
+    "o": {
+     "ar": [
+      "القصبة الهوائية",
+      "الحنجرة",
+      "الحويصلات الهوائية",
+      "الشعب الهوائية"
+     ],
+     "en": [
+      "Trachea",
+      "Larynx",
+      "Alveoli",
+      "Bronchi"
+     ]
+    },
+    "a": 2,
+    "ex": {
+     "ar": "الحويصلات محاطة بشعيرات وجدارها رفيع جدًا.",
+     "en": "Alveoli are surrounded by capillaries and have very thin walls."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "العضلة الأساسية في الشهيق:",
+     "en": "The main muscle of breathing in:"
+    },
+    "o": {
+     "ar": [
+      "الحجاب الحاجز",
+      "ذات الرأسين",
+      "عضلة القلب",
+      "البطن المستقيمة"
+     ],
+     "en": [
+      "Diaphragm",
+      "Biceps",
+      "Heart muscle",
+      "Rectus abdominis"
+     ]
+    },
+    "a": 0,
+    "ex": {
+     "ar": "الحجاب الحاجز بينقبض وينزل فيكبر حجم الصدر.",
+     "en": "The diaphragm contracts and flattens, enlarging the chest."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "المادة اللي بتمنع الحويصلات تلزق:",
+     "en": "The substance that stops alveoli from collapsing:"
+    },
+    "o": {
+     "ar": [
+      "المخاط",
+      "السيرفاكتانت",
+      "الهيموجلوبين",
+      "اللعاب"
+     ],
+     "en": [
+      "Mucus",
+      "Surfactant",
+      "Haemoglobin",
+      "Saliva"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "السيرفاكتانت بيقلل التوتر السطحي.",
+     "en": "Surfactant lowers surface tension."
+    }
+   },
+   {
+    "type": "why",
+    "q": {
+     "ar": "علل: القصبة الهوائية فيها حلقات غضروفية.",
+     "en": "Give a reason: the trachea has cartilage rings."
+    },
+    "ans": {
+     "ar": "عشان تفضل مفتوحة دايمًا وما تتقفلش وقت التنفس.",
+     "en": "To keep it always open so it doesn't collapse during breathing."
+    }
+   },
+   {
+    "type": "whatif",
+    "q": {
+     "ar": "ماذا يحدث لو الأهداب في المجاري التنفسية وقفت؟",
+     "en": "What happens if the airway cilia stop moving?"
+    },
+    "ans": {
+     "ar": "المخاط والتراب والميكروبات هيتجمعوا في المجاري، فالكحة تزيد وفرصة العدوى تكبر.",
+     "en": "Mucus, dust and microbes collect in the airways, increasing coughing and infection risk."
+    }
+   }
+  ]
+ },
+ {
+  "id": "digestive",
+  "unit": {
+   "ar": "أجهزة الجسم",
+   "en": "Body systems"
+  },
+  "title": {
+   "ar": "الجهاز الهضمي",
+   "en": "Digestive system"
+  },
+  "ref": "sys:digestive",
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "معظم امتصاص الغذاء بيحصل في:",
+     "en": "Most nutrient absorption happens in the:"
+    },
+    "o": {
+     "ar": [
+      "المعدة",
+      "الأمعاء الدقيقة",
+      "الأمعاء الغليظة",
+      "المريء"
+     ],
+     "en": [
+      "Stomach",
+      "Small intestine",
+      "Large intestine",
+      "Oesophagus"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "الأمعاء الدقيقة سطحها كبير جدًا بسبب الخملات والزغيبات.",
+     "en": "The small intestine has a huge surface thanks to villi and microvilli."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الحركة الموجية اللي بتزق الأكل اسمها:",
+     "en": "The wave-like movement pushing food is:"
+    },
+    "o": {
+     "ar": [
+      "الحركة الدودية",
+      "العبور",
+      "الانتشار",
+      "الترشيح"
+     ],
+     "en": [
+      "Peristalsis",
+      "Crossing over",
+      "Diffusion",
+      "Filtration"
+     ]
+    },
+    "a": 0,
+    "ex": {
+     "ar": "الحركة الدودية انقباضات العضلات الملساء.",
+     "en": "Peristalsis is waves of smooth-muscle contraction."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "البروتينات بتتهضم لـ:",
+     "en": "Proteins are digested into:"
+    },
+    "o": {
+     "ar": [
+      "جلوكوز",
+      "أحماض أمينية",
+      "أحماض دهنية",
+      "نيوكليوتيدات"
+     ],
+     "en": [
+      "Glucose",
+      "Amino acids",
+      "Fatty acids",
+      "Nucleotides"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "البروتين سلسلة أحماض أمينية.",
+     "en": "A protein is a chain of amino acids."
+    }
+   },
+   {
+    "type": "why",
+    "q": {
+     "ar": "علل: الدم اللي جاي من الأمعاء بيروح للكبد الأول.",
+     "en": "Give a reason: blood from the intestine goes to the liver first."
+    },
+    "ans": {
+     "ar": "عشان الكبد يعالج المواد الممتصة ويخزن بعضها ويتخلص من المواد الضارة قبل ما توصل لباقي الجسم.",
+     "en": "So the liver can process absorbed substances, store some and remove harmful ones before they reach the rest of the body."
+    }
+   },
+   {
+    "type": "whatif",
+    "q": {
+     "ar": "ماذا يحدث لو بطانة المعدة ما فرزتش مخاط؟",
+     "en": "What happens if the stomach lining stops making mucus?"
+    },
+    "ans": {
+     "ar": "حمض المعدة هيهاجم جدارها نفسه ويعمل جروح (قرحة).",
+     "en": "Stomach acid attacks the stomach wall itself, causing sores (ulcers)."
+    }
+   }
+  ]
+ },
+ {
+  "id": "urinary",
+  "unit": {
+   "ar": "أجهزة الجسم",
+   "en": "Body systems"
+  },
+  "title": {
+   "ar": "الجهاز البولي",
+   "en": "Urinary system"
+  },
+  "ref": "sys:urinary",
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "وحدة الترشيح في الكلية:",
+     "en": "The filtering unit of the kidney:"
+    },
+    "o": {
+     "ar": [
+      "النفرون",
+      "الحويصلة",
+      "الأوستيون",
+      "الساركومير"
+     ],
+     "en": [
+      "Nephron",
+      "Alveolus",
+      "Osteon",
+      "Sarcomere"
+     ]
+    },
+    "a": 0,
+    "ex": {
+     "ar": "كل كلية فيها حوالي 1.3 مليون نفرون.",
+     "en": "Each kidney has about 1.3 million nephrons."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الأنبوبة اللي بتنقل البول من الكلية للمثانة:",
+     "en": "The tube carrying urine from kidney to bladder:"
+    },
+    "o": {
+     "ar": [
+      "قناة مجرى البول",
+      "الحالب",
+      "الوريد الكلوي",
+      "الوعاء الناقل"
+     ],
+     "en": [
+      "Urethra",
+      "Ureter",
+      "Renal vein",
+      "Ductus deferens"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "الحالب من الكلية للمثانة، وقناة مجرى البول من المثانة لبرّه.",
+     "en": "The ureter runs from kidney to bladder; the urethra from bladder to outside."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "نسيج المثانة اللي بيتمدد:",
+     "en": "The stretchy tissue lining the bladder:"
+    },
+    "o": {
+     "ar": [
+      "حرشفي بسيط",
+      "انتقالي",
+      "عمادي مهدب",
+      "مكعب بسيط"
+     ],
+     "en": [
+      "Simple squamous",
+      "Transitional",
+      "Ciliated columnar",
+      "Simple cuboidal"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "الطلائي الانتقالي خلاياه بتتفرد لما المثانة تتملي.",
+     "en": "Transitional cells flatten as the bladder fills."
+    }
+   },
+   {
+    "type": "why",
+    "q": {
+     "ar": "علل: الجلوكوز عادة مش بيظهر في البول.",
+     "en": "Give a reason: glucose doesn't normally appear in urine."
+    },
+    "ans": {
+     "ar": "لأن أنابيب النفرون بترجّعه كله للدم بعد الترشيح.",
+     "en": "Because the nephron tubules reabsorb all of it into the blood after filtration."
+    }
+   },
+   {
+    "type": "whatif",
+    "q": {
+     "ar": "ماذا يحدث لو الكليتين وقفوا عن الشغل؟",
+     "en": "What happens if both kidneys stop working?"
+    },
+    "ans": {
+     "ar": "الفضلات زي اليوريا والمية والأملاح هيتراكموا في الدم، وده خطير جدًا على الصحة.",
+     "en": "Wastes like urea, water and salts build up in the blood, which is very dangerous to health."
+    }
+   }
+  ]
+ },
+ {
+  "id": "endocrine",
+  "unit": {
+   "ar": "أجهزة الجسم",
+   "en": "Body systems"
+  },
+  "title": {
+   "ar": "جهاز الغدد الصماء",
+   "en": "Endocrine system"
+  },
+  "ref": "sys:endocrine",
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الهرمون اللي بيقلل السكر في الدم:",
+     "en": "The hormone that lowers blood sugar:"
+    },
+    "o": {
+     "ar": [
+      "الجلوكاجون",
+      "الإنسولين",
+      "الأدرينالين",
+      "التستوستيرون"
+     ],
+     "en": [
+      "Glucagon",
+      "Insulin",
+      "Adrenaline",
+      "Testosterone"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "الإنسولين من خلايا بيتا في البنكرياس.",
+     "en": "Insulin comes from pancreatic beta cells."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الغدة اللي بيتحكم فيها تحت المهاد مباشرة:",
+     "en": "The gland directly controlled by the hypothalamus:"
+    },
+    "o": {
+     "ar": [
+      "الدرقية",
+      "النخامية",
+      "الكظرية",
+      "الزعترية"
+     ],
+     "en": [
+      "Thyroid",
+      "Pituitary",
+      "Adrenal",
+      "Thymus"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "تحت المهاد بيتحكم في النخامية، والنخامية في غدد تانية.",
+     "en": "The hypothalamus controls the pituitary, which controls other glands."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الغدد الصماء بتفرز هرموناتها في:",
+     "en": "Endocrine glands release hormones into:"
+    },
+    "o": {
+     "ar": [
+      "قنوات",
+      "الدم",
+      "الأمعاء",
+      "الجلد"
+     ],
+     "en": [
+      "Ducts",
+      "The blood",
+      "The intestine",
+      "The skin"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "من غير قنوات، مباشرة في الدم.",
+     "en": "Directly into the blood, without ducts."
+    }
+   },
+   {
+    "type": "why",
+    "q": {
+     "ar": "علل: الهرمون بيوصل لكل الجسم لكن بيأثر على خلايا معينة بس.",
+     "en": "Give a reason: a hormone reaches the whole body but affects only certain cells."
+    },
+    "ans": {
+     "ar": "لأن الخلايا المستهدفة بس هي اللي عندها مستقبلات مناسبة للهرمون ده.",
+     "en": "Because only target cells have the matching receptors for that hormone."
+    }
+   },
+   {
+    "type": "whatif",
+    "q": {
+     "ar": "ماذا يحدث لو البنكرياس ما فرزش إنسولين كفاية؟",
+     "en": "What happens if the pancreas doesn't make enough insulin?"
+    },
+    "ans": {
+     "ar": "السكر هيزيد في الدم لأن الخلايا مش بتاخده كويس، وده اللي بيحصل في مرض السكري.",
+     "en": "Blood sugar rises because cells can't take it up well, as happens in diabetes."
+    }
+   }
+  ]
+ },
+ {
+  "id": "lymphatic",
+  "unit": {
+   "ar": "أجهزة الجسم",
+   "en": "Body systems"
+  },
+  "title": {
+   "ar": "الجهاز المناعي والليمفاوي",
+   "en": "Immune & lymphatic system"
+  },
+  "ref": "sys:lymphatic",
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الخلايا اللي بتفرز الأجسام المضادة أصلها:",
+     "en": "Antibody-secreting cells come from:"
+    },
+    "o": {
+     "ar": [
+      "الخلايا T",
+      "الخلايا B",
+      "المتعادلة",
+      "الصفائح"
+     ],
+     "en": [
+      "T cells",
+      "B cells",
+      "Neutrophils",
+      "Platelets"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "الخلايا B بتتحول لخلايا بلازمية بتفرز أجسام مضادة.",
+     "en": "B cells become plasma cells that secrete antibodies."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الخلايا T بتنضج في:",
+     "en": "T cells mature in the:"
+    },
+    "o": {
+     "ar": [
+      "الطحال",
+      "الغدة الزعترية",
+      "العقد الليمفاوية",
+      "اللوز"
+     ],
+     "en": [
+      "Spleen",
+      "Thymus",
+      "Lymph nodes",
+      "Tonsils"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "T من Thymus.",
+     "en": "T stands for thymus."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "أكتر نوع كرات دم بيضاء:",
+     "en": "The most common white blood cell:"
+    },
+    "o": {
+     "ar": [
+      "الليمفاوية",
+      "المتعادلة",
+      "الحامضية",
+      "القاعدية"
+     ],
+     "en": [
+      "Lymphocytes",
+      "Neutrophils",
+      "Eosinophils",
+      "Basophils"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "المتعادلة 50–70% من الكرات البيضاء.",
+     "en": "Neutrophils make up 50–70% of white cells."
+    }
+   },
+   {
+    "type": "why",
+    "q": {
+     "ar": "علل: التطعيم بيحمي من المرض.",
+     "en": "Give a reason: vaccination protects against disease."
+    },
+    "ans": {
+     "ar": "لأنه بيعرّف الجهاز المناعي على الميكروب من غير مرض، فبيكوّن خلايا ذاكرة تخلي الرد بعد كده أسرع وأقوى.",
+     "en": "Because it introduces the microbe to the immune system without disease, creating memory cells that make later responses faster and stronger."
+    }
+   },
+   {
+    "type": "whatif",
+    "q": {
+     "ar": "ماذا يحدث لو الأوعية الليمفاوية في منطقة اتسدت؟",
+     "en": "What happens if lymphatic vessels in an area are blocked?"
+    },
+    "ans": {
+     "ar": "السائل مش هيرجع للدم فيتجمع في الأنسجة وتورم المنطقة (وذمة).",
+     "en": "Fluid can't return to the blood, so it collects in the tissues and the area swells (oedema)."
+    }
+   }
+  ]
+ },
+ {
+  "id": "integumentary",
+  "unit": {
+   "ar": "أجهزة الجسم",
+   "en": "Body systems"
+  },
+  "title": {
+   "ar": "الجهاز الغطائي",
+   "en": "Integumentary system"
+  },
+  "ref": "sys:integumentary",
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الطبقة الخارجية للجلد اسمها:",
+     "en": "The outer layer of the skin is the:"
+    },
+    "o": {
+     "ar": [
+      "الأدمة",
+      "البشرة",
+      "تحت الجلد",
+      "العضلة"
+     ],
+     "en": [
+      "Dermis",
+      "Epidermis",
+      "Hypodermis",
+      "Muscle"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "البشرة نسيج طلائي حرشفي مصفّف.",
+     "en": "The epidermis is stratified squamous epithelium."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الصبغة اللي بتحمي من الأشعة فوق البنفسجية:",
+     "en": "The pigment that protects against UV:"
+    },
+    "o": {
+     "ar": [
+      "الهيموجلوبين",
+      "الميلانين",
+      "الكيراتين",
+      "الكولاجين"
+     ],
+     "en": [
+      "Haemoglobin",
+      "Melanin",
+      "Keratin",
+      "Collagen"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "الميلانين بيتجمع فوق النواة ويحميها.",
+     "en": "Melanin gathers over the nucleus to shield it."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الفيتامين اللي الجلد بيكوّنه بالشمس:",
+     "en": "The vitamin skin makes in sunlight:"
+    },
+    "o": {
+     "ar": [
+      "A",
+      "C",
+      "D",
+      "K"
+     ],
+     "en": [
+      "A",
+      "C",
+      "D",
+      "K"
+     ]
+    },
+    "a": 2,
+    "ex": {
+     "ar": "فيتامين D مهم لامتصاص الكالسيوم.",
+     "en": "Vitamin D is important for calcium absorption."
+    }
+   },
+   {
+    "type": "why",
+    "q": {
+     "ar": "علل: الجرح السطحي جدًا ما بينزفش.",
+     "en": "Give a reason: a very shallow scrape doesn't bleed."
+    },
+    "ans": {
+     "ar": "لأن البشرة مافيهاش أوعية دموية؛ الأوعية في الأدمة اللي تحتها.",
+     "en": "Because the epidermis has no blood vessels; they are in the dermis below."
+    }
+   },
+   {
+    "type": "whatif",
+    "q": {
+     "ar": "ماذا يحدث لو جسمك سخن جدًا؟",
+     "en": "What happens when your body gets very hot?"
+    },
+    "ans": {
+     "ar": "أوعية الجلد بتتوسع والغدد العرقية بتفرز عرق، والعرق بيتبخر فيبرّد الجسم.",
+     "en": "Skin vessels widen and sweat glands release sweat, which evaporates and cools the body."
+    }
+   }
+  ]
+ },
+ {
+  "id": "reproductive",
+  "unit": {
+   "ar": "أجهزة الجسم",
+   "en": "Body systems"
+  },
+  "title": {
+   "ar": "الجهاز التناسلي",
+   "en": "Reproductive system"
+  },
+  "ref": "sys:reproductive",
+  "quiz": [
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "مكان الإخصاب عادة:",
+     "en": "Fertilisation usually happens in the:"
+    },
+    "o": {
+     "ar": [
+      "الرحم",
+      "قناة فالوب",
+      "المبيض",
+      "المهبل"
+     ],
+     "en": [
+      "Uterus",
+      "Uterine tube",
+      "Ovary",
+      "Vagina"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "البويضة بتتخصّب عادة في قناة فالوب.",
+     "en": "The egg is usually fertilised in the uterine tube."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الخصيتين بيفرزوا هرمون:",
+     "en": "The testes secrete the hormone:"
+    },
+    "o": {
+     "ar": [
+      "الإستروجين",
+      "التستوستيرون",
+      "الإنسولين",
+      "الثيروكسين"
+     ],
+     "en": [
+      "Estrogen",
+      "Testosterone",
+      "Insulin",
+      "Thyroxine"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "التستوستيرون مسؤول عن الصفات الذكرية.",
+     "en": "Testosterone drives male characteristics."
+    }
+   },
+   {
+    "type": "mcq",
+    "q": {
+     "ar": "الزيجوت فيه كام كروموسوم؟",
+     "en": "How many chromosomes does a zygote have?"
+    },
+    "o": {
+     "ar": [
+      "23",
+      "46",
+      "92",
+      "22"
+     ],
+     "en": [
+      "23",
+      "46",
+      "92",
+      "22"
+     ]
+    },
+    "a": 1,
+    "ex": {
+     "ar": "23 من البويضة + 23 من الحيوان المنوي.",
+     "en": "23 from the egg + 23 from the sperm."
+    }
+   },
+   {
+    "type": "why",
+    "q": {
+     "ar": "علل: البويضة أكبر بكتير من الحيوان المنوي.",
+     "en": "Give a reason: the egg is much larger than the sperm."
+    },
+    "ans": {
+     "ar": "لأن فيها سيتوبلازم وغذا كتير بيغذي الجنين في أول مراحله، أما الحيوان المنوي صغير عشان يتحرك بسرعة.",
+     "en": "Because it holds abundant cytoplasm and nutrients for the early embryo, while the sperm is small to move quickly."
+    }
+   },
+   {
+    "type": "whatif",
+    "q": {
+     "ar": "ماذا يحدث لو الحيوان المنوي مافيهوش ميتوكوندريا كفاية؟",
+     "en": "What happens if a sperm lacks enough mitochondria?"
+    },
+    "ans": {
+     "ar": "مش هيلاقي طاقة كفاية يحرك ذيله، فحركته هتبقى ضعيفة ويصعب يوصل للبويضة.",
+     "en": "It won't have enough energy to beat its tail, so it moves weakly and struggles to reach the egg."
+    }
+   }
+  ]
+ }
+]

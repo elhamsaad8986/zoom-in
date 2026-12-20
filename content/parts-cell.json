@@ -1,0 +1,2834 @@
+{
+ "blood": {
+  "s": "circulatory",
+  "topic": "blood",
+  "n": {
+   "ar": "الدم",
+   "en": "Blood"
+  },
+  "e": {
+   "ar": "الدم سائل أحمر بيلف في الجسم كله، شايل أكسجين وغذا ومحاربين ضد الميكروبات.",
+   "en": "Blood is a red fluid that travels everywhere, carrying oxygen, food and germ-fighters."
+  },
+  "d": {
+   "ar": "نسيج ضام سائل بيجري جوه الأوعية الدموية.",
+   "en": "A fluid connective tissue flowing inside blood vessels."
+  },
+  "st": {
+   "ar": "بلازما (حوالي 55%) وعناصر مكوّنة (حوالي 45%): كرات دم حمراء وبيضاء وصفائح دموية.",
+   "en": "Plasma (about 55%) and formed elements (about 45%): red cells, white cells and platelets."
+  },
+  "f": {
+   "ar": "نقل الأكسجين والغذاء والهرمونات والفضلات، والدفاع عن الجسم، والتجلط، وتوزيع الحرارة.",
+   "en": "Transports oxygen, nutrients, hormones and wastes; defends the body; clots; spreads heat."
+  },
+  "h": {
+   "ar": "الهيماتوكريت هو نسبة كرات الدم الحمراء من حجم الدم، وطبيعي حوالي 37–47% في الإناث و42–52% في الذكور.",
+   "en": "Haematocrit, the percentage of blood volume made of red cells, is about 37–47% in females and 42–52% in males."
+  },
+  "x": {
+   "ar": "الدم بيمثل حوالي 8% من وزن جسم البالغ؛ متوسطه 5–6 لتر في الذكور و4–5 لتر في الإناث.",
+   "en": "Blood is about 8% of adult body weight: roughly 5–6 L in males and 4–5 L in females."
+  },
+  "src": [
+   "ap-18-1"
+  ]
+ },
+ "plasma": {
+  "s": "circulatory",
+  "topic": "blood",
+  "n": {
+   "ar": "البلازما",
+   "en": "Plasma"
+  },
+  "e": {
+   "ar": "البلازما هي الجزء السائل الأصفر الفاتح من الدم.",
+   "en": "Plasma is the pale-yellow liquid part of blood."
+  },
+  "d": {
+   "ar": "المادة بين الخلوية السائلة في الدم.",
+   "en": "The fluid extracellular matrix of blood."
+  },
+  "st": {
+   "ar": "معظمها مية، وفيها بروتينات (زي الألبيومين والجلوبيولين والفيبرينوجين) وأملاح وغذاء وهرمونات وغازات.",
+   "en": "Mostly water, with proteins (such as albumin, globulins and fibrinogen), salts, nutrients, hormones and gases."
+  },
+  "f": {
+   "ar": "حمل خلايا الدم ونقل المواد الذايبة، والمساعدة في التجلط والمناعة.",
+   "en": "Carries blood cells and dissolved substances and helps clotting and immunity."
+  },
+  "h": {
+   "ar": "الفيبرينوجين بيتحول لخيوط فيبرين وقت التجلط.",
+   "en": "Fibrinogen turns into fibrin threads during clotting."
+  },
+  "x": {
+   "ar": "بروتينات البلازما معظمها بيتعمل في الكبد.",
+   "en": "Most plasma proteins are made in the liver."
+  },
+  "src": [
+   "ap-18-1",
+   "ap-18-5"
+  ]
+ },
+ "rbc": {
+  "s": "circulatory",
+  "topic": "blood",
+  "n": {
+   "ar": "كرات الدم الحمراء",
+   "en": "Red blood cells (erythrocytes)"
+  },
+  "e": {
+   "ar": "كرات الدم الحمراء بتشيل الأكسجين لكل خلايا جسمك.",
+   "en": "Red blood cells carry oxygen to every cell in your body."
+  },
+  "d": {
+   "ar": "أكثر خلايا الدم عددًا، متخصصة في نقل الغازات.",
+   "en": "The most numerous blood cells, specialised for carrying gases."
+  },
+  "st": {
+   "ar": "قرص مقعر الوجهين، والناضجة منها مافيهاش نواة ولا ميتوكوندريا، ومليانة هيموجلوبين.",
+   "en": "A biconcave disc; mature ones lack a nucleus and mitochondria and are packed with haemoglobin."
+  },
+  "f": {
+   "ar": "نقل الأكسجين من الرئتين للأنسجة، وجزء من ثاني أكسيد الكربون في الاتجاه العكسي.",
+   "en": "Carry oxygen from the lungs to the tissues and some carbon dioxide back."
+  },
+  "h": {
+   "ar": "ليه مافيهاش نواة؟ عشان يبقى فيه مكان أكبر للهيموجلوبين، وتبقى مرنة تعدّي في الشعيرات الضيقة. ولأن مافيهاش ميتوكوندريا، ما بتستهلكش الأكسجين اللي شايلاه.",
+   "en": "Why no nucleus? It leaves more room for haemoglobin and makes the cell flexible enough to squeeze through narrow capillaries. With no mitochondria, it doesn't use up the oxygen it carries."
+  },
+  "x": {
+   "ar": "بتعيش لحد 120 يوم، وفي الميكرولتر حوالي 5.4 مليون في الذكور و4.8 مليون في الإناث. الكرة الواحدة فيها حوالي 300 مليون جزيء هيموجلوبين.",
+   "en": "They live up to 120 days; there are about 5.4 million per µL in males and 4.8 million in females, and one cell holds about 300 million haemoglobin molecules."
+  },
+  "src": [
+   "ap-18-3"
+  ]
+ },
+ "wbc": {
+  "s": "lymphatic",
+  "topic": "blood",
+  "n": {
+   "ar": "كرات الدم البيضاء",
+   "en": "White blood cells (leukocytes)"
+  },
+  "e": {
+   "ar": "كرات الدم البيضاء هي جنود جسمك اللي بتحارب الميكروبات.",
+   "en": "White blood cells are your body's soldiers that fight germs."
+  },
+  "d": {
+   "ar": "خلايا دم بتدافع عن الجسم.",
+   "en": "Blood cells that defend the body."
+  },
+  "st": {
+   "ar": "خلايا كاملة فيها نواة وعضيات، أكبر من الكرات الحمراء. أنواعها: المتعادلة والحامضية والقاعدية (حبيبية)، والليمفاوية ووحيدة النواة (غير حبيبية).",
+   "en": "Complete cells with a nucleus and organelles, larger than red cells. Types: neutrophils, eosinophils, basophils (granular), lymphocytes and monocytes (agranular)."
+  },
+  "f": {
+   "ar": "التهام الميكروبات، وتكوين الأجسام المضادة، ومقاومة العدوى والحساسية.",
+   "en": "Engulf microbes, make antibodies, and fight infection and allergy."
+  },
+  "h": {
+   "ar": "عددها 5000 لـ10,000 في الميكرولتر، والمتعادلة أكترها (50–70%).",
+   "en": "There are 5,000–10,000 per µL; neutrophils are the most common (50–70%)."
+  },
+  "x": {
+   "ar": "بتقدر تخرج من الشعيرات الدموية للأنسجة عشان توصل لمكان العدوى.",
+   "en": "They can leave capillaries and enter tissues to reach an infection."
+  },
+  "src": [
+   "ap-18-4",
+   "ap-21-1"
+  ]
+ },
+ "lymphocyte": {
+  "s": "lymphatic",
+  "n": {
+   "ar": "الخلية الليمفاوية",
+   "en": "Lymphocyte"
+  },
+  "e": {
+   "ar": "نوع من كرات الدم البيضاء بيعرف الميكروب ويفتكره.",
+   "en": "A white blood cell that recognises germs and remembers them."
+  },
+  "d": {
+   "ar": "خلية دم بيضاء مسؤولة عن المناعة المكتسبة.",
+   "en": "A white blood cell responsible for adaptive immunity."
+  },
+  "st": {
+   "ar": "نواة كبيرة في النص وحواليها طبقة رفيعة من السيتوبلازم.",
+   "en": "A large central nucleus with a thin rim of cytoplasm."
+  },
+  "f": {
+   "ar": "الخلايا B بتكوّن الأجسام المضادة، والخلايا T بتهاجم الخلايا المصابة.",
+   "en": "B cells make antibodies; T cells attack infected cells."
+  },
+  "h": {
+   "ar": "B بتنضج في نخاع العظم، وT بتنضج في الغدة الزعترية.",
+   "en": "B cells mature in bone marrow; T cells mature in the thymus."
+  },
+  "x": {
+   "ar": "بعد العدوى بيفضل منها خلايا ذاكرة بتخلي الرد أسرع المرة الجاية.",
+   "en": "After an infection, memory cells remain and make the next response faster."
+  },
+  "src": [
+   "ap-21-1"
+  ]
+ },
+ "platelets": {
+  "s": "circulatory",
+  "topic": "blood",
+  "n": {
+   "ar": "الصفائح الدموية",
+   "en": "Platelets"
+  },
+  "e": {
+   "ar": "الصفائح أجزاء صغيرة بتسد الجرح عشان يوقف النزيف.",
+   "en": "Platelets are tiny bits that plug a cut to stop bleeding."
+  },
+  "d": {
+   "ar": "أجزاء خلوية صغيرة في الدم.",
+   "en": "Small cell fragments in the blood."
+  },
+  "st": {
+   "ar": "شظايا من خلايا كبيرة في نخاع العظم اسمها الخلايا العملاقة (ميجاكاريوسيت)، مافيهاش نواة.",
+   "en": "Fragments of large bone-marrow cells called megakaryocytes; they have no nucleus."
+  },
+  "f": {
+   "ar": "تكوين سدادة عند الجرح والمساعدة في تجلط الدم.",
+   "en": "Form a plug at a wound and help blood clot."
+  },
+  "h": {
+   "ar": "قطرها 2–4 ميكرومتر، وعددها عادة حوالي 150,000 لـ160,000 في الميكرولتر.",
+   "en": "They are 2–4 µm across, typically about 150,000–160,000 per µL."
+  },
+  "x": {
+   "ar": "الخلية العملاقة الواحدة بتطلّع 2000–3000 صفيحة في عمرها.",
+   "en": "One megakaryocyte releases 2,000–3,000 platelets in its lifetime."
+  },
+  "src": [
+   "ap-18-4",
+   "ap-18-5"
+  ]
+ },
+ "endothelium": {
+  "s": "circulatory",
+  "n": {
+   "ar": "البطانة الداخلية للأوعية",
+   "en": "Endothelium"
+  },
+  "e": {
+   "ar": "طبقة ناعمة جدًا مبطنة الأوعية الدموية من جوه.",
+   "en": "A very smooth layer lining blood vessels on the inside."
+  },
+  "d": {
+   "ar": "طبقة الخلايا اللي بتبطن الأوعية الدموية والقلب.",
+   "en": "The cell layer lining blood vessels and the heart."
+  },
+  "st": {
+   "ar": "نسيج طلائي حرشفي بسيط (طبقة واحدة من خلايا مسطحة).",
+   "en": "Simple squamous epithelium (one layer of flat cells)."
+  },
+  "f": {
+   "ar": "تقليل احتكاك الدم، والتحكم في مرور المواد، والمشاركة في التجلط.",
+   "en": "Reduces friction, controls what passes through and takes part in clotting."
+  },
+  "h": {
+   "ar": "في الشعيرات هي الجدار كله تقريبًا.",
+   "en": "In capillaries it forms almost the whole wall."
+  },
+  "x": {
+   "ar": "لما تتجرح، بتتكشف ألياف تحتها بتجذب الصفائح وتبدأ التجلط.",
+   "en": "When damaged, it exposes fibres beneath that attract platelets and start clotting."
+  },
+  "src": [
+   "ap-20-1",
+   "ap-18-5"
+  ]
+ },
+ "epithelial_tissue": {
+  "s": null,
+  "topic": "tissues",
+  "n": {
+   "ar": "النسيج الطلائي",
+   "en": "Epithelial tissue"
+  },
+  "e": {
+   "ar": "النسيج الطلائي بيغطي الأسطح وبيبطن التجاويف زي ورق الحيطة.",
+   "en": "Epithelium covers surfaces and lines cavities, like wallpaper."
+  },
+  "d": {
+   "ar": "نسيج بيغطي أسطح الجسم ويبطن تجاويفه وأعضاءه المجوفة ويكوّن الغدد.",
+   "en": "Tissue that covers body surfaces, lines cavities and hollow organs, and forms glands."
+  },
+  "st": {
+   "ar": "خلايا متلاصقة جدًا فوق غشاء قاعدي، مافيهوش أوعية دموية. بيتقسم حسب عدد الطبقات (بسيط/مصفّف) وشكل الخلايا (حرشفي/مكعب/عمادي).",
+   "en": "Tightly packed cells on a basement membrane, with no blood vessels; classified by layers (simple/stratified) and cell shape (squamous/cuboidal/columnar)."
+  },
+  "f": {
+   "ar": "الحماية، والامتصاص، والإفراز، والترشيح.",
+   "en": "Protection, absorption, secretion and filtration."
+  },
+  "h": {
+   "ar": "البسيط (طبقة واحدة) بيناسب الامتصاص والانتشار، والمصفّف بيناسب الحماية من الاحتكاك.",
+   "en": "Simple (one layer) suits absorption and diffusion; stratified suits protection from friction."
+  },
+  "x": {
+   "ar": "بيتغذى بالانتشار من النسيج الضام اللي تحته، وخلاياه بتتجدد بسرعة.",
+   "en": "It is nourished by diffusion from the connective tissue below, and its cells renew quickly."
+  },
+  "src": [
+   "ap-4-2",
+   "ap-4-1"
+  ]
+ },
+ "basement_membrane": {
+  "s": null,
+  "topic": "tissues",
+  "n": {
+   "ar": "الغشاء القاعدي",
+   "en": "Basement membrane"
+  },
+  "e": {
+   "ar": "طبقة رفيعة قاعدين عليها خلايا النسيج الطلائي.",
+   "en": "A thin sheet that epithelial cells sit on."
+  },
+  "d": {
+   "ar": "طبقة رقيقة بين النسيج الطلائي والنسيج الضام.",
+   "en": "A thin layer between epithelium and connective tissue."
+  },
+  "st": {
+   "ar": "بروتينات وألياف بيفرزها النسيج الطلائي والنسيج الضام.",
+   "en": "Proteins and fibres made by both the epithelium and the connective tissue."
+  },
+  "f": {
+   "ar": "تثبيت النسيج الطلائي ودعمه، والتحكم في مرور المواد.",
+   "en": "Anchors and supports epithelium and controls what passes through."
+  },
+  "h": {
+   "ar": "المواد الغذائية بتعدّي منه بالانتشار للخلايا الطلائية.",
+   "en": "Nutrients diffuse across it to the epithelial cells."
+  },
+  "x": {
+   "ar": "لو خلايا سرطانية عدّت الغشاء القاعدي بيبقى اسمه ورم غازي.",
+   "en": "Cancer cells that cross the basement membrane are called invasive."
+  },
+  "src": [
+   "ap-4-2"
+  ]
+ },
+ "connective_tissue": {
+  "s": null,
+  "topic": "tissues",
+  "n": {
+   "ar": "النسيج الضام",
+   "en": "Connective tissue"
+  },
+  "e": {
+   "ar": "النسيج الضام بيربط أجزاء الجسم ببعض وبيسندها.",
+   "en": "Connective tissue binds body parts together and supports them."
+  },
+  "d": {
+   "ar": "نسيج خلاياه متباعدة جوه مادة بين خلوية كتير.",
+   "en": "Tissue whose cells are scattered in plenty of extracellular matrix."
+  },
+  "st": {
+   "ar": "خلايا (زي الخلايا الليفية) + مادة بين خلوية فيها ألياف (كولاجين ومرنة) ومادة أساسية.",
+   "en": "Cells (such as fibroblasts) in a matrix of fibres (collagen, elastic) and ground substance."
+  },
+  "f": {
+   "ar": "الربط والدعم والحماية وتخزين الدهون ونقل المواد.",
+   "en": "Binding, support, protection, fat storage and transport."
+  },
+  "h": {
+   "ar": "أنواعه كتير: الضام المفكك والكثيف، والدهني، والغضروف، والعظم، والدم.",
+   "en": "Its types include loose and dense connective tissue, adipose tissue, cartilage, bone and blood."
+  },
+  "x": {
+   "ar": "نوع المادة بين الخلوية هو اللي بيحدد خواصه: سايلة في الدم، ومتكلّسة في العظم.",
+   "en": "Its matrix decides its properties: liquid in blood, mineralised in bone."
+  },
+  "src": [
+   "ap-4-3"
+  ]
+ },
+ "collagen": {
+  "s": null,
+  "topic": "tissues",
+  "n": {
+   "ar": "ألياف الكولاجين",
+   "en": "Collagen fibres"
+  },
+  "e": {
+   "ar": "ألياف قوية زي الحبال بتدي الأنسجة متانة.",
+   "en": "Tough, rope-like fibres that make tissues strong."
+  },
+  "d": {
+   "ar": "أكثر الألياف انتشارًا في النسيج الضام.",
+   "en": "The most common fibres in connective tissue."
+  },
+  "st": {
+   "ar": "بروتين على شكل ألياف متجمعة في حزم.",
+   "en": "A protein arranged in fibres bundled together."
+  },
+  "f": {
+   "ar": "مقاومة الشد في الأوتار والأربطة والجلد والعظم.",
+   "en": "Resist pulling forces in tendons, ligaments, skin and bone."
+  },
+  "h": {
+   "ar": "بتفرزها الخلايا الليفية.",
+   "en": "Fibroblasts make them."
+  },
+  "x": {
+   "ar": "تكوين الكولاجين محتاج فيتامين C.",
+   "en": "Making collagen requires vitamin C."
+  },
+  "src": [
+   "ap-4-3"
+  ]
+ },
+ "adipocyte": {
+  "s": null,
+  "topic": "tissues",
+  "n": {
+   "ar": "الخلية الدهنية",
+   "en": "Adipocyte (fat cell)"
+  },
+  "e": {
+   "ar": "خلية بتخزّن الدهون للطاقة.",
+   "en": "A cell that stores fat for energy."
+  },
+  "d": {
+   "ar": "خلية النسيج الدهني.",
+   "en": "The cell of adipose tissue."
+  },
+  "st": {
+   "ar": "نقطة دهن كبيرة بتزق النواة للطرف.",
+   "en": "One big fat droplet pushes the nucleus to the edge."
+  },
+  "f": {
+   "ar": "تخزين الطاقة، والعزل الحراري، وحماية الأعضاء من الصدمات.",
+   "en": "Stores energy, insulates and cushions organs."
+  },
+  "h": {
+   "ar": "النسيج الدهني نوع من النسيج الضام.",
+   "en": "Adipose tissue is a type of connective tissue."
+  },
+  "x": {
+   "ar": "النسيج الدهني كمان بيفرز هرمونات بتأثر على الشهية والأيض.",
+   "en": "Adipose tissue also releases hormones that affect appetite and metabolism."
+  },
+  "src": [
+   "ap-4-3"
+  ]
+ },
+ "skeletal_muscle_tissue": {
+  "s": "muscular",
+  "topic": "tissues",
+  "n": {
+   "ar": "النسيج العضلي الهيكلي",
+   "en": "Skeletal muscle tissue"
+  },
+  "e": {
+   "ar": "العضلات اللي بتحركها بإرادتك.",
+   "en": "The muscles you move on purpose."
+  },
+  "d": {
+   "ar": "نسيج عضلي متصل بالعظام وبيتحرك بالإرادة.",
+   "en": "Muscle tissue attached to bones, under voluntary control."
+  },
+  "st": {
+   "ar": "ألياف طويلة أسطوانية مخططة، في كل ليفة أنوية كتير على الأطراف.",
+   "en": "Long, cylindrical, striated fibres, each with many nuclei at the edge."
+  },
+  "f": {
+   "ar": "حركة الجسم، والوقفة، وتوليد الحرارة.",
+   "en": "Body movement, posture and heat production."
+  },
+  "h": {
+   "ar": "التخطيط جاي من ترتيب خيوط الأكتين والميوسين في الساركوميرات.",
+   "en": "The stripes come from actin and myosin filaments arranged in sarcomeres."
+  },
+  "x": {
+   "ar": "الليفة الواحدة بتتكون من اندماج خلايا كتير أثناء النمو، عشان كده فيها أنوية كتير.",
+   "en": "Each fibre forms from many cells fusing during development, so it has many nuclei."
+  },
+  "src": [
+   "ap-4-4",
+   "ap-10-2"
+  ]
+ },
+ "cardiac_muscle_tissue": {
+  "s": "circulatory",
+  "topic": "tissues",
+  "n": {
+   "ar": "النسيج العضلي القلبي",
+   "en": "Cardiac muscle tissue"
+  },
+  "e": {
+   "ar": "عضلة القلب اللي بتنبض لوحدها طول العمر.",
+   "en": "The heart muscle that beats by itself your whole life."
+  },
+  "d": {
+   "ar": "نسيج عضلي موجود في جدار القلب بس.",
+   "en": "Muscle tissue found only in the heart wall."
+  },
+  "st": {
+   "ar": "خلايا قصيرة متفرعة مخططة، في كل خلية نواة واحدة في النص، ومتصلة ببعض بأقراص بينية.",
+   "en": "Short, branched, striated cells, each with one central nucleus, joined by intercalated discs."
+  },
+  "f": {
+   "ar": "انقباض القلب لضخ الدم، وده بيحصل لا إراديًا.",
+   "en": "Contracts the heart to pump blood, involuntarily."
+  },
+  "h": {
+   "ar": "الأقراص البينية بتخلي الإشارة الكهربائية تنتقل بسرعة فالقلب ينقبض كوحدة واحدة.",
+   "en": "Intercalated discs let electrical signals spread fast, so the heart contracts as one unit."
+  },
+  "x": {
+   "ar": "خلاياها فيها ميتوكوندريا كتير جدًا لأنها بتشتغل من غير راحة.",
+   "en": "Its cells are packed with mitochondria because they never rest."
+  },
+  "src": [
+   "ap-4-4",
+   "ap-19-1"
+  ]
+ },
+ "intercalated_disc": {
+  "s": "circulatory",
+  "topic": "tissues",
+  "n": {
+   "ar": "القرص البيني",
+   "en": "Intercalated disc"
+  },
+  "e": {
+   "ar": "وصلة بين خلايا عضلة القلب.",
+   "en": "A joint between heart muscle cells."
+  },
+  "d": {
+   "ar": "منطقة اتصال خاصة بين خلايا العضلة القلبية.",
+   "en": "A special junction between cardiac muscle cells."
+  },
+  "st": {
+   "ar": "فيها وصلات بتربط الخلايا بقوة ووصلات فجوية بتسمح بمرور الأيونات.",
+   "en": "Contains junctions that hold cells firmly and gap junctions that let ions pass."
+  },
+  "f": {
+   "ar": "نقل الإشارة الكهربائية بسرعة من خلية للتانية، وربط الخلايا وقت الانقباض.",
+   "en": "Pass electrical signals quickly from cell to cell and hold cells together during contraction."
+  },
+  "h": {
+   "ar": "بيظهر تحت الميكروسكوب كخط غامق بين الخلايا.",
+   "en": "Under a microscope it appears as a dark line between cells."
+  },
+  "x": {
+   "ar": "بسببه العضلة القلبية بتشتغل زي 'خلية واحدة كبيرة' وظيفيًا.",
+   "en": "Because of it, cardiac muscle behaves functionally like one large unit."
+  },
+  "src": [
+   "ap-4-4"
+  ]
+ },
+ "smooth_muscle_tissue": {
+  "s": null,
+  "topic": "tissues",
+  "n": {
+   "ar": "النسيج العضلي الأملس",
+   "en": "Smooth muscle tissue"
+  },
+  "e": {
+   "ar": "عضلات بتشتغل لوحدها في جدران الأعضاء زي المعدة والأوعية.",
+   "en": "Muscles that work on their own in walls of organs like the stomach and vessels."
+  },
+  "d": {
+   "ar": "نسيج عضلي غير مخطط ولا إرادي.",
+   "en": "Non-striated, involuntary muscle tissue."
+  },
+  "st": {
+   "ar": "خلايا مغزلية الشكل (عريضة في النص ورفيعة على الأطراف) فيها نواة واحدة.",
+   "en": "Spindle-shaped cells (wide in the middle, tapered at the ends) with one nucleus."
+  },
+  "f": {
+   "ar": "تحريك المواد في الأعضاء المجوفة، والتحكم في قطر الأوعية والشعب الهوائية.",
+   "en": "Moves material through hollow organs and controls the width of vessels and airways."
+  },
+  "h": {
+   "ar": "موجودة في جدار القناة الهضمية والأوعية الدموية والمثانة والرحم.",
+   "en": "Found in the walls of the gut, blood vessels, bladder and uterus."
+  },
+  "x": {
+   "ar": "انقباضها أبطأ لكنه بيستمر مدة أطول من العضلة الهيكلية.",
+   "en": "It contracts more slowly but can sustain contraction longer than skeletal muscle."
+  },
+  "src": [
+   "ap-4-4",
+   "ap-10-1"
+  ]
+ },
+ "nervous_tissue": {
+  "s": "nervous",
+  "topic": "tissues",
+  "n": {
+   "ar": "النسيج العصبي",
+   "en": "Nervous tissue"
+  },
+  "e": {
+   "ar": "النسيج اللي بينقل الرسايل الكهربائية في الجسم.",
+   "en": "The tissue that carries electrical messages in the body."
+  },
+  "d": {
+   "ar": "النسيج المكوّن للمخ والحبل الشوكي والأعصاب.",
+   "en": "The tissue making up the brain, spinal cord and nerves."
+  },
+  "st": {
+   "ar": "خلايا عصبية (عصبونات) وخلايا داعمة (الخلايا الدبقية).",
+   "en": "Neurons plus supporting neuroglia (glial cells)."
+  },
+  "f": {
+   "ar": "استقبال المؤثرات، ونقل الإشارات العصبية، ومعالجة المعلومات.",
+   "en": "Receives stimuli, conducts nerve impulses and processes information."
+  },
+  "h": {
+   "ar": "الخلايا الدبقية بتغذي العصبونات وتحميها وتعمل غلاف الميلين.",
+   "en": "Glial cells nourish and protect neurons and form myelin."
+  },
+  "x": {
+   "ar": "الإشارة العصبية تغيّر كهربائي سريع بيمشي على غشاء المحور.",
+   "en": "A nerve impulse is a rapid electrical change travelling along the axon membrane."
+  },
+  "src": [
+   "ap-4-5",
+   "ap-12-2"
+  ]
+ },
+ "neuron": {
+  "s": "nervous",
+  "topic": "tissues",
+  "n": {
+   "ar": "الخلية العصبية (العصبون)",
+   "en": "Neuron"
+  },
+  "e": {
+   "ar": "الخلية العصبية بتبعت رسايل بسرعة كبيرة.",
+   "en": "A nerve cell sends messages very fast."
+  },
+  "d": {
+   "ar": "الوحدة الأساسية للجهاز العصبي.",
+   "en": "The basic unit of the nervous system."
+  },
+  "st": {
+   "ar": "جسم خلية فيه النواة، وزوائد شجيرية بتستقبل الإشارات، ومحور واحد طويل بينقلها.",
+   "en": "A cell body with the nucleus, branching dendrites that receive signals, and one long axon that sends them."
+  },
+  "f": {
+   "ar": "استقبال الإشارات ونقلها لخلايا عصبية تانية أو لعضلات أو غدد.",
+   "en": "Receives signals and passes them to other neurons, muscles or glands."
+  },
+  "h": {
+   "ar": "شكلها الطويل بيسمح بنقل الإشارة لمسافات طويلة في الجسم.",
+   "en": "Its long shape lets it carry signals over long distances."
+  },
+  "x": {
+   "ar": "الإشارة بتنتقل للخلية اللي بعدها عند منطقة اسمها التشابك العصبي، غالبًا بمواد كيميائية.",
+   "en": "The signal passes to the next cell at a synapse, usually by chemical messengers."
+  },
+  "src": [
+   "ap-4-5",
+   "ap-12-2"
+  ]
+ },
+ "neuroglia": {
+  "s": "nervous",
+  "topic": "tissues",
+  "n": {
+   "ar": "الخلايا الدبقية",
+   "en": "Neuroglia (glial cells)"
+  },
+  "e": {
+   "ar": "خلايا بتساعد وتحمي الخلايا العصبية.",
+   "en": "Cells that help and protect nerve cells."
+  },
+  "d": {
+   "ar": "الخلايا الداعمة في النسيج العصبي.",
+   "en": "The supporting cells of nervous tissue."
+  },
+  "st": {
+   "ar": "أنواع مختلفة، أصغر من العصبونات وعددها أكبر.",
+   "en": "Several types; smaller and more numerous than neurons."
+  },
+  "f": {
+   "ar": "دعم العصبونات وتغذيتها، وتكوين الميلين، والدفاع ضد الميكروبات في الجهاز العصبي.",
+   "en": "Support and nourish neurons, form myelin and defend the nervous system."
+  },
+  "h": {
+   "ar": "في الجهاز المركزي أنواع غير اللي في الطرفي.",
+   "en": "The CNS and PNS have different kinds."
+  },
+  "x": {
+   "ar": "الخلايا الدبقية بتقدر تنقسم، على عكس معظم العصبونات الناضجة.",
+   "en": "Glial cells can divide, unlike most mature neurons."
+  },
+  "src": [
+   "ap-12-2"
+  ]
+ },
+ "compact_bone": {
+  "s": "skeletal",
+  "topic": "tissues",
+  "n": {
+   "ar": "العظم الكثيف",
+   "en": "Compact bone"
+  },
+  "e": {
+   "ar": "العظم الكثيف هو الجزء الصلب القوي من العظمة.",
+   "en": "Compact bone is the hard, strong part of a bone."
+  },
+  "d": {
+   "ar": "نسيج ضام صلب بيكوّن الطبقة الخارجية للعظام.",
+   "en": "Hard connective tissue forming the outer layer of bones."
+  },
+  "st": {
+   "ar": "وحدات أسطوانية (أوستيونات) فيها حلقات من المادة العظمية حوالين قناة مركزية فيها أوعية وأعصاب.",
+   "en": "Cylindrical osteons: rings of bone matrix around a central canal with vessels and nerves."
+  },
+  "f": {
+   "ar": "الدعم والحماية ومقاومة الضغط.",
+   "en": "Support, protection and resistance to compression."
+  },
+  "h": {
+   "ar": "المادة العظمية فيها أملاح كالسيوم بتدي صلابة وكولاجين بيدي مرونة.",
+   "en": "Bone matrix contains calcium salts for hardness and collagen for flexibility."
+  },
+  "x": {
+   "ar": "العظم بيخزّن الكالسيوم والفوسفات وبيطلّعهم للدم وقت الحاجة.",
+   "en": "Bone stores calcium and phosphate and releases them into the blood when needed."
+  },
+  "src": [
+   "ap-6-3",
+   "ap-4-3"
+  ]
+ },
+ "osteon": {
+  "s": "skeletal",
+  "topic": "tissues",
+  "n": {
+   "ar": "الأوستيون (جهاز هافرس)",
+   "en": "Osteon (Haversian system)"
+  },
+  "e": {
+   "ar": "الأوستيون زي أنبوبة من حلقات عظم حوالين قناة.",
+   "en": "An osteon is like a tube of bone rings around a channel."
+  },
+  "d": {
+   "ar": "الوحدة التركيبية للعظم الكثيف.",
+   "en": "The structural unit of compact bone."
+  },
+  "st": {
+   "ar": "صفائح عظمية دايرية حوالين القناة المركزية، وبينها فجوات فيها خلايا عظمية.",
+   "en": "Circular bone layers (lamellae) around the central canal, with osteocytes in small spaces between them."
+  },
+  "f": {
+   "ar": "إعطاء العظم قوة، وتوصيل الغذاء للخلايا العظمية.",
+   "en": "Gives bone strength and brings nutrients to bone cells."
+  },
+  "h": {
+   "ar": "قنوات دقيقة بتوصّل بين الخلايا العظمية والقناة المركزية.",
+   "en": "Tiny channels connect the osteocytes to the central canal."
+  },
+  "x": {
+   "ar": "الأوستيونات بتمتد بالطول مع محور العظمة فبتقاوم الضغط.",
+   "en": "Osteons run along the bone's long axis, resisting compression."
+  },
+  "src": [
+   "ap-6-3"
+  ]
+ },
+ "osteocyte": {
+  "s": "skeletal",
+  "topic": "tissues",
+  "n": {
+   "ar": "الخلية العظمية",
+   "en": "Osteocyte"
+  },
+  "e": {
+   "ar": "خلية عايشة جوه العظم الصلب.",
+   "en": "A living cell inside hard bone."
+  },
+  "d": {
+   "ar": "الخلية الناضجة الأساسية في العظم.",
+   "en": "The main mature cell of bone."
+  },
+  "st": {
+   "ar": "خلية في فجوة صغيرة، ليها زوائد رفيعة بتوصلها بالخلايا اللي جنبها.",
+   "en": "A cell sitting in a small space, with thin extensions linking it to neighbours."
+  },
+  "f": {
+   "ar": "الحفاظ على المادة العظمية ومتابعة حالتها.",
+   "en": "Maintains the bone matrix and monitors it."
+  },
+  "h": {
+   "ar": "العظم كمان فيه خلايا بانية بتكوّن عظم جديد وخلايا هادمة بتكسره.",
+   "en": "Bone also has osteoblasts that build new bone and osteoclasts that break it down."
+  },
+  "x": {
+   "ar": "التوازن بين البناء والهدم بيخلي العظم يتجدد ويتشكل طول الحياة.",
+   "en": "The balance of building and breakdown lets bone remodel throughout life."
+  },
+  "src": [
+   "ap-6-3"
+  ]
+ },
+ "alveoli": {
+  "s": "respiratory",
+  "n": {
+   "ar": "الحويصلات الهوائية",
+   "en": "Alveoli"
+  },
+  "e": {
+   "ar": "أكياس هوا صغيرة جدًا في الرئة، فيها الأكسجين بيدخل الدم.",
+   "en": "Tiny air sacs in the lungs where oxygen enters the blood."
+  },
+  "d": {
+   "ar": "أكياس صغيرة في نهاية الممرات الهوائية.",
+   "en": "Small sacs at the ends of the airways."
+  },
+  "st": {
+   "ar": "جدارها رفيع جدًا من نسيج طلائي حرشفي بسيط، ومحاطة بشبكة شعيرات دموية.",
+   "en": "Very thin walls of simple squamous epithelium wrapped in a capillary network."
+  },
+  "f": {
+   "ar": "تبادل الغازات بين الهوا والدم.",
+   "en": "Exchange gases between air and blood."
+  },
+  "h": {
+   "ar": "المكان اللي جدار الحويصلة وجدار الشعيرة بيتقابلوا فيه اسمه الغشاء التنفسي.",
+   "en": "Where alveolar and capillary walls meet is called the respiratory membrane."
+  },
+  "x": {
+   "ar": "خلايا معينة فيها بتفرز مادة (السيرفاكتانت) بتمنع الحويصلات إنها تلزق في بعض.",
+   "en": "Some of their cells secrete surfactant, which stops the alveoli collapsing."
+  },
+  "src": [
+   "ap-22-1",
+   "ap-22-4"
+  ]
+ },
+ "cell": {
+  "s": null,
+  "topic": "cell",
+  "n": {
+   "ar": "الخلية",
+   "en": "Cell"
+  },
+  "e": {
+   "ar": "الخلية هي أصغر وحدة حية، وجسمك متكوّن من عدد هائل منها.",
+   "en": "A cell is the smallest living unit; your body is made of an enormous number of them."
+  },
+  "d": {
+   "ar": "الوحدة الأساسية في تركيب ووظيفة الكائنات الحية.",
+   "en": "The basic unit of structure and function of living things."
+  },
+  "st": {
+   "ar": "غشاء خلوي من برّه، وسيتوبلازم فيه عضيات، ونواة فيها المادة الوراثية.",
+   "en": "A cell membrane outside, cytoplasm with organelles, and a nucleus holding the genetic material."
+  },
+  "f": {
+   "ar": "كل وظايف الحياة: التغذية والطاقة والنمو والتكاثر والاستجابة.",
+   "en": "All the functions of life: nutrition, energy, growth, reproduction and response."
+  },
+  "h": {
+   "ar": "خلايا الجسم بتتخصص فيبقى شكلها مناسب لوظيفتها.",
+   "en": "Body cells specialise, so their shape suits their job."
+  },
+  "x": {
+   "ar": "كل خلايا الجسم فيها نفس الـDNA تقريبًا، لكن كل نوع بيشغّل جينات مختلفة.",
+   "en": "Almost all body cells hold the same DNA, but each type switches on different genes."
+  },
+  "src": [
+   "ap-3-2",
+   "bio-4-3"
+  ]
+ },
+ "cytoplasm": {
+  "s": null,
+  "topic": "cell",
+  "n": {
+   "ar": "السيتوبلازم",
+   "en": "Cytoplasm"
+  },
+  "e": {
+   "ar": "السائل اللي جوه الخلية وسابحة فيه العضيات.",
+   "en": "The jelly inside the cell where organelles float."
+  },
+  "d": {
+   "ar": "كل محتويات الخلية بين الغشاء الخلوي والنواة.",
+   "en": "Everything inside the cell between the membrane and the nucleus."
+  },
+  "st": {
+   "ar": "سائل (العصارة الخلوية) فيه العضيات وهيكل خلوي من خيوط بروتينية.",
+   "en": "A fluid (cytosol) containing organelles and a cytoskeleton of protein filaments."
+  },
+  "f": {
+   "ar": "مكان معظم التفاعلات الكيميائية في الخلية.",
+   "en": "Where most of the cell's chemical reactions happen."
+  },
+  "h": {
+   "ar": "الهيكل الخلوي بيحافظ على شكل الخلية وبيحرّك العضيات.",
+   "en": "The cytoskeleton keeps the cell's shape and moves organelles."
+  },
+  "x": {
+   "ar": "أول مراحل تكسير الجلوكوز للطاقة بتحصل في السيتوبلازم قبل الميتوكوندريا.",
+   "en": "The first steps of breaking down glucose happen in the cytoplasm, before the mitochondria."
+  },
+  "src": [
+   "ap-3-2"
+  ]
+ },
+ "cell_membrane": {
+  "s": null,
+  "topic": "cell",
+  "n": {
+   "ar": "الغشاء الخلوي (البلازمي)",
+   "en": "Cell (plasma) membrane"
+  },
+  "e": {
+   "ar": "الغشاء الخلوي زي بوابة بتتحكم في اللي يدخل ويخرج من الخلية.",
+   "en": "The cell membrane is a gate that controls what goes in and out."
+  },
+  "d": {
+   "ar": "الغلاف الخارجي للخلية.",
+   "en": "The outer boundary of the cell."
+  },
+  "st": {
+   "ar": "طبقتين من الفوسفوليبيدات فيهم بروتينات، ومعاهم كوليسترول وكربوهيدرات.",
+   "en": "A phospholipid bilayer with embedded proteins, plus cholesterol and carbohydrates."
+  },
+  "f": {
+   "ar": "حماية الخلية والتحكم في مرور المواد (اختياري النفاذية)، والتواصل مع الخلايا التانية.",
+   "en": "Protects the cell, controls what passes (selectively permeable) and communicates with other cells."
+  },
+  "h": {
+   "ar": "المواد بتعدّي بالانتشار أو عن طريق بروتينات ناقلة، وبعضها بيحتاج طاقة (النقل النشط).",
+   "en": "Substances cross by diffusion or through transport proteins; some need energy (active transport)."
+  },
+  "x": {
+   "ar": "رؤوس الفوسفوليبيدات محبة للمية وذيولها كارهة ليها، فبيترتبوا في طبقتين تلقائيًا.",
+   "en": "Phospholipid heads are water-loving and tails water-fearing, so they arrange themselves into a bilayer."
+  },
+  "src": [
+   "ap-3-1",
+   "bio-4-3"
+  ]
+ },
+ "nucleus": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "النواة",
+   "en": "Nucleus"
+  },
+  "e": {
+   "ar": "النواة هي مركز قيادة الخلية وفيها الـDNA.",
+   "en": "The nucleus is the cell's command centre and holds the DNA."
+  },
+  "d": {
+   "ar": "أكبر عضية في الخلية، فيها معظم المادة الوراثية.",
+   "en": "The largest organelle, containing most of the genetic material."
+  },
+  "st": {
+   "ar": "غلاف نووي مزدوج فيه ثقوب، ونوية، وكروماتين (DNA ملفوف حوالين بروتينات).",
+   "en": "A double nuclear envelope with pores, a nucleolus and chromatin (DNA wound around proteins)."
+  },
+  "f": {
+   "ar": "تخزين الـDNA والتحكم في نشاط الخلية عن طريق التحكم في تكوين البروتينات.",
+   "en": "Stores DNA and controls the cell by controlling which proteins are made."
+  },
+  "h": {
+   "ar": "الخلايا الجسدية في الإنسان فيها 46 كروموسوم (23 زوج)، والجاميتات فيها 23.",
+   "en": "Human body cells have 46 chromosomes (23 pairs); gametes have 23."
+  },
+  "x": {
+   "ar": "كرات الدم الحمراء الناضجة بتطرد نواتها وهي بتنضج في نخاع العظم.",
+   "en": "Red blood cells eject their nucleus as they mature in the bone marrow."
+  },
+  "src": [
+   "ap-3-3",
+   "mp-chromosome",
+   "ap-18-3"
+  ]
+ },
+ "nuclear_envelope": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "الغلاف النووي",
+   "en": "Nuclear envelope"
+  },
+  "e": {
+   "ar": "غشا بيحيط بالنواة وبيحمي الـDNA.",
+   "en": "A wrapper around the nucleus that protects the DNA."
+  },
+  "d": {
+   "ar": "الغشاء المحيط بالنواة.",
+   "en": "The membrane surrounding the nucleus."
+  },
+  "st": {
+   "ar": "غشاءين (مزدوج) فيهم ثقوب نووية.",
+   "en": "Two membranes (double) pierced by nuclear pores."
+  },
+  "f": {
+   "ar": "فصل محتويات النواة عن السيتوبلازم، والتحكم في المرور بين الاتنين.",
+   "en": "Separates the nucleus from the cytoplasm and controls traffic between them."
+  },
+  "h": {
+   "ar": "الغشاء الخارجي متصل بالشبكة الإندوبلازمية الخشنة.",
+   "en": "Its outer membrane is continuous with the rough ER."
+  },
+  "x": {
+   "ar": "بيتفكك في أول الانقسام وبيتكون تاني في آخره.",
+   "en": "It breaks down early in cell division and re-forms at the end."
+  },
+  "src": [
+   "ap-3-3"
+  ]
+ },
+ "nuclear_pore": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "الثقوب النووية",
+   "en": "Nuclear pores"
+  },
+  "e": {
+   "ar": "فتحات صغيرة في غلاف النواة.",
+   "en": "Little openings in the nuclear envelope."
+  },
+  "d": {
+   "ar": "قنوات في الغلاف النووي.",
+   "en": "Channels through the nuclear envelope."
+  },
+  "st": {
+   "ar": "مجموعات بروتينية بتكوّن فتحة.",
+   "en": "Protein complexes forming an opening."
+  },
+  "f": {
+   "ar": "خروج الـmRNA والريبوسومات من النواة ودخول البروتينات ليها.",
+   "en": "Let mRNA and ribosome parts out and proteins in."
+  },
+  "h": {
+   "ar": "بتتحكم في اللي يعدّي، مش أي حاجة بتعدّي.",
+   "en": "They control what passes; not everything can cross."
+  },
+  "x": {
+   "ar": "الـmRNA لازم يخرج منها عشان يتترجم عند الريبوسومات.",
+   "en": "mRNA must leave through them to be translated at ribosomes."
+  },
+  "src": [
+   "ap-3-3",
+   "ap-3-4"
+  ]
+ },
+ "nucleolus": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "النوية",
+   "en": "Nucleolus"
+  },
+  "e": {
+   "ar": "نقطة غامقة جوه النواة بتعمل أجزاء الريبوسومات.",
+   "en": "A dark spot in the nucleus that makes ribosome parts."
+  },
+  "d": {
+   "ar": "منطقة كثيفة جوه النواة.",
+   "en": "A dense region inside the nucleus."
+  },
+  "st": {
+   "ar": "مالهاش غشاء، فيها DNA وRNA وبروتينات.",
+   "en": "Has no membrane; contains DNA, RNA and proteins."
+  },
+  "f": {
+   "ar": "تكوين الـRNA الريبوسومي وتجميع وحدات الريبوسومات.",
+   "en": "Makes ribosomal RNA and assembles ribosome subunits."
+  },
+  "h": {
+   "ar": "الخلايا اللي بتعمل بروتينات كتير بيكون فيها نوية كبيرة.",
+   "en": "Cells making lots of protein have large nucleoli."
+  },
+  "x": {
+   "ar": "الوحدات بتخرج من الثقوب النووية وتتجمع في السيتوبلازم لريبوسوم كامل.",
+   "en": "The subunits exit through nuclear pores and assemble into whole ribosomes in the cytoplasm."
+  },
+  "src": [
+   "ap-3-3"
+  ]
+ },
+ "mitochondria": {
+  "s": null,
+  "topic": "cell",
+  "n": {
+   "ar": "الميتوكوندريا",
+   "en": "Mitochondria"
+  },
+  "e": {
+   "ar": "الميتوكوندريا محطات الطاقة في الخلية.",
+   "en": "Mitochondria are the cell's power stations."
+  },
+  "d": {
+   "ar": "عضيات بتنتج معظم طاقة الخلية.",
+   "en": "Organelles that produce most of the cell's energy."
+  },
+  "st": {
+   "ar": "غشاء مزدوج، الداخلي فيه طيات (أعراف)، وجواها DNA خاص بيها.",
+   "en": "A double membrane whose inner layer is folded into cristae; it has its own DNA."
+  },
+  "f": {
+   "ar": "التنفس الخلوي: تحويل طاقة الغذاء لـATP باستخدام الأكسجين.",
+   "en": "Cellular respiration: converting food energy into ATP using oxygen."
+  },
+  "h": {
+   "ar": "الخلايا اللي بتصرف طاقة كتير، زي العضلات، فيها ميتوكوندريا أكتر.",
+   "en": "Energy-hungry cells such as muscle have more mitochondria."
+  },
+  "x": {
+   "ar": "الطيات بتكبّر المساحة اللي بتحصل عليها تفاعلات إنتاج الـATP.",
+   "en": "The folds increase the surface where ATP-making reactions occur."
+  },
+  "src": [
+   "ap-3-2",
+   "bio-4-3"
+  ]
+ },
+ "ribosome": {
+  "s": null,
+  "topic": "cell",
+  "n": {
+   "ar": "الريبوسومات",
+   "en": "Ribosomes"
+  },
+  "e": {
+   "ar": "الريبوسومات مصانع صغيرة بتعمل البروتين.",
+   "en": "Ribosomes are tiny factories that make proteins."
+  },
+  "d": {
+   "ar": "عضيات صغيرة جدًا بتصنع البروتينات.",
+   "en": "Very small organelles that build proteins."
+  },
+  "st": {
+   "ar": "وحدتين (كبيرة وصغيرة) من RNA وبروتين، مالهاش غشاء. بعضها حر في السيتوبلازم وبعضها على الشبكة الخشنة.",
+   "en": "Two subunits (large and small) of RNA and protein, with no membrane; some float free, others sit on the rough ER."
+  },
+  "f": {
+   "ar": "ترجمة الـmRNA لسلسلة أحماض أمينية (بروتين).",
+   "en": "Translate mRNA into a chain of amino acids (a protein)."
+  },
+  "h": {
+   "ar": "الحرة بتعمل بروتينات للخلية نفسها، واللي على الشبكة بتعمل بروتينات للأغشية أو للإفراز.",
+   "en": "Free ribosomes make proteins for use in the cell; ER-bound ones make proteins for membranes or export."
+  },
+  "x": {
+   "ar": "الريبوسوم بيقرا الـmRNA كل 3 قواعد (كودون) والـtRNA بيجيب الحمض الأميني المناسب.",
+   "en": "The ribosome reads mRNA three bases (a codon) at a time while tRNA brings the matching amino acid."
+  },
+  "src": [
+   "ap-3-2",
+   "ap-3-4"
+  ]
+ },
+ "rough_er": {
+  "s": null,
+  "topic": "cell",
+  "n": {
+   "ar": "الشبكة الإندوبلازمية الخشنة",
+   "en": "Rough endoplasmic reticulum"
+  },
+  "e": {
+   "ar": "أنابيب وأكياس عليها ريبوسومات، بتعمل البروتينات.",
+   "en": "Tubes and sacs dotted with ribosomes that make proteins."
+  },
+  "d": {
+   "ar": "شبكة أغشية عليها ريبوسومات.",
+   "en": "A membrane network studded with ribosomes."
+  },
+  "st": {
+   "ar": "أكياس مسطحة متصلة بالغلاف النووي، وسطحها عليه ريبوسومات (عشان كده خشنة).",
+   "en": "Flattened sacs continuous with the nuclear envelope, with ribosomes on the surface (hence 'rough')."
+  },
+  "f": {
+   "ar": "تصنيع البروتينات وتعديلها ونقلها لجهاز جولجي.",
+   "en": "Makes, modifies and sends proteins to the Golgi apparatus."
+  },
+  "h": {
+   "ar": "كتيرة في الخلايا اللي بتفرز بروتينات زي خلايا البنكرياس.",
+   "en": "Abundant in protein-secreting cells such as pancreatic cells."
+  },
+  "x": {
+   "ar": "البروتينات بتتطوى جواها وممكن يتضاف ليها سكريات.",
+   "en": "Proteins fold inside it and may have sugars attached."
+  },
+  "src": [
+   "ap-3-2"
+  ]
+ },
+ "smooth_er": {
+  "s": null,
+  "topic": "cell",
+  "n": {
+   "ar": "الشبكة الإندوبلازمية الملساء",
+   "en": "Smooth endoplasmic reticulum"
+  },
+  "e": {
+   "ar": "أنابيب ناعمة من غير ريبوسومات، بتعمل الدهون.",
+   "en": "Smooth tubes without ribosomes that make fats."
+  },
+  "d": {
+   "ar": "شبكة أغشية أنبوبية مافيهاش ريبوسومات.",
+   "en": "A tubular membrane network without ribosomes."
+  },
+  "st": {
+   "ar": "أنابيب متفرعة متصلة بالشبكة الخشنة.",
+   "en": "Branching tubes connected to the rough ER."
+  },
+  "f": {
+   "ar": "تصنيع الدهون (الليبيدات) وبعض الهرمونات، وإزالة السموم، وتخزين الكالسيوم.",
+   "en": "Makes lipids and some hormones, detoxifies substances and stores calcium."
+  },
+  "h": {
+   "ar": "كتيرة في خلايا الكبد (إزالة السموم) وخلايا العضلات (تخزين الكالسيوم).",
+   "en": "Abundant in liver cells (detox) and muscle cells (calcium storage)."
+  },
+  "x": {
+   "ar": "في العضلات، خروج الكالسيوم منها هو اللي بيبدأ الانقباض.",
+   "en": "In muscle, calcium released from it triggers contraction."
+  },
+  "src": [
+   "ap-3-2"
+  ]
+ },
+ "golgi": {
+  "s": null,
+  "topic": "cell",
+  "n": {
+   "ar": "جهاز جولجي",
+   "en": "Golgi apparatus"
+  },
+  "e": {
+   "ar": "جهاز جولجي زي مكتب البريد: بيغلّف البروتينات ويبعتها.",
+   "en": "The Golgi is like a post office: it packs proteins and ships them."
+  },
+  "d": {
+   "ar": "عضية من أكياس غشائية مسطحة متراصة.",
+   "en": "An organelle of stacked, flattened membrane sacs."
+  },
+  "st": {
+   "ar": "أكياس مقوسة فوق بعض، وحواليها حويصلات.",
+   "en": "Curved sacs stacked together, surrounded by vesicles."
+  },
+  "f": {
+   "ar": "تعديل البروتينات والدهون وفرزها وتغليفها في حويصلات وإرسالها لمكانها.",
+   "en": "Modifies, sorts and packages proteins and lipids into vesicles and sends them on."
+  },
+  "h": {
+   "ar": "ليه وش بيستقبل من الشبكة الإندوبلازمية ووش بيطلّع الحويصلات.",
+   "en": "It has a receiving face (from the ER) and a shipping face that releases vesicles."
+  },
+  "x": {
+   "ar": "بعض الحويصلات بتروح لغشاء الخلية للإفراز، وبعضها بيبقى ليسوسومات.",
+   "en": "Some vesicles go to the membrane for secretion; others become lysosomes."
+  },
+  "src": [
+   "ap-3-2"
+  ]
+ },
+ "lysosome": {
+  "s": null,
+  "topic": "cell",
+  "n": {
+   "ar": "الليسوسومات (الأجسام المحللة)",
+   "en": "Lysosomes"
+  },
+  "e": {
+   "ar": "الليسوسومات فريق النظافة في الخلية.",
+   "en": "Lysosomes are the cell's clean-up crew."
+  },
+  "d": {
+   "ar": "حويصلات غشائية فيها إنزيمات هاضمة.",
+   "en": "Membrane sacs filled with digestive enzymes."
+  },
+  "st": {
+   "ar": "كيس بغشاء واحد فيه إنزيمات محللة في وسط حمضي.",
+   "en": "A single-membrane sac with breakdown enzymes in an acidic interior."
+  },
+  "f": {
+   "ar": "هضم العضيات القديمة والمواد الغريبة والميكروبات اللي الخلية التهمتها.",
+   "en": "Digest worn-out organelles, foreign material and engulfed microbes."
+  },
+  "h": {
+   "ar": "كتيرة في خلايا المناعة الملتهمة.",
+   "en": "Plentiful in immune cells that engulf microbes."
+  },
+  "x": {
+   "ar": "الغشاء بيحمي باقي الخلية من الإنزيمات دي.",
+   "en": "Its membrane protects the rest of the cell from these enzymes."
+  },
+  "src": [
+   "ap-3-2"
+  ]
+ },
+ "centrosome": {
+  "s": null,
+  "topic": "cell",
+  "n": {
+   "ar": "الجسم المركزي",
+   "en": "Centrosome"
+  },
+  "e": {
+   "ar": "الجسم المركزي بيساعد الخلية تنقسم صح.",
+   "en": "The centrosome helps the cell divide properly."
+  },
+  "d": {
+   "ar": "منطقة قرب النواة بتنظم الأنابيب الدقيقة.",
+   "en": "A region near the nucleus that organises microtubules."
+  },
+  "st": {
+   "ar": "زوج من المريكزات (سنتريولات) متعامدين على بعض.",
+   "en": "A pair of centrioles at right angles to each other."
+  },
+  "f": {
+   "ar": "تكوين خيوط المغزل اللي بتشد الكروموسومات أثناء الانقسام.",
+   "en": "Forms the spindle fibres that pull chromosomes apart during division."
+  },
+  "h": {
+   "ar": "بيتضاعف قبل الانقسام، وكل واحد بيروح لقطب.",
+   "en": "It duplicates before division and each copy moves to one pole."
+  },
+  "x": {
+   "ar": "المريكز مكوّن من أنابيب دقيقة مترتبة في تسع مجموعات.",
+   "en": "Each centriole is built of microtubules arranged in nine groups."
+  },
+  "src": [
+   "ap-3-2",
+   "ap-3-5"
+  ]
+ },
+ "chromosome": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "الكروموسوم",
+   "en": "Chromosome"
+  },
+  "e": {
+   "ar": "الكروموسوم زي كتاب ملفوف فيه تعليمات الجسم (الجينات).",
+   "en": "A chromosome is like a rolled-up book of body instructions (genes)."
+  },
+  "d": {
+   "ar": "تركيب في النواة مكوّن من DNA وبروتينات.",
+   "en": "A structure in the nucleus made of DNA and proteins."
+  },
+  "st": {
+   "ar": "جزيء DNA طويل ملفوف حوالين بروتينات الهستون. قبل الانقسام بيتضاعف ويبقى كروماتيدين متصلين عند السنترومير.",
+   "en": "One long DNA molecule wound around histone proteins; before division it is copied into two chromatids joined at the centromere."
+  },
+  "f": {
+   "ar": "حمل الجينات ونقلها للخلايا الجديدة بالتساوي.",
+   "en": "Carries genes and passes them equally to new cells."
+  },
+  "h": {
+   "ar": "في الإنسان 46 كروموسوم في الخلايا الجسدية: 22 زوج جسمي وزوج جنسي (XX أو XY).",
+   "en": "Human body cells have 46 chromosomes: 22 pairs of autosomes and one pair of sex chromosomes (XX or XY)."
+  },
+  "x": {
+   "ar": "الكروموسومات بتبان تحت الميكروسكوب بس وقت الانقسام لما الـDNA يتكثف جدًا.",
+   "en": "Chromosomes become visible under a microscope only during division, when DNA is tightly packed."
+  },
+  "src": [
+   "mp-chromosome",
+   "gg-chromosome",
+   "ap-3-3"
+  ]
+ },
+ "chromatid": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "الكروماتيد",
+   "en": "Chromatid"
+  },
+  "e": {
+   "ar": "نص الكروموسوم المتضاعف، وكل نص نسخة طبق الأصل من التاني.",
+   "en": "One half of a copied chromosome; each half is an exact copy of the other."
+  },
+  "d": {
+   "ar": "واحد من نسختين متطابقتين لكروموسوم متضاعف.",
+   "en": "One of the two identical copies of a duplicated chromosome."
+  },
+  "st": {
+   "ar": "الكروماتيدين الشقيقين متصلين ببعض عند السنترومير.",
+   "en": "Sister chromatids are joined at the centromere."
+  },
+  "f": {
+   "ar": "ضمان إن كل خلية جديدة تاخد نسخة كاملة من الـDNA.",
+   "en": "Make sure each new cell gets a complete copy of the DNA."
+  },
+  "h": {
+   "ar": "بيتفصلوا عن بعض في الطور الانفصالي.",
+   "en": "They separate during anaphase."
+  },
+  "x": {
+   "ar": "بعد ما يتفصلوا، كل واحد بيتسمّى كروموسوم لوحده.",
+   "en": "Once separated, each is called a chromosome in its own right."
+  },
+  "src": [
+   "ap-3-5",
+   "gg-centromere"
+  ]
+ },
+ "centromere": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "السنترومير",
+   "en": "Centromere"
+  },
+  "e": {
+   "ar": "النقطة اللي ماسكة نصين الكروموسوم في بعض.",
+   "en": "The spot that holds the two halves of a chromosome together."
+  },
+  "d": {
+   "ar": "المنطقة الضيقة اللي بيتصل فيها الكروماتيدين.",
+   "en": "The narrow region where sister chromatids are joined."
+  },
+  "st": {
+   "ar": "منطقة من الـDNA ومعاها بروتينات بتمسك فيها خيوط المغزل.",
+   "en": "A DNA region with proteins where spindle fibres attach."
+  },
+  "f": {
+   "ar": "ربط الكروماتيدين وتوصيلهم بخيوط المغزل وقت الانقسام.",
+   "en": "Holds sister chromatids together and links them to spindle fibres during division."
+  },
+  "h": {
+   "ar": "مكانه بيختلف من كروموسوم للتاني، وده بيساعد في التعرف على الكروموسومات.",
+   "en": "Its position differs between chromosomes, which helps identify them."
+  },
+  "x": {
+   "ar": "لو مكانه أو شغله باظ، الكروموسومات ممكن تتوزع غلط على الخلايا الجديدة.",
+   "en": "If it fails, chromosomes can be shared unequally between new cells."
+  },
+  "src": [
+   "gg-centromere",
+   "ap-3-5"
+  ]
+ },
+ "telomere": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "التيلومير",
+   "en": "Telomere"
+  },
+  "e": {
+   "ar": "غطا في طرف الكروموسوم بيحميه، زي طرف رباط الجزمة.",
+   "en": "A cap on the end of a chromosome that protects it, like a shoelace tip."
+  },
+  "d": {
+   "ar": "الطرف النهائي للكروموسوم.",
+   "en": "The end section of a chromosome."
+  },
+  "st": {
+   "ar": "تتابعات قصيرة من الـDNA متكررة كتير.",
+   "en": "Short DNA sequences repeated many times."
+  },
+  "f": {
+   "ar": "حماية أطراف الكروموسوم من التآكل أو الالتصاق بكروموسومات تانية.",
+   "en": "Protects chromosome ends from wearing away or sticking to other chromosomes."
+  },
+  "h": {
+   "ar": "بيقصر شوية مع كل انقسام في معظم الخلايا.",
+   "en": "It shortens a little with each division in most cells."
+  },
+  "x": {
+   "ar": "قِصَر التيلوميرات مرتبط بشيخوخة الخلايا.",
+   "en": "Telomere shortening is linked to cell ageing."
+  },
+  "src": [
+   "ap-3-3"
+  ]
+ },
+ "histone": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "الهستونات",
+   "en": "Histones"
+  },
+  "e": {
+   "ar": "بروتينات زي البكر بيتلف عليها الـDNA عشان يتكثف.",
+   "en": "Proteins like spools that DNA winds around to pack tightly."
+  },
+  "d": {
+   "ar": "بروتينات بيلتف حواليها الـDNA في النواة.",
+   "en": "Proteins around which DNA is wrapped in the nucleus."
+  },
+  "st": {
+   "ar": "تمن بروتينات هستون بيتجمعوا ويلتف حواليهم الـDNA ويكوّنوا نيوكليوسوم.",
+   "en": "Eight histone proteins group together, and DNA wraps around them to form a nucleosome."
+  },
+  "f": {
+   "ar": "تكثيف الـDNA الطويل جدًا عشان يدخل النواة، والمساعدة في التحكم في نشاط الجينات.",
+   "en": "Pack very long DNA into the nucleus and help control gene activity."
+  },
+  "h": {
+   "ar": "النيوكليوسومات بتبان زي حبات خرز على خيط.",
+   "en": "Nucleosomes look like beads on a string."
+  },
+  "x": {
+   "ar": "التعديلات الكيميائية على الهستونات ممكن تشغّل أو تطفّي جينات من غير ما تغيّر تتابع الـDNA.",
+   "en": "Chemical changes to histones can switch genes on or off without changing the DNA sequence."
+  },
+  "src": [
+   "gg-histone",
+   "mp-chromosome"
+  ]
+ },
+ "dna": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "الحمض النووي DNA",
+   "en": "DNA"
+  },
+  "e": {
+   "ar": "الـDNA هو كتالوج التعليمات اللي بيبني جسمك ويشغّله.",
+   "en": "DNA is the instruction manual that builds and runs your body."
+  },
+  "d": {
+   "ar": "الحمض النووي الريبوزي منقوص الأكسجين، المادة الوراثية.",
+   "en": "Deoxyribonucleic acid, the hereditary material."
+  },
+  "st": {
+   "ar": "شريطين ملفوفين حوالين بعض (لولب مزدوج)، كل شريط سلسلة نيوكليوتيدات. القواعد بتتزاوج: A مع T وC مع G.",
+   "en": "Two strands twisted into a double helix, each a chain of nucleotides; bases pair A with T and C with G."
+  },
+  "f": {
+   "ar": "تخزين المعلومات الوراثية ونقلها من جيل للتاني.",
+   "en": "Stores genetic information and passes it from generation to generation."
+  },
+  "h": {
+   "ar": "الشريطين ماسكين في بعض بروابط هيدروجينية: اتنين بين A وT، وتلاتة بين C وG.",
+   "en": "The strands are held by hydrogen bonds: two between A and T, three between C and G."
+  },
+  "x": {
+   "ar": "الشريطين متعاكسين في الاتجاه، والعمود الفقري لكل شريط من سكر وفوسفات بالتبادل.",
+   "en": "The two strands run in opposite directions; each backbone alternates sugar and phosphate."
+  },
+  "src": [
+   "mp-dna",
+   "bio-14-2",
+   "gg-dh"
+  ]
+ },
+ "sugar_phosphate_backbone": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "العمود الفقري (سكر–فوسفات)",
+   "en": "Sugar–phosphate backbone"
+  },
+  "e": {
+   "ar": "الجانبين الخارجيين لسلم الـDNA.",
+   "en": "The two side rails of the DNA ladder."
+  },
+  "d": {
+   "ar": "السلسلة الخارجية لكل شريط DNA.",
+   "en": "The outer chain of each DNA strand."
+  },
+  "st": {
+   "ar": "سكر ديوكسي ريبوز وفوسفات بالتبادل، متصلين بروابط تساهمية قوية.",
+   "en": "Alternating deoxyribose sugars and phosphates linked by strong covalent bonds."
+  },
+  "f": {
+   "ar": "تثبيت القواعد وحماية المعلومات الوراثية.",
+   "en": "Holds the bases in place and protects the genetic information."
+  },
+  "h": {
+   "ar": "القواعد بتبص لجوه، والسكر والفوسفات لبرّه.",
+   "en": "The bases point inward; sugars and phosphates face outward."
+  },
+  "x": {
+   "ar": "مجموعات الفوسفات بتدي الـDNA شحنة سالبة.",
+   "en": "Phosphate groups give DNA a negative charge."
+  },
+  "src": [
+   "bio-14-2"
+  ]
+ },
+ "gene": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "الجين",
+   "en": "Gene"
+  },
+  "e": {
+   "ar": "الجين جزء من الـDNA فيه وصفة لعمل حاجة معينة، زي بروتين.",
+   "en": "A gene is a piece of DNA holding a recipe for something, like a protein."
+  },
+  "d": {
+   "ar": "الوحدة الأساسية للوراثة.",
+   "en": "The basic unit of heredity."
+  },
+  "st": {
+   "ar": "تتابع معين من القواعد على الـDNA، حجمه من مئات لأكتر من مليونين زوج قواعد.",
+   "en": "A specific sequence of bases on DNA, from a few hundred to over 2 million base pairs long."
+  },
+  "f": {
+   "ar": "حمل التعليمات لتكوين بروتين (أو RNA وظيفي)، وبكده بيحدد الصفات.",
+   "en": "Carries instructions for making a protein (or a functional RNA), shaping traits."
+  },
+  "h": {
+   "ar": "كل جين ليه نسختين، واحدة من كل أب. النسخ المختلفة شوية من نفس الجين اسمها الأليلات.",
+   "en": "Each gene comes in two copies, one from each parent; slightly different versions are called alleles."
+  },
+  "x": {
+   "ar": "تقديرات عدد الجينات بتختلف: مشروع الجينوم البشري قدّرها بـ20,000–25,000 جين بيعمل بروتينات، وOpenStax بيقول حوالي 22,000.",
+   "en": "Estimates vary: the Human Genome Project estimated 20,000–25,000 protein-coding genes; OpenStax gives almost 22,000."
+  },
+  "src": [
+   "mp-gene",
+   "gg-gene",
+   "ap-3-3"
+  ]
+ },
+ "rna_polymerase": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "إنزيم بلمرة RNA",
+   "en": "RNA polymerase"
+  },
+  "e": {
+   "ar": "إنزيم بينسخ الجين لـRNA.",
+   "en": "An enzyme that copies a gene into RNA."
+  },
+  "d": {
+   "ar": "الإنزيم المسؤول عن النسخ.",
+   "en": "The enzyme that carries out transcription."
+  },
+  "st": {
+   "ar": "مجموعة بروتينية بتفك جزء من الـDNA وتمشي عليه.",
+   "en": "A protein complex that unwinds part of the DNA and moves along it."
+  },
+  "f": {
+   "ar": "بناء شريط mRNA مكمّل لشريط الـDNA.",
+   "en": "Builds an mRNA strand complementary to the DNA template."
+  },
+  "h": {
+   "ar": "بيستخدم قاعدة U (يوراسيل) قصاد A بدل T.",
+   "en": "It uses uracil (U) opposite A instead of thymine."
+  },
+  "x": {
+   "ar": "بيبدأ عند تتابع اسمه المحفّز ويوقف عند نهاية الجين.",
+   "en": "It starts at a sequence called the promoter and stops at the end of the gene."
+  },
+  "src": [
+   "ap-3-4"
+  ]
+ },
+ "mrna": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "الحمض الريبوزي الرسول mRNA",
+   "en": "Messenger RNA (mRNA)"
+  },
+  "e": {
+   "ar": "الـmRNA رسالة بتنقل وصفة الجين للريبوسوم.",
+   "en": "mRNA is a message that carries a gene's recipe to the ribosome."
+  },
+  "d": {
+   "ar": "نسخة RNA من الجين.",
+   "en": "An RNA copy of a gene."
+  },
+  "st": {
+   "ar": "شريط واحد فيه سكر ريبوز وقواعد A وU وC وG.",
+   "en": "A single strand with ribose sugar and bases A, U, C and G."
+  },
+  "f": {
+   "ar": "نقل المعلومات من الـDNA في النواة للريبوسومات في السيتوبلازم.",
+   "en": "Carries information from DNA in the nucleus to ribosomes in the cytoplasm."
+  },
+  "h": {
+   "ar": "كل 3 قواعد على الـmRNA (كودون) بتحدد حمض أميني.",
+   "en": "Every three bases on mRNA (a codon) specify one amino acid."
+  },
+  "x": {
+   "ar": "فيه 64 كودون ممكن، أكتر من عدد الأحماض الأمينية، فبعض الأحماض ليها أكتر من كودون.",
+   "en": "There are 64 possible codons, more than the number of amino acids, so some amino acids have several codons."
+  },
+  "src": [
+   "ap-3-4",
+   "bio-15-1",
+   "gg-rna"
+  ]
+ },
+ "protein": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "البروتين",
+   "en": "Protein"
+  },
+  "e": {
+   "ar": "البروتينات هي العمّال اللي بيعملوا معظم الشغل في جسمك.",
+   "en": "Proteins are the workers that do most jobs in your body."
+  },
+  "d": {
+   "ar": "جزيء كبير مكوّن من سلسلة أحماض أمينية.",
+   "en": "A large molecule made of a chain of amino acids."
+  },
+  "st": {
+   "ar": "سلسلة أحماض أمينية متطوية في شكل تلاتي الأبعاد مميز.",
+   "en": "A chain of amino acids folded into a specific 3D shape."
+  },
+  "f": {
+   "ar": "إنزيمات، وبناء، ونقل (زي الهيموجلوبين)، وأجسام مضادة، وهرمونات.",
+   "en": "Enzymes, structure, transport (like haemoglobin), antibodies and hormones."
+  },
+  "h": {
+   "ar": "ترتيب الأحماض الأمينية بيحدده ترتيب القواعد في الجين.",
+   "en": "The order of amino acids is set by the order of bases in the gene."
+  },
+  "x": {
+   "ar": "شكل البروتين هو اللي بيحدد شغله، فتغيير حمض أميني واحد ممكن يغيّر وظيفته.",
+   "en": "A protein's shape determines its job; changing one amino acid can alter its function."
+  },
+  "src": [
+   "ap-3-4",
+   "mp-protein"
+  ]
+ },
+ "nucleotide": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "النيوكليوتيدة",
+   "en": "Nucleotide"
+  },
+  "e": {
+   "ar": "النيوكليوتيدة هي الطوبة اللي بيتبني منها الـDNA.",
+   "en": "A nucleotide is the building block of DNA."
+  },
+  "d": {
+   "ar": "الوحدة البنائية للأحماض النووية DNA وRNA.",
+   "en": "The building unit of the nucleic acids DNA and RNA."
+  },
+  "st": {
+   "ar": "تلات أجزاء: سكر خماسي، ومجموعة فوسفات، وقاعدة نيتروجينية.",
+   "en": "Three parts: a five-carbon sugar, a phosphate group and a nitrogenous base."
+  },
+  "f": {
+   "ar": "ترتيب النيوكليوتيدات هو اللي بيكتب المعلومات الوراثية.",
+   "en": "The order of nucleotides spells out the genetic information."
+  },
+  "h": {
+   "ar": "في الـDNA السكر ديوكسي ريبوز والقواعد A وT وC وG؛ في الـRNA السكر ريبوز وU بدل T.",
+   "en": "In DNA the sugar is deoxyribose and the bases are A, T, C, G; RNA has ribose and U instead of T."
+  },
+  "x": {
+   "ar": "القواعد نوعين: البيورينات (A وG) بحلقتين، والبيريميدينات (C وT وU) بحلقة واحدة؛ والتزاوج دايمًا بيورين مع بيريميدين.",
+   "en": "Bases are purines (A, G; two rings) or pyrimidines (C, T, U; one ring); pairing is always purine with pyrimidine."
+  },
+  "src": [
+   "gg-nucleotide",
+   "bio-14-2"
+  ]
+ },
+ "phosphate": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "مجموعة الفوسفات",
+   "en": "Phosphate group"
+  },
+  "e": {
+   "ar": "جزء من النيوكليوتيدة بيربطها باللي بعدها.",
+   "en": "The part of a nucleotide that links it to the next one."
+  },
+  "d": {
+   "ar": "مجموعة كيميائية فيها ذرة فوسفور.",
+   "en": "A chemical group containing a phosphorus atom."
+  },
+  "st": {
+   "ar": "ذرة فوسفور (P) مرتبطة بأربع ذرات أكسجين (O).",
+   "en": "One phosphorus (P) atom bonded to four oxygen (O) atoms."
+  },
+  "f": {
+   "ar": "ربط سكر نيوكليوتيدة بسكر اللي بعدها وتكوين العمود الفقري للشريط.",
+   "en": "Links one nucleotide's sugar to the next, forming the strand's backbone."
+  },
+  "h": {
+   "ar": "هي سبب الشحنة السالبة للـDNA.",
+   "en": "It gives DNA its negative charge."
+  },
+  "x": {
+   "ar": "نفس المجموعة موجودة في الـATP، جزيء الطاقة في الخلية.",
+   "en": "The same kind of group appears in ATP, the cell's energy molecule."
+  },
+  "src": [
+   "bio-14-2",
+   "gg-nucleotide"
+  ]
+ },
+ "deoxyribose": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "سكر الديوكسي ريبوز",
+   "en": "Deoxyribose sugar"
+  },
+  "e": {
+   "ar": "سكر صغير في قلب كل نيوكليوتيدة.",
+   "en": "A small sugar at the heart of each nucleotide."
+  },
+  "d": {
+   "ar": "سكر خماسي الكربون موجود في الـDNA.",
+   "en": "The five-carbon sugar in DNA."
+  },
+  "st": {
+   "ar": "حلقة فيها 4 ذرات كربون وذرة أكسجين، والكربون الخامس برّه الحلقة.",
+   "en": "A ring of four carbons and one oxygen, with the fifth carbon outside the ring."
+  },
+  "f": {
+   "ar": "ربط القاعدة النيتروجينية ومجموعة الفوسفات.",
+   "en": "Connects the nitrogenous base and the phosphate group."
+  },
+  "h": {
+   "ar": "'ديوكسي' معناها ناقص ذرة أكسجين مقارنة بسكر الريبوز في الـRNA.",
+   "en": "'Deoxy' means it has one oxygen atom fewer than ribose in RNA."
+  },
+  "x": {
+   "ar": "القاعدة بتتصل بالكربون رقم 1، والفوسفات بالكربون رقم 5.",
+   "en": "The base attaches at carbon 1′ and the phosphate at carbon 5′."
+  },
+  "src": [
+   "bio-14-2"
+  ]
+ },
+ "nitrogenous_base": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "القاعدة النيتروجينية",
+   "en": "Nitrogenous base"
+  },
+  "e": {
+   "ar": "الحروف اللي بيتكتب بيها كود الـDNA: A وT وC وG.",
+   "en": "The letters of the DNA code: A, T, C and G."
+  },
+  "d": {
+   "ar": "جزيء حلقي فيه نيتروجين متصل بالسكر.",
+   "en": "A ring-shaped, nitrogen-containing molecule attached to the sugar."
+  },
+  "st": {
+   "ar": "أدينين وجوانين (بيورينات بحلقتين)، وسيتوزين وثايمين (بيريميدينات بحلقة).",
+   "en": "Adenine and guanine (two-ring purines); cytosine and thymine (one-ring pyrimidines)."
+  },
+  "f": {
+   "ar": "ترتيبها هو الشفرة الوراثية، وتزاوجها بيربط الشريطين.",
+   "en": "Their order is the genetic code, and their pairing holds the strands together."
+  },
+  "h": {
+   "ar": "A دايمًا قصاد T، وC دايمًا قصاد G (التزاوج المتكامل).",
+   "en": "A always pairs with T, and C with G (complementary pairing)."
+  },
+  "x": {
+   "ar": "التزاوج المتكامل هو اللي بيسمح بنسخ الـDNA بدقة قبل الانقسام.",
+   "en": "Complementary pairing lets DNA be copied accurately before division."
+  },
+  "src": [
+   "bio-14-2",
+   "gg-nucleotide"
+  ]
+ },
+ "base_A": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "أدينين (A)",
+   "en": "Adenine (A)"
+  },
+  "e": {
+   "ar": "حرف A في الـDNA، بيتجوز T.",
+   "en": "The letter A in DNA; it pairs with T."
+  },
+  "d": {
+   "ar": "قاعدة نيتروجينية من نوع البيورين.",
+   "en": "A purine nitrogenous base."
+  },
+  "st": {
+   "ar": "حلقتين متصلتين فيهم ذرات نيتروجين.",
+   "en": "Two fused rings containing nitrogen atoms."
+  },
+  "f": {
+   "ar": "جزء من الشفرة الوراثية.",
+   "en": "Part of the genetic code."
+  },
+  "h": {
+   "ar": "بيرتبط بالثايمين برابطتين هيدروجينيتين (وباليوراسيل في الـRNA).",
+   "en": "Bonds to thymine with two hydrogen bonds (and to uracil in RNA)."
+  },
+  "x": {
+   "ar": "الأدينين كمان جزء من جزيء الطاقة ATP.",
+   "en": "Adenine is also part of the energy molecule ATP."
+  },
+  "src": [
+   "bio-14-2"
+  ]
+ },
+ "base_T": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "ثايمين (T)",
+   "en": "Thymine (T)"
+  },
+  "e": {
+   "ar": "حرف T في الـDNA، بيتجوز A.",
+   "en": "The letter T in DNA; it pairs with A."
+  },
+  "d": {
+   "ar": "قاعدة نيتروجينية من نوع البيريميدين.",
+   "en": "A pyrimidine nitrogenous base."
+  },
+  "st": {
+   "ar": "حلقة واحدة فيها ذرات نيتروجين.",
+   "en": "A single ring containing nitrogen atoms."
+  },
+  "f": {
+   "ar": "جزء من الشفرة الوراثية في الـDNA.",
+   "en": "Part of the genetic code in DNA."
+  },
+  "h": {
+   "ar": "بيرتبط بالأدينين برابطتين هيدروجينيتين.",
+   "en": "Bonds to adenine with two hydrogen bonds."
+  },
+  "x": {
+   "ar": "موجود في الـDNA بس؛ الـRNA بيستخدم اليوراسيل مكانه.",
+   "en": "Found only in DNA; RNA uses uracil instead."
+  },
+  "src": [
+   "bio-14-2"
+  ]
+ },
+ "base_C": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "سيتوزين (C)",
+   "en": "Cytosine (C)"
+  },
+  "e": {
+   "ar": "حرف C في الـDNA، بيتجوز G.",
+   "en": "The letter C in DNA; it pairs with G."
+  },
+  "d": {
+   "ar": "قاعدة نيتروجينية من نوع البيريميدين.",
+   "en": "A pyrimidine nitrogenous base."
+  },
+  "st": {
+   "ar": "حلقة واحدة فيها ذرات نيتروجين.",
+   "en": "A single ring containing nitrogen atoms."
+  },
+  "f": {
+   "ar": "جزء من الشفرة الوراثية في الـDNA والـRNA.",
+   "en": "Part of the genetic code in DNA and RNA."
+  },
+  "h": {
+   "ar": "بيرتبط بالجوانين بتلات روابط هيدروجينية.",
+   "en": "Bonds to guanine with three hydrogen bonds."
+  },
+  "x": {
+   "ar": "المناطق الغنية بـC وG أثبت شوية لأن روابطها أكتر.",
+   "en": "C–G-rich regions are slightly more stable because they have more bonds."
+  },
+  "src": [
+   "bio-14-2"
+  ]
+ },
+ "base_G": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "جوانين (G)",
+   "en": "Guanine (G)"
+  },
+  "e": {
+   "ar": "حرف G في الـDNA، بيتجوز C.",
+   "en": "The letter G in DNA; it pairs with C."
+  },
+  "d": {
+   "ar": "قاعدة نيتروجينية من نوع البيورين.",
+   "en": "A purine nitrogenous base."
+  },
+  "st": {
+   "ar": "حلقتين متصلتين فيهم ذرات نيتروجين.",
+   "en": "Two fused rings containing nitrogen atoms."
+  },
+  "f": {
+   "ar": "جزء من الشفرة الوراثية في الـDNA والـRNA.",
+   "en": "Part of the genetic code in DNA and RNA."
+  },
+  "h": {
+   "ar": "بيرتبط بالسيتوزين بتلات روابط هيدروجينية.",
+   "en": "Bonds to cytosine with three hydrogen bonds."
+  },
+  "x": {
+   "ar": "في أي DNA مزدوج كمية G بتساوي كمية C، وكمية A بتساوي T.",
+   "en": "In double-stranded DNA the amount of G equals C, and A equals T."
+  },
+  "src": [
+   "bio-14-2"
+  ]
+ },
+ "hydrogen_bond": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "الرابطة الهيدروجينية",
+   "en": "Hydrogen bond"
+  },
+  "e": {
+   "ar": "رابطة ضعيفة ماسكة القواعد في بعض في نص سلم الـDNA.",
+   "en": "A weak bond holding base pairs together in the middle of the DNA ladder."
+  },
+  "d": {
+   "ar": "تجاذب ضعيف بين ذرات في القواعد المتقابلة.",
+   "en": "A weak attraction between atoms of facing bases."
+  },
+  "st": {
+   "ar": "اتنين بين A وT، وتلاتة بين C وG.",
+   "en": "Two between A and T; three between C and G."
+  },
+  "f": {
+   "ar": "ربط شريطي الـDNA مع السماح بفكهم بسهولة وقت النسخ.",
+   "en": "Holds the two strands together while letting them unzip easily for copying."
+  },
+  "h": {
+   "ar": "ضعيفة لوحدها، لكن ملايين منها مع بعض بتدي ثبات كبير.",
+   "en": "Weak alone, but millions together give great stability."
+  },
+  "x": {
+   "ar": "أضعف بكتير من الروابط التساهمية اللي في العمود الفقري.",
+   "en": "Much weaker than the covalent bonds in the backbone."
+  },
+  "src": [
+   "bio-14-2"
+  ]
+ },
+ "covalent_bond": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "الرابطة التساهمية",
+   "en": "Covalent bond"
+  },
+  "e": {
+   "ar": "رابطة قوية بين ذرتين بيتشاركوا في إلكترونات.",
+   "en": "A strong bond where two atoms share electrons."
+  },
+  "d": {
+   "ar": "رابطة كيميائية بالمشاركة في زوج إلكترونات أو أكتر.",
+   "en": "A chemical bond formed by sharing one or more pairs of electrons."
+  },
+  "st": {
+   "ar": "بتربط ذرات الكربون والهيدروجين والأكسجين والنيتروجين والفوسفور جوه الجزيء.",
+   "en": "Links the C, H, O, N and P atoms within a molecule."
+  },
+  "f": {
+   "ar": "بتدي الجزيئات الحيوية شكلها الثابت.",
+   "en": "Gives biological molecules their stable shape."
+  },
+  "h": {
+   "ar": "العمود الفقري للـDNA متماسك بروابط تساهمية.",
+   "en": "DNA's backbone is held together by covalent bonds."
+  },
+  "x": {
+   "ar": "كسرها محتاج طاقة أكتر بكتير من كسر الروابط الهيدروجينية.",
+   "en": "Breaking them takes far more energy than breaking hydrogen bonds."
+  },
+  "src": [
+   "bio-14-2"
+  ]
+ },
+ "atom_C": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "ذرة الكربون (C)",
+   "en": "Carbon atom (C)"
+  },
+  "e": {
+   "ar": "الكربون هو العمود الأساسي في جزيئات الحياة.",
+   "en": "Carbon is the backbone of life's molecules."
+  },
+  "d": {
+   "ar": "عنصر كيميائي رمزه C.",
+   "en": "The chemical element with symbol C."
+  },
+  "st": {
+   "ar": "ذرة بتقدر تعمل 4 روابط.",
+   "en": "An atom that can form four bonds."
+  },
+  "f": {
+   "ar": "بتكوّن هياكل السكر والقواعد في النيوكليوتيدة.",
+   "en": "Forms the frameworks of the sugar and bases in a nucleotide."
+  },
+  "h": {
+   "ar": "في الرسم لونه رمادي غامق.",
+   "en": "Shown here in dark grey."
+  },
+  "x": {
+   "ar": "قدرته على عمل 4 روابط بتسمح بتكوين سلاسل وحلقات كتير، وده أساس الكيمياء العضوية.",
+   "en": "Its four bonds allow many chains and rings, the basis of organic chemistry."
+  },
+  "src": [
+   "gg-nucleotide",
+   "bio-14-2"
+  ]
+ },
+ "atom_H": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "ذرة الهيدروجين (H)",
+   "en": "Hydrogen atom (H)"
+  },
+  "e": {
+   "ar": "أصغر وأخف ذرة.",
+   "en": "The smallest, lightest atom."
+  },
+  "d": {
+   "ar": "عنصر كيميائي رمزه H.",
+   "en": "The chemical element with symbol H."
+  },
+  "st": {
+   "ar": "ذرة بتعمل رابطة واحدة.",
+   "en": "An atom that forms one bond."
+  },
+  "f": {
+   "ar": "موجودة على أطراف السكر والقواعد، ومشاركة في الروابط الهيدروجينية.",
+   "en": "Found at the edges of sugars and bases and involved in hydrogen bonding."
+  },
+  "h": {
+   "ar": "في الرسم لونها أبيض.",
+   "en": "Shown here in white."
+  },
+  "x": {
+   "ar": "الروابط الهيدروجينية بين القواعد سببها ذرات H متجاذبة لذرات O أو N.",
+   "en": "Hydrogen bonds between bases arise from H atoms attracted to O or N atoms."
+  },
+  "src": [
+   "bio-14-2"
+  ]
+ },
+ "atom_O": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "ذرة الأكسجين (O)",
+   "en": "Oxygen atom (O)"
+  },
+  "e": {
+   "ar": "الأكسجين موجود في السكر والفوسفات.",
+   "en": "Oxygen is found in the sugar and the phosphate."
+  },
+  "d": {
+   "ar": "عنصر كيميائي رمزه O.",
+   "en": "The chemical element with symbol O."
+  },
+  "st": {
+   "ar": "ذرة بتعمل رابطتين غالبًا.",
+   "en": "An atom that usually forms two bonds."
+  },
+  "f": {
+   "ar": "جزء من حلقة السكر ومجموعة الفوسفات وبعض القواعد.",
+   "en": "Part of the sugar ring, the phosphate group and some bases."
+  },
+  "h": {
+   "ar": "في الرسم لونه أحمر.",
+   "en": "Shown here in red."
+  },
+  "x": {
+   "ar": "الفرق بين الريبوز والديوكسي ريبوز هو ذرة أكسجين واحدة.",
+   "en": "Ribose and deoxyribose differ by just one oxygen atom."
+  },
+  "src": [
+   "bio-14-2"
+  ]
+ },
+ "atom_N": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "ذرة النيتروجين (N)",
+   "en": "Nitrogen atom (N)"
+  },
+  "e": {
+   "ar": "النيتروجين هو اللي بيدي القواعد اسمها 'نيتروجينية'.",
+   "en": "Nitrogen is what makes the bases 'nitrogenous'."
+  },
+  "d": {
+   "ar": "عنصر كيميائي رمزه N.",
+   "en": "The chemical element with symbol N."
+  },
+  "st": {
+   "ar": "ذرة بتعمل 3 روابط غالبًا.",
+   "en": "An atom that usually forms three bonds."
+  },
+  "f": {
+   "ar": "جزء أساسي من حلقات القواعد النيتروجينية.",
+   "en": "A key part of the nitrogenous base rings."
+  },
+  "h": {
+   "ar": "في الرسم لونه أزرق.",
+   "en": "Shown here in blue."
+  },
+  "x": {
+   "ar": "ذرات N وO في القواعد بتشارك في الروابط الهيدروجينية بين الشريطين.",
+   "en": "N and O atoms in bases take part in hydrogen bonds between strands."
+  },
+  "src": [
+   "bio-14-2",
+   "gg-nucleotide"
+  ]
+ },
+ "atom_P": {
+  "s": null,
+  "topic": "genetics",
+  "n": {
+   "ar": "ذرة الفوسفور (P)",
+   "en": "Phosphorus atom (P)"
+  },
+  "e": {
+   "ar": "الفوسفور في قلب مجموعة الفوسفات.",
+   "en": "Phosphorus sits at the centre of the phosphate group."
+  },
+  "d": {
+   "ar": "عنصر كيميائي رمزه P.",
+   "en": "The chemical element with symbol P."
+  },
+  "st": {
+   "ar": "ذرة مرتبطة بأربع ذرات أكسجين في مجموعة الفوسفات.",
+   "en": "An atom bonded to four oxygens in the phosphate group."
+  },
+  "f": {
+   "ar": "ربط النيوكليوتيدات ببعض في العمود الفقري.",
+   "en": "Links nucleotides together in the backbone."
+  },
+  "h": {
+   "ar": "في الرسم لونه برتقالي.",
+   "en": "Shown here in orange."
+  },
+  "x": {
+   "ar": "الفوسفور كمان مهم للعظام والـATP.",
+   "en": "Phosphorus is also important in bone and ATP."
+  },
+  "src": [
+   "bio-14-2",
+   "ap-6-1"
+  ]
+ },
+ "cardiomyocyte": {
+  "s": "circulatory",
+  "topic": "cell",
+  "n": {
+   "ar": "خلية عضلة القلب",
+   "en": "Cardiac muscle cell"
+  },
+  "e": {
+   "ar": "خلية قصيرة متفرعة بتنقبض طول العمر من غير ما تتعب.",
+   "en": "A short, branched cell that contracts for life without tiring."
+  },
+  "d": {
+   "ar": "الخلية المكوّنة للعضلة القلبية.",
+   "en": "The cell that makes up cardiac muscle."
+  },
+  "st": {
+   "ar": "خلية مخططة متفرعة، نواة واحدة في النص، وميتوكوندريا كتير جدًا.",
+   "en": "A striated, branched cell with one central nucleus and very many mitochondria."
+  },
+  "f": {
+   "ar": "الانقباض الإيقاعي لضخ الدم.",
+   "en": "Rhythmic contraction to pump blood."
+  },
+  "h": {
+   "ar": "متصلة بجاراتها بالأقراص البينية.",
+   "en": "Joined to neighbours by intercalated discs."
+  },
+  "x": {
+   "ar": "قدرتها على الانقسام محدودة جدًا، فتلف عضلة القلب بيتعوض بنسيج ليفي.",
+   "en": "They divide very little, so damaged heart muscle is replaced by scar tissue."
+  },
+  "src": [
+   "ap-4-4",
+   "ap-19-1"
+  ]
+ },
+ "muscle_fiber": {
+  "s": "muscular",
+  "topic": "cell",
+  "n": {
+   "ar": "الليفة العضلية الهيكلية",
+   "en": "Skeletal muscle fibre"
+  },
+  "e": {
+   "ar": "خلية عضلية طويلة جدًا فيها أنوية كتير.",
+   "en": "A very long muscle cell with many nuclei."
+  },
+  "d": {
+   "ar": "خلية العضلة الهيكلية.",
+   "en": "The cell of skeletal muscle."
+  },
+  "st": {
+   "ar": "أسطوانية طويلة مخططة، أنويتها كتير على الأطراف، ومليانة لييفات عضلية.",
+   "en": "Long, cylindrical and striated, with many peripheral nuclei, packed with myofibrils."
+  },
+  "f": {
+   "ar": "الانقباض الإرادي لتحريك العظام.",
+   "en": "Voluntary contraction to move bones."
+  },
+  "h": {
+   "ar": "اللييفات فيها ساركوميرات متكررة، وهي وحدة الانقباض.",
+   "en": "Myofibrils contain repeating sarcomeres, the units of contraction."
+  },
+  "x": {
+   "ar": "الانقباض بيحصل لما خيوط الميوسين تشد خيوط الأكتين وتقصّر الساركومير (نظرية الخيوط المنزلقة).",
+   "en": "Contraction occurs as myosin pulls actin and shortens the sarcomere (sliding filament model)."
+  },
+  "src": [
+   "ap-10-2"
+  ]
+ },
+ "smooth_muscle_cell": {
+  "s": null,
+  "topic": "cell",
+  "n": {
+   "ar": "خلية العضلة الملساء",
+   "en": "Smooth muscle cell"
+  },
+  "e": {
+   "ar": "خلية مغزلية بتشتغل من غير ما تفكر فيها.",
+   "en": "A spindle cell that works without you thinking about it."
+  },
+  "d": {
+   "ar": "خلية النسيج العضلي الأملس.",
+   "en": "The cell of smooth muscle tissue."
+  },
+  "st": {
+   "ar": "مغزلية، نواة واحدة في النص، ومافيهاش تخطيط.",
+   "en": "Spindle-shaped with one central nucleus and no striations."
+  },
+  "f": {
+   "ar": "انقباض لا إرادي في جدران الأوعية والأعضاء المجوفة.",
+   "en": "Involuntary contraction in vessel and hollow-organ walls."
+  },
+  "h": {
+   "ar": "الأكتين والميوسين موجودين بس مش مترتبين في ساركوميرات.",
+   "en": "Actin and myosin are present but not arranged in sarcomeres."
+  },
+  "x": {
+   "ar": "الجهاز العصبي الذاتي والهرمونات بيتحكموا فيها.",
+   "en": "The autonomic nervous system and hormones control it."
+  },
+  "src": [
+   "ap-4-4",
+   "ap-10-1"
+  ]
+ },
+ "columnar_cell": {
+  "s": null,
+  "topic": "cell",
+  "n": {
+   "ar": "الخلية الطلائية العمادية",
+   "en": "Columnar epithelial cell"
+  },
+  "e": {
+   "ar": "خلية طويلة زي العمود، بتمتص وتفرز.",
+   "en": "A tall, column-shaped cell that absorbs and secretes."
+  },
+  "d": {
+   "ar": "خلية طلائية طولها أكبر من عرضها.",
+   "en": "An epithelial cell taller than it is wide."
+  },
+  "st": {
+   "ar": "نواة بيضاوية قرب القاعدة، وأحيانًا عليها زغيبات أو أهداب.",
+   "en": "An oval nucleus near the base, sometimes with microvilli or cilia on top."
+  },
+  "f": {
+   "ar": "الامتصاص (في الأمعاء) والإفراز وتحريك المخاط (في المجاري التنفسية).",
+   "en": "Absorption (gut), secretion, and moving mucus (airways)."
+  },
+  "h": {
+   "ar": "الأهداب بتتحرك زي المجاديف، والزغيبات بتكبّر مساحة الامتصاص.",
+   "en": "Cilia beat like oars; microvilli increase the absorbing area."
+  },
+  "x": {
+   "ar": "شكلها الطويل بيدّي مكان لعضيات كتير لازمة للإفراز والامتصاص النشط.",
+   "en": "Its height makes room for many organelles needed for secretion and active absorption."
+  },
+  "src": [
+   "ap-4-2"
+  ]
+ },
+ "squamous_cell": {
+  "s": null,
+  "topic": "cell",
+  "n": {
+   "ar": "الخلية الطلائية الحرشفية",
+   "en": "Squamous epithelial cell"
+  },
+  "e": {
+   "ar": "خلية مفرودة ورفيعة زي البلاطة.",
+   "en": "A flat, thin cell like a floor tile."
+  },
+  "d": {
+   "ar": "خلية طلائية مسطحة.",
+   "en": "A flattened epithelial cell."
+  },
+  "st": {
+   "ar": "رفيعة جدًا، ونواتها مفرودة.",
+   "en": "Very thin with a flattened nucleus."
+  },
+  "f": {
+   "ar": "تسهيل الانتشار (في الحويصلات والشعيرات) أو الحماية لما تبقى طبقات (في الجلد).",
+   "en": "Allows easy diffusion (alveoli, capillaries) or protects when layered (skin)."
+  },
+  "h": {
+   "ar": "طبقة واحدة منها = حرشفي بسيط، وطبقات كتير = حرشفي مصفّف.",
+   "en": "One layer is simple squamous; many layers is stratified squamous."
+  },
+  "x": {
+   "ar": "المسافة القصيرة جدًا عبر الخلية بتخلي الانتشار سريع.",
+   "en": "The tiny distance across the cell makes diffusion fast."
+  },
+  "src": [
+   "ap-4-2"
+  ]
+ },
+ "cuboidal_cell": {
+  "s": null,
+  "topic": "cell",
+  "n": {
+   "ar": "الخلية الطلائية المكعبة",
+   "en": "Cuboidal epithelial cell"
+  },
+  "e": {
+   "ar": "خلية شكلها زي المكعب، بتفرز وتمتص.",
+   "en": "A cube-shaped cell that secretes and absorbs."
+  },
+  "d": {
+   "ar": "خلية طلائية طولها قد عرضها تقريبًا.",
+   "en": "An epithelial cell about as tall as it is wide."
+  },
+  "st": {
+   "ar": "نواة مستديرة في النص.",
+   "en": "A round central nucleus."
+  },
+  "f": {
+   "ar": "الإفراز والامتصاص في الغدد وأنابيب الكلى.",
+   "en": "Secretion and absorption in glands and kidney tubules."
+  },
+  "h": {
+   "ar": "بتبطن حويصلات الغدة الدرقية وقنوات كتير.",
+   "en": "Lines thyroid follicles and many ducts."
+  },
+  "x": {
+   "ar": "في أنابيب الكلى بتسترجع المية والمواد المفيدة للدم.",
+   "en": "In kidney tubules it reclaims water and useful substances for the blood."
+  },
+  "src": [
+   "ap-4-2"
+  ]
+ },
+ "hepatocyte": {
+  "s": "digestive",
+  "topic": "cell",
+  "n": {
+   "ar": "الخلية الكبدية",
+   "en": "Hepatocyte (liver cell)"
+  },
+  "e": {
+   "ar": "خلية الكبد الشغالة اللي بتعمل حاجات كتير.",
+   "en": "The busy liver cell that does many jobs."
+  },
+  "d": {
+   "ar": "الخلية الأساسية في الكبد.",
+   "en": "The main cell of the liver."
+  },
+  "st": {
+   "ar": "خلية كبيرة متعددة الأوجه، فيها شبكة إندوبلازمية وميتوكوندريا كتير.",
+   "en": "A large many-sided cell rich in ER and mitochondria."
+  },
+  "f": {
+   "ar": "تكوين العصارة الصفراء وبروتينات البلازما، وتخزين الجليكوجين، وإزالة السموم.",
+   "en": "Makes bile and plasma proteins, stores glycogen and detoxifies."
+  },
+  "h": {
+   "ar": "الشبكة الملساء الكتير فيها هي اللي بتساعد في إزالة السموم.",
+   "en": "Its abundant smooth ER helps detoxification."
+  },
+  "x": {
+   "ar": "خلايا الكبد عندها قدرة كبيرة على التجدد.",
+   "en": "Liver cells have a strong ability to regenerate."
+  },
+  "src": [
+   "ap-23-1",
+   "ap-3-2"
+  ]
+ },
+ "oocyte": {
+  "s": "reproductive",
+  "n": {
+   "ar": "خلية البويضة",
+   "en": "Oocyte (egg cell)"
+  },
+  "e": {
+   "ar": "البويضة هي أكبر خلية في جسم الإنسان.",
+   "en": "The egg cell is the largest cell in the human body."
+  },
+  "d": {
+   "ar": "الخلية الجنسية الأنثوية.",
+   "en": "The female sex cell (gamete)."
+  },
+  "st": {
+   "ar": "خلية كبيرة مستديرة، سيتوبلازم كتير، وحواليها غلاف شفاف.",
+   "en": "A large round cell with plenty of cytoplasm and a clear coat around it."
+  },
+  "f": {
+   "ar": "الاتحاد مع الحيوان المنوي لتكوين الزيجوت.",
+   "en": "Joins with a sperm to form a zygote."
+  },
+  "h": {
+   "ar": "فيها 23 كروموسوم بس، والسيتوبلازم الكتير بيغذي الجنين في أول أيامه.",
+   "en": "It carries 23 chromosomes; its large cytoplasm feeds the early embryo."
+  },
+  "x": {
+   "ar": "الانقسام الميوزي فيها مش متساوي؛ معظم السيتوبلازم بيروح لخلية واحدة.",
+   "en": "Its meiosis is unequal: most cytoplasm goes to one cell."
+  },
+  "src": [
+   "ap-27-2"
+  ]
+ },
+ "sperm": {
+  "s": "reproductive",
+  "n": {
+   "ar": "الحيوان المنوي",
+   "en": "Sperm cell"
+  },
+  "e": {
+   "ar": "خلية صغيرة جدًا ليها ديل بتعوم بيه.",
+   "en": "A tiny cell with a tail it swims with."
+  },
+  "d": {
+   "ar": "الخلية الجنسية الذكرية.",
+   "en": "The male sex cell (gamete)."
+  },
+  "st": {
+   "ar": "راس فيها النواة، وقطعة وسطى فيها ميتوكوندريا، وذيل (سوط).",
+   "en": "A head with the nucleus, a midpiece of mitochondria, and a tail (flagellum)."
+  },
+  "f": {
+   "ar": "الوصول للبويضة وتخصيبها.",
+   "en": "Reaches and fertilises the egg."
+  },
+  "h": {
+   "ar": "الميتوكوندريا بتدي طاقة لحركة الذيل.",
+   "en": "Mitochondria power the tail."
+  },
+  "x": {
+   "ar": "فيه 23 كروموسوم، والكروموسوم الجنسي فيه X أو Y بيحدد جنس الجنين.",
+   "en": "It carries 23 chromosomes; its X or Y sex chromosome determines the baby's sex."
+  },
+  "src": [
+   "ap-27-1"
+  ]
+ },
+ "dendrite": {
+  "s": "nervous",
+  "n": {
+   "ar": "الزوائد الشجيرية",
+   "en": "Dendrites"
+  },
+  "e": {
+   "ar": "فروع زي الشجرة بتستقبل الرسايل.",
+   "en": "Tree-like branches that receive messages."
+  },
+  "d": {
+   "ar": "زوائد قصيرة متفرعة من جسم الخلية العصبية.",
+   "en": "Short branching extensions of a neuron's cell body."
+  },
+  "st": {
+   "ar": "فروع كتير بتكبّر مساحة الاستقبال.",
+   "en": "Many branches that enlarge the receiving area."
+  },
+  "f": {
+   "ar": "استقبال الإشارات من خلايا تانية وتوصيلها لجسم الخلية.",
+   "en": "Receive signals from other cells and carry them to the cell body."
+  },
+  "h": {
+   "ar": "الخلية الواحدة ممكن تستقبل آلاف الإشارات عن طريقها.",
+   "en": "One neuron can receive thousands of inputs through them."
+  },
+  "x": {
+   "ar": "الإشارات اللي بتوصل بتتجمع في جسم الخلية وتقرر هل الخلية هتطلق إشارة ولا لأ.",
+   "en": "Incoming signals add up at the cell body to decide whether the neuron fires."
+  },
+  "src": [
+   "ap-12-2"
+  ]
+ },
+ "axon": {
+  "s": "nervous",
+  "n": {
+   "ar": "المحور",
+   "en": "Axon"
+  },
+  "e": {
+   "ar": "السلك الطويل اللي بيبعت الرسالة بعيد.",
+   "en": "The long wire that sends the message far away."
+  },
+  "d": {
+   "ar": "زائدة طويلة واحدة من الخلية العصبية.",
+   "en": "A single long extension of a neuron."
+  },
+  "st": {
+   "ar": "أنبوبة طويلة ممكن يحيط بيها غلاف ميلين، وبتنتهي بتفرعات.",
+   "en": "A long tube, often wrapped in myelin, ending in branches."
+  },
+  "f": {
+   "ar": "نقل الإشارة العصبية بعيد عن جسم الخلية.",
+   "en": "Carries the nerve impulse away from the cell body."
+  },
+  "h": {
+   "ar": "بعض المحاور طولها ممكن يوصل لأكتر من متر (من الحبل الشوكي لصابع الرجل).",
+   "en": "Some axons are over a metre long (spinal cord to toe)."
+  },
+  "x": {
+   "ar": "في نهايته بتتفرز مواد كيميائية (نواقل عصبية) بتنقل الإشارة للخلية اللي بعدها.",
+   "en": "At its end, chemical neurotransmitters pass the signal to the next cell."
+  },
+  "src": [
+   "ap-12-2"
+  ]
+ },
+ "myelin": {
+  "s": "nervous",
+  "n": {
+   "ar": "غلاف الميلين",
+   "en": "Myelin sheath"
+  },
+  "e": {
+   "ar": "عازل حوالين السلك العصبي بيخلي الرسالة أسرع.",
+   "en": "Insulation around the nerve wire that speeds up messages."
+  },
+  "d": {
+   "ar": "غلاف دهني حوالين بعض المحاور.",
+   "en": "A fatty wrapping around some axons."
+  },
+  "st": {
+   "ar": "طبقات من غشاء خلايا دبقية ملفوفة حوالين المحور، وبينها فراغات صغيرة.",
+   "en": "Layers of glial cell membrane wrapped around the axon, with small gaps between them."
+  },
+  "f": {
+   "ar": "عزل المحور وتسريع نقل الإشارة جدًا.",
+   "en": "Insulates the axon and greatly speeds conduction."
+  },
+  "h": {
+   "ar": "لونه الأبيض هو سبب اسم المادة البيضاء في المخ والحبل الشوكي.",
+   "en": "Its white colour gives white matter its name."
+  },
+  "x": {
+   "ar": "الإشارة بتنط من فراغ للتاني بين أجزاء الميلين، فبتبقى أسرع بكتير.",
+   "en": "The impulse jumps from gap to gap between myelin segments, making it much faster."
+  },
+  "src": [
+   "ap-12-2"
+  ]
+ },
+ "flagellum": {
+  "s": "reproductive",
+  "n": {
+   "ar": "السوط (الذيل)",
+   "en": "Flagellum"
+  },
+  "e": {
+   "ar": "ديل الحيوان المنوي اللي بيعوم بيه.",
+   "en": "The sperm's tail used for swimming."
+  },
+  "d": {
+   "ar": "زائدة طويلة متحركة.",
+   "en": "A long, whip-like moving extension."
+  },
+  "st": {
+   "ar": "أنابيب دقيقة جوه غشاء.",
+   "en": "Microtubules inside a membrane."
+  },
+  "f": {
+   "ar": "تحريك الخلية.",
+   "en": "Moves the cell."
+  },
+  "h": {
+   "ar": "الحيوان المنوي هو الخلية الوحيدة في جسم الإنسان اللي ليها سوط.",
+   "en": "The sperm is the only human cell with a flagellum."
+  },
+  "x": {
+   "ar": "الطاقة بتيجي من ميتوكوندريا القطعة الوسطى.",
+   "en": "Its energy comes from the midpiece mitochondria."
+  },
+  "src": [
+   "ap-27-1"
+  ]
+ },
+ "cilia": {
+  "s": null,
+  "n": {
+   "ar": "الأهداب",
+   "en": "Cilia"
+  },
+  "e": {
+   "ar": "شعيرات صغيرة جدًا بتتحرك وبتكنس المخاط.",
+   "en": "Tiny moving hairs that sweep mucus along."
+  },
+  "d": {
+   "ar": "زوائد قصيرة كتيرة على سطح بعض الخلايا.",
+   "en": "Many short extensions on the surface of some cells."
+  },
+  "st": {
+   "ar": "أنابيب دقيقة جوه غشاء، أقصر من السوط.",
+   "en": "Microtubules inside a membrane, shorter than a flagellum."
+  },
+  "f": {
+   "ar": "تحريك المخاط في المجاري التنفسية والبويضة في قناة فالوب.",
+   "en": "Move mucus in airways and the egg in the uterine tube."
+  },
+  "h": {
+   "ar": "بتتحرك مع بعض في موجات منتظمة.",
+   "en": "They beat together in coordinated waves."
+  },
+  "x": {
+   "ar": "دخان السجاير بيشلّ حركة الأهداب، فالمخاط والتراب بيتجمعوا.",
+   "en": "Cigarette smoke paralyses cilia, so mucus and dust build up."
+  },
+  "src": [
+   "ap-4-2",
+   "ap-22-1"
+  ]
+ },
+ "cytoskeleton": {
+  "s": null,
+  "topic": "cell",
+  "n": {
+   "ar": "الهيكل الخلوي",
+   "en": "Cytoskeleton"
+  },
+  "e": {
+   "ar": "الهيكل الخلوي زي العواميد والكابلات اللي شايلة الخلية من جوه.",
+   "en": "The cytoskeleton is like the poles and cables holding the cell up from inside."
+  },
+  "d": {
+   "ar": "شبكة من خيوط بروتينية جوه السيتوبلازم.",
+   "en": "A network of protein filaments in the cytoplasm."
+  },
+  "st": {
+   "ar": "3 أنواع: خيوط أكتين رفيعة، وخيوط وسطية، وأنيبيبات دقيقة مجوفة.",
+   "en": "Three kinds: thin actin microfilaments, intermediate filaments and hollow microtubules."
+  },
+  "f": {
+   "ar": "بيدّي الخلية شكلها، وبيثبت العضيات، وبيساعد في الحركة والانقسام.",
+   "en": "Gives the cell its shape, anchors organelles and helps movement and division."
+  },
+  "h": {
+   "ar": "الأنيبيبات الدقيقة بتعمل خيوط المغزل وقت الانقسام، وبتكوّن الأهداب والأسواط.",
+   "en": "Microtubules form the spindle during division and build cilia and flagella."
+  },
+  "x": {
+   "ar": "الحويصلات بتتنقل جوه الخلية على الأنيبيبات الدقيقة بمساعدة بروتينات حركية.",
+   "en": "Vesicles travel along microtubules pulled by motor proteins."
+  },
+  "src": [
+   "ap-3-2"
+  ]
+ },
+ "hemoglobin": {
+  "s": "circulatory",
+  "topic": "blood",
+  "n": {
+   "ar": "الهيموجلوبين",
+   "en": "Haemoglobin"
+  },
+  "e": {
+   "ar": "الهيموجلوبين بروتين أحمر جوه كرات الدم الحمراء بيشيل الأكسجين.",
+   "en": "Haemoglobin is a red protein in red blood cells that carries oxygen."
+  },
+  "d": {
+   "ar": "بروتين ناقل للأكسجين موجود جوه كرات الدم الحمراء.",
+   "en": "An oxygen-carrying protein inside red blood cells."
+  },
+  "st": {
+   "ar": "4 سلاسل بروتين (جلوبين)، كل سلسلة فيها مجموعة هيم في نصها ذرة حديد.",
+   "en": "Four protein (globin) chains, each holding a haem group with an iron atom at its centre."
+  },
+  "f": {
+   "ar": "بياخد الأكسجين في الرئتين ويسيبه في الأنسجة، وبيشيل جزء من ثاني أكسيد الكربون.",
+   "en": "Picks up oxygen in the lungs and releases it in tissues; also carries some CO₂."
+  },
+  "h": {
+   "ar": "كل جزيء بيشيل لحد 4 جزيئات أكسجين، وكل كرة حمراء فيها حوالي 300 مليون جزيء.",
+   "en": "Each molecule carries up to four O₂; each red cell holds about 300 million molecules."
+  },
+  "x": {
+   "ar": "لما الكرات الحمراء القديمة تتكسر، الحديد بيتعاد استخدامه والهيم بيتحوّل لصبغة البيليروبين اللي الكبد بيتخلص منها.",
+   "en": "When old red cells break down, iron is recycled and haem becomes bilirubin, cleared by the liver."
+  },
+  "src": [
+   "ap-18-3"
+  ]
+ },
+ "cartilage": {
+  "s": "skeletal",
+  "topic": "tissues",
+  "n": {
+   "ar": "الغضروف",
+   "en": "Cartilage"
+  },
+  "e": {
+   "ar": "الغضروف نسيج مرن وناعم، زي اللي في طرف مناخيرك وودنك.",
+   "en": "Cartilage is a smooth, bendy tissue, like in the tip of your nose and your ear."
+  },
+  "d": {
+   "ar": "نسيج ضام مرن ومتين.",
+   "en": "A firm, flexible connective tissue."
+  },
+  "st": {
+   "ar": "خلايا غضروفية جوه فجوات في مادة بين خلوية جيلاتينية فيها ألياف كولاجين ومرنة.",
+   "en": "Chondrocytes in small spaces within a gel-like matrix with collagen and elastic fibres."
+  },
+  "f": {
+   "ar": "بيدعم ويقلل الاحتكاك في المفاصل، وبيدّي شكل للأنف والأذن والقصبة.",
+   "en": "Supports, reduces friction at joints, and shapes the nose, ear and trachea."
+  },
+  "h": {
+   "ar": "3 أنواع: زجاجي (أكتر نوع، في المفاصل والقصبة)، ومرن (الأذن)، وليفي (الأقراص بين الفقرات).",
+   "en": "Three types: hyaline (most common, joints and trachea), elastic (ear) and fibrocartilage (intervertebral discs)."
+  },
+  "x": {
+   "ar": "الغضروف مافيهوش أوعية دموية، فبيتغذى بالانتشار، وعشان كده التئامه بطيء.",
+   "en": "Cartilage has no blood vessels and is fed by diffusion, so it heals slowly."
+  },
+  "src": [
+   "ap-4-3"
+  ]
+ }
+}
