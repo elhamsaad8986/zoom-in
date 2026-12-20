@@ -9,6 +9,13 @@ Facts that could not be confirmed by two trusted sources are **not** shown in th
 | Mitral valve named after the bishop's mitre | Not found in the downloaded sources; removed. |
 | Sinoatrial / atrioventricular node names | The relevant OpenStax page (19.2) was not downloaded; the app describes the conduction system without naming the nodes. |
 | Trisomy 21 as a karyotype example | Not in the downloaded sources; removed. |
+| Femur is "the longest and strongest bone" | Confirmed in OpenStax 8.4; a second independent source was not opened. Kept, because it is the textbook's own statement. |
+| Achilles tendon is "the strongest tendon" | Not confirmed (OpenStax only says "a strong tendon"); changed to "a strong tendon". |
+| Uterus is "among the strongest smooth muscles" | Not confirmed; replaced with the uterine wall's three layers (OpenStax 27.2). |
+| Long-term stress weakens immunity | Not in the opened sources; replaced with the shared bone-marrow origin of immune cells and osteoclasts (OpenStax 6.3). |
+| Premature babies lacking surfactant | Not in the opened sources; replaced with what surfactant is made of and what it does (OpenStax 22.1). |
+| Melanin "gathers over the nucleus" | Rewritten to what OpenStax 5.1 says: melanin passes to keratinocytes and protects their DNA from UV. |
+| Skin colour "not the number of melanocytes" | Rewritten to OpenStax 5.1's wording: colour depends on how much melanin is made and taken up, and its type. |
 | Kidney failure treatment (dialysis / transplant) | Not in the downloaded sources; removed from the quiz answer. |
 
 ## Differences between sources (explained in the app)

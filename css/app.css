@@ -359,7 +359,7 @@ main#view {
 .sys-grid .sys-chip .ic { width: 48px; height: 48px; border-radius: 16px; }
 
 /* ============ Level switch ============ */
-.levels { display: inline-flex; background: var(--surface2); border-radius: 999px; padding: 4px; gap: 2px; box-shadow: inset 0 0 0 1px var(--line); }
+.levels { display: inline-flex; background: var(--surface2); border-radius: 999px; padding: 4px; gap: 2px; box-shadow: inset 0 0 0 1px var(--line); max-width: 100%; }
 .levels button { border: none; background: transparent; padding: .35rem .7rem; border-radius: 999px; font-weight: 800; font-size: .8rem; color: var(--muted); cursor: pointer; transition: all .2s; white-space: nowrap; }
 .levels button.on { background: var(--grad); color: #fff; box-shadow: 0 4px 12px color-mix(in srgb, var(--primary) 30%, transparent); }
 
@@ -429,7 +429,7 @@ table.t th { color: var(--muted); font-size: .82rem; }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
 /* ============ Settings ============ */
-.set-row { display: flex; align-items: center; justify-content: space-between; gap: .8rem; padding: .75rem 0; border-bottom: 1px solid var(--line); }
+.set-row { display: flex; align-items: center; justify-content: space-between; gap: .5rem .8rem; flex-wrap: wrap; padding: .75rem 0; border-bottom: 1px solid var(--line); }
 .set-row:last-child { border-bottom: none; }
 .set-row .lbl2 { font-weight: 800; }
 .set-row .lbl2 small { display: block; color: var(--muted); font-weight: 600; font-size: .8rem; }
@@ -527,3 +527,4 @@ table.t th { color: var(--muted); font-size: .82rem; }
 }
 [dir="rtl"] .flipx { transform: scaleX(-1); }
 .lesson-item > svg { flex: none; color: var(--muted); }
+@media (max-width: 400px) { .levels button { padding: .32rem .55rem; font-size: .76rem; } }

@@ -318,5 +318,25 @@
   "title": "Hypertension",
   "org": "World Health Organization (WHO)",
   "url": "https://www.who.int/news-room/fact-sheets/detail/hypertension"
+ },
+ "ap-8-4": {
+  "title": "8.4 Bones of the Lower Limb",
+  "org": "OpenStax — Anatomy and Physiology 2e",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+ },
+ "ap-11-6": {
+  "title": "11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+  "org": "OpenStax — Anatomy and Physiology 2e",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+ },
+ "ap-17-3": {
+  "title": "17.3 The Pituitary Gland and Hypothalamus",
+  "org": "OpenStax — Anatomy and Physiology 2e",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus"
+ },
+ "ap-23-5": {
+  "title": "23.5 The Small and Large Intestines",
+  "org": "OpenStax — Anatomy and Physiology 2e",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
  }
 }

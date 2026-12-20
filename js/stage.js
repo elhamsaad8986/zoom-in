@@ -76,13 +76,26 @@ export function createStage(host, opts = {}) {
     const w = host.clientWidth, h = host.clientHeight;
     labelsLayer.style.display = labelsOn ? '' : 'none';
     if (!labelsOn) return;
+    // project, then place greedily (nearest first) and hide labels that would overlap a placed one
+    const cand = [];
     for (const L of labels) {
       if (!isVisible(L.obj)) { L.el.style.display = 'none'; continue; }
       L.obj.getWorldPosition(tmp); tmp.add(L.offset); tmp.project(camera);
       if (tmp.z > 1 || Math.abs(tmp.x) > 1.1 || Math.abs(tmp.y) > 1.1) { L.el.style.display = 'none'; continue; }
-      L.el.style.display = '';
-      L.el.style.left = ((tmp.x + 1) / 2 * w) + 'px';
-      L.el.style.top = ((1 - tmp.y) / 2 * h) + 'px';
+      if (!L.w) { L.el.style.display = ''; L.w = L.el.offsetWidth || 60; L.h = L.el.offsetHeight || 18; }
+      cand.push({ L, x: (tmp.x + 1) / 2 * w, y: (1 - tmp.y) / 2 * h, z: tmp.z });
+    }
+    cand.sort((a, b) => a.z - b.z);
+    const placed = [];
+    for (const c of cand) {
+      // label box: centred on x, bottom at y - 20% of its height (matches translate(-50%,-120%))
+      const bx = c.x - c.L.w / 2, by = c.y - c.L.h * 1.2, pad = 2;
+      const hit = placed.some(p => bx < p.x + p.w + pad && bx + c.L.w + pad > p.x && by < p.y + p.h + pad && by + c.L.h + pad > p.y);
+      if (hit) { c.L.el.style.display = 'none'; continue; }
+      placed.push({ x: bx, y: by, w: c.L.w, h: c.L.h });
+      c.L.el.style.display = '';
+      c.L.el.style.left = c.x + 'px';
+      c.L.el.style.top = c.y + 'px';
     }
   }
 

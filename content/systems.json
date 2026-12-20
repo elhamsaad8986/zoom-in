@@ -1,276 +1,1172 @@
 [
-{"id":"skeletal","color":"#c9a46a","name":{"ar":"الجهاز الهيكلي","en":"Skeletal system"},
- "organs":["skull","vertebral_column","rib_cage","clavicle","scapula","pelvis","humerus","radius_ulna","hand_bones","femur","patella","tibia_fibula","foot_bones","bone_marrow"],
- "cam":{"pos":[0,1.0,2.9],"target":[0,0.9,0]},
- "src":["ap-6-1","ap-7-1","ap-6-3"],
- "intro":{
-  "e":{"ar":"الهيكل العظمي هو 'السقالة' اللي شايلة جسمك. بيحمي أعضاءك المهمة زي المخ والقلب، وبيساعدك تتحرك مع العضلات.","en":"The skeleton is the scaffold that holds your body up. It protects important organs like the brain and heart and helps you move with your muscles."},
-  "n":{"ar":"الجهاز الهيكلي مكوّن من العظام والغضاريف والأربطة. الإنسان البالغ عنده 206 عظمة.\n**وظايفه:**\n- الدعم وإعطاء الجسم شكله.\n- حماية الأعضاء الداخلية (الجمجمة للمخ، والقفص الصدري للقلب والرئتين).\n- الحركة بالتعاون مع العضلات.\n- تخزين المعادن، خصوصًا الكالسيوم والفوسفور.\n- تكوين خلايا الدم في نخاع العظم الأحمر.\n- تخزين الدهون في النخاع الأصفر.","en":"The skeletal system is made of bones, cartilage and ligaments; an adult has 206 bones.\n**Functions:**\n- Support and body shape.\n- Protection of internal organs (skull for the brain, rib cage for heart and lungs).\n- Movement together with muscles.\n- Storage of minerals, especially calcium and phosphorus.\n- Making blood cells in red bone marrow.\n- Storing fat in yellow marrow."},
-  "h":{"ar":"الهيكل بيتقسم لـ**هيكل محوري** (الجمجمة والعمود الفقري والقفص الصدري) و**هيكل طرفي** (عظام الأطراف وحزامي الكتف والحوض).\nالأطفال عندهم عظام أكتر لأن بعض العظام بتلتحم مع بعض في الطفولة والمراهقة.\nالعظام بتتقسم حسب الشكل: طويلة (زي الفخذ)، وقصيرة (زي الرسغ)، ومسطحة (زي الجمجمة)، وغير منتظمة (زي الفقرات).","en":"The skeleton divides into the **axial skeleton** (skull, vertebral column, thoracic cage) and the **appendicular skeleton** (limb bones plus shoulder and pelvic girdles).\nChildren have more bones because some fuse during childhood and adolescence.\nBones are grouped by shape: long (femur), short (wrist bones), flat (skull) and irregular (vertebrae)."},
-  "x":{"ar":"العظم نسيج حي بيتجدد باستمرار: الخلايا البانية بتكوّن مادة عظمية جديدة، والهادمة بتكسر القديمة، والخلايا العظمية الناضجة بتتابع حالة المادة.\nالعظم الكثيف بيتكون من أوستيونات حوالين قنوات فيها أوعية دموية، والإسفنجي فيه صفائح رفيعة بينها نخاع أحمر.\nتكوين خلايا الدم (Hematopoiesis) بيحصل في النخاع الأحمر: كرات حمراء وبيضاء وصفائح.","en":"Bone is living tissue that constantly remodels: osteoblasts lay down new matrix, osteoclasts break old matrix down, and mature osteocytes monitor it.\nCompact bone is built of osteons around vascular canals; spongy bone has thin plates (trabeculae) with red marrow between them.\nHematopoiesis, making red cells, white cells and platelets, happens in red marrow."}},
- "tissues":{
-  "e":{"ar":"العظم والغضروف، وهم نوعين من النسيج الضام.","en":"Bone and cartilage, two kinds of connective tissue."},
-  "n":{"ar":"- **العظم:** نسيج ضام صلب، مادته بين الخلوية فيها أملاح كالسيوم وألياف كولاجين.\n- **الغضروف:** نسيج ضام مرن موجود في أطراف العظام والأنف والأذن والأقراص بين الفقرات.\n- **الأربطة:** نسيج ضام كثيف بيربط العظام ببعض عند المفاصل.","en":"- **Bone:** hard connective tissue whose matrix contains calcium salts and collagen.\n- **Cartilage:** flexible connective tissue at bone ends, the nose, ear and intervertebral discs.\n- **Ligaments:** dense connective tissue joining bones at joints."},
-  "h":{"ar":"العظم نوعين: **كثيف** من برّه (قوي ومقاوم للضغط) و**إسفنجي** من جوه (خفيف وفيه نخاع). الكولاجين بيدّي مرونة والأملاح بتدي صلابة؛ لو العظم فقد الأملاح يبقى طري، ولو فقد الكولاجين يبقى هش.","en":"Bone is **compact** outside (strong, resists compression) and **spongy** inside (light, holds marrow). Collagen gives flexibility and minerals give hardness: without minerals bone is rubbery; without collagen it is brittle."},
-  "x":{"ar":"الأوستيون هو الوحدة التركيبية للعظم الكثيف: صفائح دايرية حوالين قناة مركزية فيها أوعية وأعصاب، والخلايا العظمية في فجوات بينها متوصلة بقنوات دقيقة. الغضروف مافيهوش أوعية دموية، عشان كده التئامه بطيء.","en":"The osteon is compact bone's structural unit: circular lamellae around a central canal with vessels and nerves, with osteocytes in spaces linked by tiny channels. Cartilage has no blood vessels, so it heals slowly."}},
- "cells":{
-  "e":{"ar":"خلايا عظمية عايشة جوه العظم الصلب.","en":"Bone cells living inside hard bone."},
-  "n":{"ar":"- **الخلايا البانية:** بتكوّن مادة عظمية جديدة.\n- **الخلايا العظمية:** خلايا ناضجة بتحافظ على العظم.\n- **الخلايا الهادمة:** بتكسر العظم القديم.\n- **خلايا الغضروف:** موجودة جوه الغضروف.","en":"- **Osteoblasts:** build new bone matrix.\n- **Osteocytes:** mature cells that maintain bone.\n- **Osteoclasts:** break down old bone.\n- **Chondrocytes:** cartilage cells."},
-  "h":{"ar":"الخلية البانية لما تتحاصر جوه المادة اللي كوّنتها بتتحول لخلية عظمية. التوازن بين البناء والهدم بيحدد كثافة العظم.","en":"An osteoblast that becomes trapped in the matrix it made turns into an osteocyte. The balance of building and breakdown sets bone density."},
-  "x":{"ar":"الخلايا الجذعية في النخاع الأحمر هي أصل كل خلايا الدم، والخلايا الهادمة نفسها أصلها من خلايا دم بيضاء.","en":"Stem cells in red marrow give rise to all blood cells; osteoclasts themselves derive from white-blood-cell lineages."}},
- "relations":{
-  "e":{"ar":"العضلات بتشد العظام عشان تتحرك، والعظم بيعمل خلايا الدم.","en":"Muscles pull bones to move them, and bones make blood cells."},
-  "n":{"ar":"- **العضلي:** العضلات متثبتة في العظام بالأوتار وبتحركها.\n- **الدوري:** نخاع العظم بيكوّن خلايا الدم.\n- **العصبي:** الجمجمة والعمود الفقري بيحموا المخ والحبل الشوكي.\n- **الغدد الصماء:** هرمونات بتنظم نمو العظام ومستوى الكالسيوم.\n- **التنفسي:** القفص الصدري بيحمي الرئتين ويساعد في التنفس.","en":"- **Muscular:** muscles attach to bones by tendons and move them.\n- **Circulatory:** bone marrow makes blood cells.\n- **Nervous:** skull and spine protect the brain and spinal cord.\n- **Endocrine:** hormones control bone growth and calcium levels.\n- **Respiratory:** the rib cage protects the lungs and aids breathing."},
-  "h":{"ar":"العظم بيشتغل كبنك للكالسيوم: لما الكالسيوم في الدم يقل بيتسحب من العظم، والكالسيوم مهم لانقباض العضلات ونقل الإشارات العصبية وتجلط الدم.","en":"Bone acts as a calcium bank: when blood calcium falls, calcium is drawn from bone; calcium is vital for muscle contraction, nerve signalling and clotting."},
-  "x":{"ar":"الجلد بيكوّن فيتامين D بالشمس، وفيتامين D لازم لامتصاص الكالسيوم من الأمعاء، فالجهاز الغطائي والهضمي والهيكلي مرتبطين ببعض.","en":"Skin makes vitamin D in sunlight, and vitamin D is needed to absorb calcium from the gut, linking the integumentary, digestive and skeletal systems."}}},
-
-{"id":"muscular","color":"#e0565b","name":{"ar":"الجهاز العضلي","en":"Muscular system"},
- "organs":["pectoralis","deltoid","biceps","triceps","forearm_muscles","rectus_abdominis","trapezius","gluteus","quadriceps","hamstrings","gastrocnemius","diaphragm"],
- "cam":{"pos":[0,1.0,2.9],"target":[0,0.9,0]},
- "src":["ap-10-1","ap-10-2","ap-4-4"],
- "intro":{
-  "e":{"ar":"العضلات هي الموتور اللي بيحرك جسمك. بتنقبض (تقصر) وتشد العظم.","en":"Muscles are the motors that move your body. They contract (shorten) and pull on bones."},
-  "n":{"ar":"الجهاز العضلي يشمل العضلات الهيكلية اللي بتحرك الجسم.\n**وظايفه:**\n- الحركة (المشي والكتابة والكلام).\n- الحفاظ على وقفة الجسم.\n- تثبيت المفاصل.\n- توليد الحرارة (زي الرعشة في البرد).\nفي الجسم 3 أنواع عضلات: هيكلية، وقلبية، وملساء.","en":"The muscular system includes the skeletal muscles that move the body.\n**Functions:**\n- Movement (walking, writing, speaking).\n- Maintaining posture.\n- Stabilising joints.\n- Producing heat (as in shivering).\nThe body has three muscle types: skeletal, cardiac and smooth."},
-  "h":{"ar":"العضلة بتشد بس ما بتزقّش، عشان كده العضلات بتشتغل في أزواج متضادة: لما ذات الرأسين تنقبض الكوع يتثني، ولما ثلاثية الرؤوس تنقبض يتفرد.\nالعضلة متصلة بالعظم عن طريق **وتر**، والمفصل بيكون نقطة الارتكاز.","en":"A muscle can only pull, never push, so muscles work in opposing pairs: the biceps bends the elbow and the triceps straightens it.\nMuscles attach to bone by a **tendon**, with the joint acting as the pivot."},
-  "x":{"ar":"العضلة الهيكلية مترتبة في مستويات: عضلة ← حزم ← ألياف (خلايا) ← لييفات ← ساركوميرات.\nالانقباض بيحصل بالخيوط المنزلقة: رؤوس الميوسين بتمسك الأكتين وتشده باستخدام طاقة الـATP، والكالسيوم هو اللي بيبدأ العملية.\nالإشارة بتيجي من خلية عصبية حركية عند الوصلة العصبية العضلية.","en":"Skeletal muscle is organised: muscle → fascicles → fibres (cells) → myofibrils → sarcomeres.\nContraction follows the sliding filament model: myosin heads grab actin and pull it using ATP, triggered by calcium.\nThe signal comes from a motor neuron at the neuromuscular junction."}},
- "tissues":{
-  "e":{"ar":"نسيج عضلي، وكمان نسيج ضام بيغلف العضلة ويوصلها بالعظم.","en":"Muscle tissue, plus connective tissue that wraps muscles and links them to bone."},
-  "n":{"ar":"- **عضلي هيكلي:** مخطط وإرادي.\n- **عضلي قلبي:** مخطط ولا إرادي، في القلب بس.\n- **عضلي أملس:** غير مخطط ولا إرادي، في جدران الأعضاء المجوفة والأوعية.\n- **نسيج ضام:** أغلفة العضلة والأوتار.","en":"- **Skeletal muscle:** striated and voluntary.\n- **Cardiac muscle:** striated and involuntary, only in the heart.\n- **Smooth muscle:** non-striated, involuntary, in hollow organ and vessel walls.\n- **Connective tissue:** muscle wrappings and tendons."},
-  "h":{"ar":"كل عضلة هيكلية متغلفة بطبقات نسيج ضام (حوالين العضلة كلها، وحوالين كل حزمة، وحوالين كل ليفة)، والطبقات دي بتتجمع في الأطراف وتعمل الوتر.","en":"Each skeletal muscle is wrapped in connective-tissue layers (around the whole muscle, each fascicle and each fibre) that merge at the ends to form the tendon."},
-  "x":{"ar":"العضلة فيها أوعية دموية كتير لتوصيل الأكسجين والجلوكوز، وأعصاب لكل وحدة حركية (خلية عصبية + الألياف اللي بتغذيها).","en":"Muscle is richly supplied with blood vessels for oxygen and glucose, and nerves for each motor unit (one motor neuron plus the fibres it supplies)."}},
- "cells":{
-  "e":{"ar":"خلايا عضلية طويلة اسمها ألياف عضلية.","en":"Long muscle cells called muscle fibres."},
-  "n":{"ar":"الليفة العضلية الهيكلية خلية طويلة جدًا أسطوانية، فيها أنوية كتير على أطرافها، ومليانة لييفات بتعمل التخطيط.","en":"A skeletal muscle fibre is a very long cylindrical cell with many peripheral nuclei, packed with myofibrils that create the stripes."},
-  "h":{"ar":"الليفة فيها ميتوكوندريا كتير لإنتاج الـATP، وشبكة إندوبلازمية ملساء متخصصة بتخزن الكالسيوم.","en":"The fibre has many mitochondria for ATP and a specialised smooth ER that stores calcium."},
-  "x":{"ar":"الساركومير هو المسافة بين خطين Z، وفيه خيوط أكتين رفيعة وميوسين سميكة متداخلة؛ لما الساركوميرات تقصر مع بعض العضلة كلها بتقصر.","en":"A sarcomere spans from one Z-line to the next, with thin actin and thick myosin filaments overlapping; when sarcomeres shorten together, the whole muscle shortens."}},
- "relations":{
-  "e":{"ar":"الأعصاب بتدي الأوامر للعضلات، والدم بيوصّل ليها الأكسجين.","en":"Nerves give muscles orders, and blood brings them oxygen."},
-  "n":{"ar":"- **الهيكلي:** العضلات بتحرك العظام.\n- **العصبي:** كل انقباض إرادي بيبدأ بإشارة عصبية.\n- **الدوري والتنفسي:** توصيل الأكسجين والغذا وشيل ثاني أكسيد الكربون.\n- **الهضمي:** الغذا مصدر الطاقة للعضلات.\n- **الغطائي:** العرق بيطرد الحرارة الزيادة اللي العضلات بتولدها.","en":"- **Skeletal:** muscles move bones.\n- **Nervous:** every voluntary contraction starts with a nerve signal.\n- **Circulatory & respiratory:** deliver oxygen and nutrients, remove CO₂.\n- **Digestive:** food supplies muscle energy.\n- **Integumentary:** sweat removes excess heat made by muscles."},
-  "h":{"ar":"الحجاب الحاجز عضلة هيكلية بس شغلها الأساسي في التنفس، والعضلات الملساء بتحرك الأكل في القناة الهضمية.","en":"The diaphragm is a skeletal muscle whose main job is breathing, and smooth muscle moves food along the gut."},
-  "x":{"ar":"وقت المجهود العنيف، العضلات ممكن تشتغل لفترة قصيرة من غير أكسجين كفاية (تنفس لاهوائي)، والقلب والرئتين بيزوّدوا شغلهم عشان يعوضوا.","en":"During intense effort, muscles can briefly work with too little oxygen (anaerobic respiration), and the heart and lungs speed up to compensate."}}},
-
-{"id":"nervous","color":"#f5b82e","name":{"ar":"الجهاز العصبي","en":"Nervous system"},
- "organs":["brain","brainstem","spinal_cord","nerves","eye"],
- "cam":{"pos":[0,1.25,2.4],"target":[0,1.15,0]},
- "src":["ap-12-1","ap-12-2","ap-4-5"],
- "intro":{
-  "e":{"ar":"الجهاز العصبي هو شبكة الاتصالات في جسمك. المخ هو القائد، والأعصاب هي الأسلاك اللي بتنقل الرسايل بسرعة البرق.","en":"The nervous system is your body's communication network. The brain is the boss, and nerves are the wires carrying lightning-fast messages."},
-  "n":{"ar":"الجهاز العصبي بيتقسم لجزئين:\n- **الجهاز العصبي المركزي:** المخ والحبل الشوكي.\n- **الجهاز العصبي الطرفي:** كل الأعصاب اللي برّاهم.\n**وظايفه التلاتة:** الإحساس (استقبال المعلومات)، والتكامل (فهمها واتخاذ القرار)، والاستجابة (أوامر للعضلات والغدد).","en":"The nervous system has two parts:\n- **Central nervous system (CNS):** brain and spinal cord.\n- **Peripheral nervous system (PNS):** all nerves outside them.\n**Its three functions:** sensation (receiving information), integration (making sense of it and deciding) and response (commands to muscles and glands)."},
-  "h":{"ar":"الجهاز الطرفي فيه جزء **جسمي** (إرادي، بيتحكم في العضلات الهيكلية) وجزء **ذاتي** (لا إرادي، بيتحكم في القلب والعضلات الملساء والغدد).\nالمادة الرمادية فيها أجسام الخلايا العصبية، والبيضاء فيها محاور عليها ميلين.","en":"The PNS has a **somatic** part (voluntary, controls skeletal muscle) and an **autonomic** part (involuntary, controls heart, smooth muscle and glands).\nGrey matter holds neuron cell bodies; white matter holds myelinated axons."},
-  "x":{"ar":"الجهاز الذاتي بيتقسم لسمبثاوي (الكر والفر: يسرّع القلب ويوسّع حدقة العين) وباراسمبثاوي (الراحة والهضم).\nالإشارة العصبية جهد كهربائي بيمشي على المحور، وعند التشابك العصبي بتتحول لإشارة كيميائية (نواقل عصبية).","en":"The autonomic system splits into sympathetic (fight-or-flight: faster heart, wider pupils) and parasympathetic (rest-and-digest).\nA nerve impulse is an electrical signal along the axon, converted to a chemical signal (neurotransmitters) at the synapse."}},
- "tissues":{
-  "e":{"ar":"النسيج العصبي: خلايا عصبية وخلايا بتساعدها.","en":"Nervous tissue: nerve cells plus helper cells."},
-  "n":{"ar":"المكوّن الأساسي هو **النسيج العصبي**: عصبونات (الخلايا اللي بتنقل الإشارة) وخلايا دبقية (بتدعم وتحمي). ومعاهم نسيج ضام بيغلف الأعصاب والأغشية حوالين المخ.","en":"The main component is **nervous tissue**: neurons (which carry signals) and glial cells (which support and protect). Connective tissue wraps nerves and forms the membranes around the brain."},
-  "h":{"ar":"المخ والحبل الشوكي محميين بالعظم (الجمجمة والفقرات) وبأغشية اسمها السحايا وبسائل بيمتص الصدمات.","en":"The brain and spinal cord are protected by bone (skull, vertebrae), membranes called meninges, and shock-absorbing fluid."},
-  "x":{"ar":"في الجهاز المركزي خلايا دبقية بتعمل الميلين وأخرى بتنظف وتدافع، وفي الطرفي خلايا مختلفة بتعمل الميلين حوالين المحاور.","en":"In the CNS some glial cells form myelin and others clean up and defend; in the PNS different cells form myelin around axons."}},
- "cells":{
-  "e":{"ar":"الخلية العصبية ليها فروع تستقبل وسلك طويل يبعت.","en":"A nerve cell has branches to receive and a long wire to send."},
-  "n":{"ar":"**العصبون:** جسم خلية فيه النواة، وزوائد شجيرية بتستقبل الإشارات، ومحور طويل بيوصلها لخلية تانية أو لعضلة.\n**الخلايا الدبقية:** أصغر وأكتر عددًا، بتغذي وتحمي العصبونات.","en":"**Neuron:** a cell body with the nucleus, dendrites that receive signals, and a long axon that passes them on.\n**Glial cells:** smaller and more numerous; they nourish and protect neurons."},
-  "h":{"ar":"العصبونات بتتقسم حسب الوظيفة: حسية (من المستقبلات للمركز)، وحركية (من المركز للعضلات)، وموصّلة (بين الاتنين جوه المركز).","en":"Neurons are grouped by function: sensory (receptors to CNS), motor (CNS to muscles) and interneurons (connecting them within the CNS)."},
-  "x":{"ar":"معظم العصبونات الناضجة ما بتنقسمش، وده سبب إن إصابات المخ والحبل الشوكي صعب تتعالج.","en":"Most mature neurons do not divide, which is why brain and spinal cord injuries are hard to repair."}},
- "relations":{
-  "e":{"ar":"المخ بيتحكم في كل الأجهزة التانية.","en":"The brain controls all the other systems."},
-  "n":{"ar":"- **العضلي:** الأعصاب بتدي أوامر الحركة.\n- **الغدد الصماء:** تحت المهاد بيتحكم في الغدة النخامية.\n- **الدوري:** جذع المخ بيظبط ضربات القلب وضغط الدم.\n- **التنفسي:** جذع المخ بيتحكم في معدل التنفس.\n- **الدوري (للمخ):** المخ محتاج إمداد مستمر بالأكسجين والجلوكوز.","en":"- **Muscular:** nerves give movement commands.\n- **Endocrine:** the hypothalamus controls the pituitary.\n- **Circulatory:** the brainstem adjusts heart rate and blood pressure.\n- **Respiratory:** the brainstem sets breathing rate.\n- **Blood supply:** the brain needs constant oxygen and glucose."},
-  "h":{"ar":"الجهاز العصبي سريع وتأثيره قصير، والهرموني أبطأ وتأثيره أطول؛ الاتنين بيشتغلوا مع بعض للحفاظ على الاتزان الداخلي.","en":"The nervous system is fast and short-acting; the endocrine system is slower and longer-acting; together they maintain homeostasis."},
-  "x":{"ar":"الجهاز الذاتي بيتحكم في الهضم (حركة الأمعاء والإفرازات) والجهاز البولي (التبول) والجلد (العرق وقطر الأوعية).","en":"The autonomic system controls digestion (gut movement, secretions), urination and skin responses (sweating, vessel width)."}}},
-
-{"id":"circulatory","color":"#e53950","name":{"ar":"الجهاز الدوري","en":"Circulatory system"},
- "organs":["heart","aorta","arteries","capillaries","veins","vena_cava","pulmonary_artery","pulmonary_veins","blood","rbc","wbc","platelets","plasma"],
- "cam":{"pos":[0,1.15,2.6],"target":[0,1.0,0]},
- "src":["ap-19-1","ap-20-1","ap-18-1"],
- "intro":{
-  "e":{"ar":"الجهاز الدوري زي شبكة طرق: القلب هو المضخة، والأوعية هي الطرق، والدم هو العربيات اللي شايلة الأكسجين والغذا.","en":"The circulatory system is like a road network: the heart is the pump, vessels are the roads and blood is the delivery truck."},
-  "n":{"ar":"بيتكون من **القلب** و**الأوعية الدموية** (شرايين وأوردة وشعيرات) و**الدم**.\n**وظايفه:** نقل الأكسجين والغذاء والهرمونات للخلايا، وشيل ثاني أكسيد الكربون والفضلات، والدفاع عن الجسم، وتوزيع الحرارة.\nفيه دورتين: **الصغرى (الرئوية)** من القلب للرئتين وراجع، و**الكبرى (الجهازية)** من القلب للجسم وراجع.","en":"It consists of the **heart**, **blood vessels** (arteries, veins, capillaries) and **blood**.\n**Functions:** carry oxygen, nutrients and hormones to cells; remove CO₂ and wastes; defend the body; spread heat.\nThere are two circuits: **pulmonary** (heart → lungs → heart) and **systemic** (heart → body → heart)."},
-  "h":{"ar":"الدم بيمر على القلب مرتين في كل دورة كاملة.\nالشرايين بتنقل الدم **بعيد** عن القلب والأوردة **ناحيته**، بغض النظر عن الأكسجين: الشريان الرئوي بينقل دم غير مؤكسج والأوردة الرئوية بتنقل دم مؤكسج.","en":"Blood passes through the heart twice in each full circuit.\nArteries carry blood **away** from the heart and veins **toward** it, regardless of oxygen: the pulmonary arteries carry deoxygenated blood and the pulmonary veins oxygenated blood."},
-  "x":{"ar":"الضغط بيقل تدريجيًا من الأورطي للشرايين الصغيرة للشعيرات للأوردة؛ الشرايين الصغيرة (الشرينات) هي اللي بتتحكم في المقاومة وتوزيع الدم.\nتبادل المواد بيحصل في الشعيرات بالانتشار والسريان الكلي الناتج عن فروق الضغط.","en":"Pressure falls steadily from the aorta through arterioles and capillaries to veins; arterioles control resistance and distribution.\nExchange in capillaries happens by diffusion and pressure-driven bulk flow."}},
- "tissues":{
-  "e":{"ar":"عضلة القلب، والدم (نسيج سايل)، وجدران الأوعية.","en":"Heart muscle, blood (a liquid tissue) and vessel walls."},
-  "n":{"ar":"- **النسيج العضلي القلبي** في جدار القلب.\n- **الدم:** نسيج ضام سايل.\n- **النسيج الطلائي (البطانة):** بيبطن القلب والأوعية.\n- **العضلي الأملس والضام المرن:** في جدران الشرايين والأوردة.","en":"- **Cardiac muscle** in the heart wall.\n- **Blood:** a fluid connective tissue.\n- **Epithelium (endothelium):** lines the heart and vessels.\n- **Smooth muscle and elastic connective tissue:** in artery and vein walls."},
-  "h":{"ar":"جدار الشريان والوريد فيه 3 طبقات: داخلية (بطانة)، ووسطى (عضلات ملساء وألياف مرنة، أسمك في الشرايين)، وخارجية (نسيج ضام). الشعيرات جدارها طبقة البطانة بس.","en":"Artery and vein walls have three layers: inner (endothelium), middle (smooth muscle and elastic fibres, thicker in arteries) and outer (connective tissue). Capillaries have only the endothelium."},
-  "x":{"ar":"الشرايين الكبيرة مرنة بتتمدد مع كل ضربة وترجع، فبتخلي السريان مستمر؛ الشرايين المتوسطة عضلية أكتر فبتتحكم في التوزيع.","en":"Large elastic arteries stretch with each beat and recoil, smoothing flow; muscular arteries control distribution."}},
- "cells":{
-  "e":{"ar":"كرات حمراء وبيضاء وصفائح، وخلايا عضلة القلب.","en":"Red cells, white cells, platelets and heart muscle cells."},
-  "n":{"ar":"- **كرات الدم الحمراء:** نقل الأكسجين (من غير نواة لما تنضج).\n- **كرات الدم البيضاء:** المناعة.\n- **الصفائح:** التجلط.\n- **خلايا عضلة القلب:** قصيرة متفرعة بنواة واحدة.\n- **خلايا البطانة:** خلايا مسطحة بتبطن الأوعية.","en":"- **Red blood cells:** carry oxygen (no nucleus when mature).\n- **White blood cells:** immunity.\n- **Platelets:** clotting.\n- **Cardiac muscle cells:** short, branched, single nucleus.\n- **Endothelial cells:** flat cells lining vessels."},
-  "h":{"ar":"كل خلايا الدم بتتكون في نخاع العظم الأحمر من خلايا جذعية.","en":"All blood cells develop from stem cells in red bone marrow."},
-  "x":{"ar":"القلب فيه خلايا متخصصة بتولّد الإشارة الكهربائية لوحدها (منظم ضربات القلب) وتوصلها لكل عضلة القلب.","en":"The heart contains specialised cells that generate electrical impulses on their own (the pacemaker) and conduct them through the muscle."}},
- "relations":{
-  "e":{"ar":"الدم بيوصل لكل الأجهزة، فهو مرتبط بيهم كلهم.","en":"Blood reaches every system, so it is linked to all of them."},
-  "n":{"ar":"- **التنفسي:** تبادل الأكسجين وثاني أكسيد الكربون في الرئتين.\n- **الهضمي:** امتصاص الغذاء للدم.\n- **البولي:** الكلى بتنضّف الدم.\n- **الغدد الصماء:** الدم بينقل الهرمونات.\n- **المناعي:** كرات الدم البيضاء.\n- **الهيكلي:** النخاع بيكوّن خلايا الدم.","en":"- **Respiratory:** O₂ and CO₂ exchange in the lungs.\n- **Digestive:** nutrients absorbed into blood.\n- **Urinary:** kidneys clean the blood.\n- **Endocrine:** blood carries hormones.\n- **Immune:** white blood cells.\n- **Skeletal:** marrow makes blood cells."},
-  "h":{"ar":"الجهاز العصبي والكلى بينظموا ضغط الدم: الأعصاب بتغيّر ضربات القلب وقطر الأوعية، والكلى بتغيّر كمية المية في الدم.","en":"The nervous system and kidneys regulate blood pressure: nerves change heart rate and vessel width; kidneys change blood volume."},
-  "x":{"ar":"الجهاز الليمفاوي بيرجّع للدم السائل اللي بيخرج من الشعيرات للأنسجة، ومن غيره السوائل كانت هتتجمع في الأنسجة (وذمة).","en":"The lymphatic system returns fluid that leaks from capillaries to the blood; without it, fluid would build up in tissues (oedema)."}}},
-
-{"id":"respiratory","color":"#5aa9e6","name":{"ar":"الجهاز التنفسي","en":"Respiratory system"},
- "organs":["nasal_cavity","larynx","trachea","bronchi","lungs","alveoli","diaphragm"],
- "cam":{"pos":[0,1.3,2.0],"target":[0,1.28,0]},
- "src":["ap-22-1","ap-22-4"],
- "intro":{
-  "e":{"ar":"الجهاز التنفسي بيدخّل الأكسجين لجسمك ويطلّع ثاني أكسيد الكربون. كل نفس بتاخده بيروح للرئتين.","en":"The respiratory system brings oxygen in and sends carbon dioxide out. Every breath goes to your lungs."},
-  "n":{"ar":"**مسار الهوا:** الأنف ← البلعوم ← الحنجرة ← القصبة الهوائية ← الشعب الهوائية ← الشعيبات ← الحويصلات الهوائية.\n**وظيفته الأساسية:** تبادل الغازات؛ الأكسجين بيدخل الدم وثاني أكسيد الكربون بيخرج منه.\nكمان بيساعد في الكلام والشم وحماية الجسم من التراب والميكروبات.","en":"**Air pathway:** nose → pharynx → larynx → trachea → bronchi → bronchioles → alveoli.\n**Main job:** gas exchange: oxygen enters the blood and CO₂ leaves it.\nIt also helps with speech, smell and protection from dust and microbes."},
-  "h":{"ar":"الجهاز بيتقسم لـ**منطقة توصيل** (من الأنف للشعيبات الصغيرة: بتنقل الهوا وتدفيه وتنضفه) و**منطقة تنفسية** (الحويصلات: فيها التبادل).\nالشهيق بيحصل لما الحجاب الحاجز وعضلات الضلوع ينقبضوا فيكبر حجم الصدر ويقل الضغط جواه.","en":"It divides into a **conducting zone** (nose to small bronchioles: moves, warms and cleans air) and a **respiratory zone** (alveoli: exchange happens).\nBreathing in occurs when the diaphragm and rib muscles contract, enlarging the chest and lowering the pressure inside."},
-  "x":{"ar":"تبادل الغازات بيحصل بالانتشار عبر الغشاء التنفسي، من الضغط الجزئي الأعلى للأقل.\nمعظم الأكسجين بيتنقل مرتبط بالهيموجلوبين، وثاني أكسيد الكربون بيتنقل بطرق مختلفة منها أيونات البيكربونات في البلازما.","en":"Gas exchange is by diffusion across the respiratory membrane, from higher to lower partial pressure.\nMost O₂ travels bound to haemoglobin; CO₂ travels in several forms, including bicarbonate ions in plasma."}},
- "tissues":{
-  "e":{"ar":"نسيج طلائي مبطن المجاري، وغضاريف بتخليها مفتوحة.","en":"Epithelium lining the airways and cartilage keeping them open."},
-  "n":{"ar":"- **نسيج طلائي عمادي مهدب** فيه خلايا بتفرز مخاط: بيبطن الأنف والقصبة والشعب.\n- **نسيج طلائي حرشفي بسيط:** جدار الحويصلات الرفيع.\n- **غضروف:** حلقات القصبة والحنجرة.\n- **عضلات ملساء:** في جدار الشعيبات.","en":"- **Ciliated columnar epithelium** with mucus cells lines the nose, trachea and bronchi.\n- **Simple squamous epithelium:** the thin alveolar wall.\n- **Cartilage:** tracheal rings and larynx.\n- **Smooth muscle:** in bronchiole walls."},
-  "h":{"ar":"النسيج بيتغيّر على طول المجرى: كل ما نقرب للحويصلات، الطلائي بيرفع والغضروف بيقل لحد ما يختفي.","en":"Tissue changes along the airway: approaching the alveoli, epithelium thins and cartilage decreases until it disappears."},
-  "x":{"ar":"الغشاء التنفسي رفيع جدًا لأنه مكوّن من جدار الحويصلة + جدار الشعيرة وغشائهم القاعدي، وده بيسرّع الانتشار.","en":"The respiratory membrane is extremely thin, just alveolar wall plus capillary wall and their basement membrane, which speeds diffusion."}},
- "cells":{
-  "e":{"ar":"خلايا بأهداب بتكنس التراب، وخلايا رفيعة جدًا في الحويصلات.","en":"Cells with cilia that sweep dust, and very thin cells in the alveoli."},
-  "n":{"ar":"- **خلايا مهدبة:** بتحرك المخاط لفوق.\n- **خلايا كأسية:** بتفرز المخاط.\n- **خلايا الحويصلات المسطحة:** جدار التبادل.\n- **خلايا بتفرز السيرفاكتانت:** بتمنع الحويصلات تلزق.\n- **خلايا مناعية ملتهمة:** بتنضف الحويصلات.","en":"- **Ciliated cells:** move mucus upward.\n- **Goblet cells:** secrete mucus.\n- **Flat alveolar cells:** the exchange wall.\n- **Surfactant-secreting cells:** keep alveoli from collapsing.\n- **Macrophages:** clean the alveoli."},
-  "h":{"ar":"المخاط والأهداب مع بعض بيعملوا سلم متحرك بيطلّع الجزيئات الغريبة للبلعوم.","en":"Mucus and cilia together form an escalator that carries foreign particles up to the throat."},
-  "x":{"ar":"السيرفاكتانت بيقلل التوتر السطحي، ونقصه عند المواليد المبتسرين بيعمل صعوبة في التنفس.","en":"Surfactant lowers surface tension; premature babies lacking it can have breathing difficulty."}},
- "relations":{
-  "e":{"ar":"الرئتين بيدّوا الأكسجين للدم، والدم بيوديه لكل الجسم.","en":"Lungs give oxygen to blood, and blood takes it everywhere."},
-  "n":{"ar":"- **الدوري:** الشعيرات حوالين الحويصلات بتاخد الأكسجين وتسيب ثاني أكسيد الكربون.\n- **العضلي:** الحجاب الحاجز وعضلات الضلوع بيعملوا حركة التنفس.\n- **العصبي:** جذع المخ بيتحكم في معدل التنفس.\n- **الهيكلي:** القفص الصدري بيحمي الرئتين.","en":"- **Circulatory:** capillaries around the alveoli take up O₂ and release CO₂.\n- **Muscular:** the diaphragm and rib muscles drive breathing.\n- **Nervous:** the brainstem sets breathing rate.\n- **Skeletal:** the rib cage protects the lungs."},
-  "h":{"ar":"التنفس بيساعد في ضبط حمضية الدم: لما ثاني أكسيد الكربون يزيد الدم بيبقى أحمض، فالمخ بيزوّد معدل التنفس.","en":"Breathing helps control blood acidity: rising CO₂ makes blood more acidic, so the brain increases breathing rate."},
-  "x":{"ar":"الكلى والرئتين بيشتغلوا مع بعض لضبط الـpH؛ الرئتين بسرعة عن طريق ثاني أكسيد الكربون، والكلى ببطء عن طريق البيكربونات.","en":"Kidneys and lungs work together on pH: lungs quickly through CO₂, kidneys slowly through bicarbonate."}}},
-
-{"id":"digestive","color":"#f08a3c","name":{"ar":"الجهاز الهضمي","en":"Digestive system"},
- "organs":["mouth","esophagus","stomach","liver","gallbladder","pancreas","small_intestine","large_intestine"],
- "cam":{"pos":[0,1.1,2.1],"target":[0,1.05,0]},
- "src":["ap-23-1"],
- "intro":{
-  "e":{"ar":"الجهاز الهضمي بيكسّر الأكل لحتت صغيرة جدًا عشان جسمك يقدر ياخدها ويستفيد منها.","en":"The digestive system breaks food into tiny pieces your body can absorb and use."},
-  "n":{"ar":"بيتكون من:\n- **القناة الهضمية:** الفم ← البلعوم ← المريء ← المعدة ← الأمعاء الدقيقة ← الأمعاء الغليظة.\n- **أعضاء ملحقة:** السنان واللسان والغدد اللعابية والكبد والحوصلة المرارية والبنكرياس.\n**عملياته:** التناول، والدفع، والهضم الميكانيكي، والهضم الكيميائي، والامتصاص، والإخراج.","en":"It consists of:\n- **The alimentary canal:** mouth → pharynx → oesophagus → stomach → small intestine → large intestine.\n- **Accessory organs:** teeth, tongue, salivary glands, liver, gallbladder and pancreas.\n**Processes:** ingestion, propulsion, mechanical digestion, chemical digestion, absorption and defecation."},
-  "h":{"ar":"الهضم الميكانيكي (المضغ وعجن المعدة) بيصغّر الأكل، والكيميائي (الإنزيمات) بيكسّر الجزيئات الكبيرة: النشويات لسكريات، والبروتينات لأحماض أمينية، والدهون لأحماض دهنية وجلسرول.\nمعظم الامتصاص بيحصل في الأمعاء الدقيقة.","en":"Mechanical digestion (chewing, stomach churning) makes food smaller; chemical digestion (enzymes) breaks big molecules: starch to sugars, proteins to amino acids, fats to fatty acids and glycerol.\nMost absorption happens in the small intestine."},
-  "x":{"ar":"الأكل بيتحرك بالحركة الدودية (انقباضات موجية للعضلات الملساء). الجهاز العصبي الذاتي والهرمونات بينظموا الإفرازات والحركة.\nالدم اللي جاي من الأمعاء بيروح للكبد الأول عن طريق الوريد البابي الكبدي، فالكبد بيعالج المواد الممتصة قبل ما توصل لباقي الجسم.","en":"Food moves by peristalsis (waves of smooth-muscle contraction). The autonomic nervous system and hormones regulate secretion and motility.\nBlood from the intestines goes first to the liver via the hepatic portal vein, so the liver processes absorbed nutrients before they reach the rest of the body."}},
- "tissues":{
-  "e":{"ar":"نسيج طلائي مبطن القناة، وعضلات بتحرك الأكل.","en":"Epithelium lining the tract and muscles that move food."},
-  "n":{"ar":"جدار القناة الهضمية فيه 4 طبقات:\n- **المخاطية:** نسيج طلائي (حرشفي مصفّف في الفم والمريء، وعمادي في المعدة والأمعاء).\n- **تحت المخاطية:** نسيج ضام فيه أوعية وأعصاب.\n- **العضلية:** عضلات ملساء غالبًا.\n- **الخارجية:** نسيج ضام.","en":"The gut wall has four layers:\n- **Mucosa:** epithelium (stratified squamous in mouth and oesophagus, columnar in stomach and intestine).\n- **Submucosa:** connective tissue with vessels and nerves.\n- **Muscularis:** mostly smooth muscle.\n- **Outer layer:** connective tissue."},
-  "h":{"ar":"نوع النسيج الطلائي بيناسب الوظيفة: المصفّف بيستحمل احتكاك الأكل الخشن، والعمادي بيفرز ويمتص.","en":"The epithelium matches the job: stratified resists rough food; columnar secretes and absorbs."},
-  "x":{"ar":"الطبقة العضلية فيها طبقة دايرية وطبقة طولية، وتعاونهم بيعمل الحركة الدودية والخلط.","en":"The muscularis has circular and longitudinal layers whose teamwork produces peristalsis and mixing."}},
- "cells":{
-  "e":{"ar":"خلايا بتمتص الغذا، وخلايا بتفرز عصارات.","en":"Cells that absorb food and cells that make juices."},
-  "n":{"ar":"- **خلايا عمادية ماصة** عليها زغيبات في الأمعاء.\n- **خلايا كأسية** بتفرز مخاط.\n- **خلايا غدد المعدة** بتفرز الحمض والإنزيمات.\n- **الخلايا الكبدية** في الكبد.\n- **خلايا البنكرياس** بتفرز الإنزيمات والهرمونات.","en":"- **Absorptive columnar cells** with microvilli in the intestine.\n- **Goblet cells** secrete mucus.\n- **Gastric gland cells** secrete acid and enzymes.\n- **Hepatocytes** in the liver.\n- **Pancreatic cells** secrete enzymes and hormones."},
-  "h":{"ar":"خلايا بطانة الأمعاء بتتجدد بسرعة جدًا لأنها بتتعرض لاحتكاك ومواد كيميائية كتير.","en":"Intestinal lining cells renew very quickly because they face much friction and chemical exposure."},
-  "x":{"ar":"الزغيبات بتكوّن 'الحافة الفرشاتية' وعليها إنزيمات بتكمّل هضم السكريات والبروتينات قبل الامتصاص.","en":"Microvilli form the 'brush border', which carries enzymes that finish digesting sugars and proteins before absorption."}},
- "relations":{
-  "e":{"ar":"الأكل اللي بيتهضم بيروح للدم ويوصل لكل خلية.","en":"Digested food enters the blood and reaches every cell."},
-  "n":{"ar":"- **الدوري:** المواد الممتصة بتنتقل في الدم.\n- **الليمفاوي:** الدهون بتتمتص في الأوعية الليمفاوية.\n- **الغدد الصماء:** البنكرياس بيفرز الإنسولين.\n- **العصبي:** بيتحكم في الإفرازات والحركة.\n- **البولي:** الكلى بتطلّع فضلات الأيض.","en":"- **Circulatory:** absorbed nutrients travel in blood.\n- **Lymphatic:** fats are absorbed into lymphatic vessels.\n- **Endocrine:** the pancreas releases insulin.\n- **Nervous:** controls secretion and movement.\n- **Urinary:** kidneys remove metabolic wastes."},
-  "h":{"ar":"الكبد بيحوّل الأمونيا السامة (من تكسير البروتينات) ليوريا، والكلى بتطلّعها في البول.","en":"The liver turns toxic ammonia (from protein breakdown) into urea, which the kidneys excrete."},
-  "x":{"ar":"الأمعاء فيها كمية كبيرة من الأنسجة الليمفاوية، فهي من أهم خطوط الدفاع المناعي.","en":"The gut contains a large amount of lymphoid tissue, making it a major line of immune defence."}}},
-
-{"id":"urinary","color":"#e8c13a","name":{"ar":"الجهاز البولي","en":"Urinary system"},
- "organs":["kidneys","ureters","bladder","urethra"],
- "cam":{"pos":[0.1,0.98,-1.9],"target":[0,0.97,0]},
- "src":["ap-25-3"],
- "intro":{
-  "e":{"ar":"الجهاز البولي زي فلتر بينضّف الدم من الفضلات ويطلّعها في البول.","en":"The urinary system is a filter that cleans waste from your blood and removes it as urine."},
-  "n":{"ar":"بيتكون من **الكليتين** و**الحالبين** و**المثانة البولية** و**قناة مجرى البول**.\n**وظايفه:**\n- ترشيح الدم وإخراج الفضلات زي اليوريا.\n- تنظيم كمية المية والأملاح في الجسم.\n- المساعدة في تنظيم ضغط الدم وحمضيته.\n- إفراز هرمون بيحفز تكوين كرات الدم الحمراء.","en":"It consists of the **kidneys**, **ureters**, **urinary bladder** and **urethra**.\n**Functions:**\n- Filter blood and remove wastes such as urea.\n- Regulate water and salt balance.\n- Help regulate blood pressure and acidity.\n- Release a hormone that stimulates red blood cell production."},
-  "h":{"ar":"الكلية فيها قشرة من برّه ونخاع من جوه، وفي كل كلية حوالي 1.3 مليون **نفرون**، وهو وحدة الترشيح.\nالنفرون بيرشّح البلازما في الكبيبة، وبعدين الأنابيب بترجّع للدم المية والجلوكوز والأملاح المفيدة، والباقي بيبقى بول.","en":"The kidney has an outer cortex and inner medulla, and each contains about 1.3 million **nephrons**, the filtering units.\nA nephron filters plasma at the glomerulus; its tubules then return water, glucose and useful salts to the blood, and the rest becomes urine."},
-  "x":{"ar":"عمليات تكوين البول: الترشيح في الكبيبة، وإعادة الامتصاص في الأنابيب، والإفراز (إضافة مواد من الدم للبول). هرمونات زي الهرمون المضاد لإدرار البول بتحدد كمية المية اللي بترجع للدم.\nالكلية بتفرز الإريثروبويتين لما الأكسجين في الدم يقل، فيزيد تكوين الكرات الحمراء.","en":"Urine forms by filtration at the glomerulus, reabsorption in the tubules and secretion (adding substances from blood). Hormones such as antidiuretic hormone set how much water returns to the blood.\nThe kidney releases erythropoietin when blood oxygen is low, boosting red cell production."}},
- "tissues":{
-  "e":{"ar":"نسيج طلائي في الكلية، وعضلات في المثانة.","en":"Epithelium in the kidney and muscle in the bladder."},
-  "n":{"ar":"- **نسيج طلائي مكعب بسيط** في أنابيب الكلية (بيمتص ويفرز).\n- **نسيج طلائي حرشفي بسيط** في الكبيبة (بيرشّح).\n- **نسيج طلائي انتقالي** في الحالب والمثانة (بيتمدد).\n- **عضلات ملساء** في جدران الحالب والمثانة.","en":"- **Simple cuboidal epithelium** in kidney tubules (absorbs and secretes).\n- **Simple squamous epithelium** in the glomerular capsule (filters).\n- **Transitional epithelium** in ureters and bladder (stretches).\n- **Smooth muscle** in ureter and bladder walls."},
-  "h":{"ar":"النسيج الانتقالي خلاياه بتتفرد لما المثانة تتملي وبتتكور لما تفضى.","en":"Transitional cells flatten as the bladder fills and round up when it empties."},
-  "x":{"ar":"الخلايا المكعبة في الأنابيب عليها زغيبات وفيها ميتوكوندريا كتير لأن إعادة الامتصاص بتحتاج طاقة.","en":"Tubule cuboidal cells have microvilli and many mitochondria because reabsorption needs energy."}},
- "cells":{
-  "e":{"ar":"خلايا بتفرز وتمتص في أنابيب الكلية.","en":"Cells that absorb and secrete in kidney tubules."},
-  "n":{"ar":"- **خلايا الأنابيب المكعبة:** بترجّع المواد المفيدة للدم.\n- **خلايا الكبيبة المتخصصة:** بتعمل فلتر دقيق.\n- **خلايا العضلات الملساء:** في المثانة.\n- **خلايا النسيج الانتقالي:** بطانة المثانة.","en":"- **Cuboidal tubule cells:** return useful substances to blood.\n- **Specialised glomerular cells:** form a fine filter.\n- **Smooth muscle cells:** in the bladder.\n- **Transitional epithelial cells:** line the bladder."},
-  "h":{"ar":"الفلتر في الكبيبة بيسمح بمرور المية والجزيئات الصغيرة ويمنع البروتينات الكبيرة وخلايا الدم.","en":"The glomerular filter lets water and small molecules through but holds back large proteins and blood cells."},
-  "x":{"ar":"ظهور بروتين أو دم في البول ممكن يدل على مشكلة في فلتر الكبيبة.","en":"Protein or blood in urine can signal a problem with the glomerular filter."}},
- "relations":{
-  "e":{"ar":"الكلى بتنضف الدم اللي جاي من القلب.","en":"The kidneys clean blood sent by the heart."},
-  "n":{"ar":"- **الدوري:** الكلى بتستقبل كمية كبيرة من الدم وبتنضفه وبتنظم ضغطه.\n- **الغدد الصماء:** هرمونات بتتحكم في إعادة امتصاص المية والأملاح.\n- **الهيكلي:** الكلى بتنشّط فيتامين D اللي بيساعد امتصاص الكالسيوم.\n- **التنفسي:** الاتنين بيظبطوا حمضية الدم.","en":"- **Circulatory:** kidneys receive a large blood flow, clean it and regulate pressure.\n- **Endocrine:** hormones control water and salt reabsorption.\n- **Skeletal:** kidneys activate vitamin D, aiding calcium absorption.\n- **Respiratory:** both regulate blood acidity."},
-  "h":{"ar":"الكبد بيعمل اليوريا والكلى بتطلّعها، فالجهاز الهضمي والبولي بيتعاونوا في التخلص من النيتروجين الزيادة.","en":"The liver makes urea and the kidneys excrete it, so digestive and urinary systems cooperate in removing excess nitrogen."},
-  "x":{"ar":"الكلى بتفرز الإريثروبويتين فبتربط الجهاز البولي بتكوين الدم في نخاع العظم.","en":"By releasing EPO, the kidneys link the urinary system to blood formation in bone marrow."}}},
-
-{"id":"endocrine","color":"#a66cff","name":{"ar":"جهاز الغدد الصماء","en":"Endocrine system"},
- "organs":["pituitary","pineal","thyroid","adrenal","pancreatic_islets","pancreas","ovaries","testes","thymus"],
- "cam":{"pos":[0,1.25,2.5],"target":[0,1.2,0]},
- "src":["ap-17-1"],
- "intro":{
-  "e":{"ar":"الغدد الصماء بتبعت رسايل كيميائية اسمها الهرمونات في الدم، عشان تنظم النمو والطاقة والمزاج.","en":"Endocrine glands send chemical messages called hormones through the blood to control growth, energy and mood."},
-  "n":{"ar":"جهاز الغدد الصماء مجموعة غدد بتفرز **هرمونات** في الدم مباشرة (من غير قنوات).\n**أهم الغدد:** النخامية، والصنوبرية، والدرقية، وجارات الدرقية، والكظرية، وجزر لانجرهانز في البنكرياس، والمبيضين أو الخصيتين، والغدة الزعترية.\nالهرمون بيوصل لكل الجسم لكن بيأثر بس على الخلايا اللي عندها مستقبلات ليه.","en":"The endocrine system is a set of glands that release **hormones** directly into the blood (no ducts).\n**Main glands:** pituitary, pineal, thyroid, parathyroids, adrenals, pancreatic islets, ovaries or testes, and thymus.\nA hormone reaches the whole body but affects only cells with receptors for it."},
-  "h":{"ar":"الاتصال الهرموني أبطأ من العصبي لكن تأثيره أطول. معظم الهرمونات بيتظبط إفرازها بالتغذية الراجعة السلبية: لما مستوى الهرمون أو أثره يزيد، الإفراز بيقل.","en":"Hormonal signalling is slower than nervous signalling but lasts longer. Most hormones are controlled by negative feedback: when a hormone or its effect rises, secretion falls."},
-  "x":{"ar":"تحت المهاد في المخ بيتحكم في الغدة النخامية، والنخامية بتتحكم في غدد تانية زي الدرقية والكظرية والتناسلية، وده بيعمل سلسلة تحكم متدرجة.\nالهرمونات أنواع كيميائية مختلفة: بعضها بروتيني (زي الإنسولين) وبعضها ستيرويدي (زي التستوستيرون).","en":"The hypothalamus controls the pituitary, which in turn controls glands such as the thyroid, adrenals and gonads: a cascade of control.\nHormones differ chemically: some are proteins/peptides (insulin), others steroids (testosterone)."}},
- "tissues":{
-  "e":{"ar":"نسيج طلائي غدي بيعمل الهرمونات.","en":"Glandular epithelium that makes hormones."},
-  "n":{"ar":"الغدد الصماء معظمها **نسيج طلائي غدي** متجمع حوالين شعيرات دموية كتير عشان الهرمونات تدخل الدم بسهولة، ومعاه نسيج ضام بيدعمه.","en":"Most endocrine glands are **glandular epithelium** clustered around many capillaries so hormones enter blood easily, supported by connective tissue."},
-  "h":{"ar":"الفرق بين الغدد الصماء والقنوية: الصماء بتفرز في الدم، والقنوية بتفرز في قنوات (زي الغدد اللعابية والعرقية). البنكرياس فيه النوعين.","en":"Endocrine glands release into blood; exocrine glands release into ducts (salivary, sweat). The pancreas has both."},
-  "x":{"ar":"الفص الخلفي للنخامية في الحقيقة نسيج عصبي: بيخزن هرمونات بتعملها خلايا عصبية في تحت المهاد.","en":"The posterior pituitary is actually neural tissue: it stores hormones made by neurons of the hypothalamus."}},
- "cells":{
-  "e":{"ar":"خلايا متخصصة كل نوع بيعمل هرمون معين.","en":"Specialised cells, each kind making a certain hormone."},
-  "n":{"ar":"- **خلايا الغدة الدرقية المكعبة:** بتعمل هرمونات الدرقية.\n- **خلايا بيتا في جزر لانجرهانز:** بتعمل الإنسولين.\n- **خلايا ألفا:** بتعمل الجلوكاجون.\n- **خلايا نخاع الكظرية:** بتعمل الأدرينالين.","en":"- **Thyroid follicular cells:** make thyroid hormones.\n- **Beta cells of the islets:** make insulin.\n- **Alpha cells:** make glucagon.\n- **Adrenal medulla cells:** make adrenaline."},
-  "h":{"ar":"الخلايا المستهدفة عندها مستقبلات بروتينية متخصصة للهرمون زي القفل والمفتاح.","en":"Target cells carry specific protein receptors for each hormone, like a lock and key."},
-  "x":{"ar":"الهرمونات البروتينية بترتبط بمستقبلات على سطح الخلية، والستيرويدية بتعدّي الغشاء وترتبط بمستقبلات جوه الخلية وتأثر على الجينات.","en":"Protein hormones bind surface receptors; steroid hormones cross the membrane, bind receptors inside and influence genes."}},
- "relations":{
-  "e":{"ar":"الهرمونات بتأثر على كل الأجهزة تقريبًا.","en":"Hormones affect almost every system."},
-  "n":{"ar":"- **العصبي:** تحت المهاد بيربط الاتنين.\n- **الدوري:** الدم بينقل الهرمونات.\n- **الهضمي:** الإنسولين والجلوكاجون بيظبطوا السكر.\n- **التناسلي:** هرمونات المبيض والخصية.\n- **الهيكلي:** هرمونات النمو والكالسيوم.","en":"- **Nervous:** the hypothalamus links the two.\n- **Circulatory:** blood carries hormones.\n- **Digestive:** insulin and glucagon control sugar.\n- **Reproductive:** ovarian and testicular hormones.\n- **Skeletal:** growth and calcium hormones."},
-  "h":{"ar":"الأدرينالين مثال على التعاون: الجهاز العصبي بيحفز نخاع الكظرية، والهرمون بيسرّع القلب والتنفس ويرفع السكر.","en":"Adrenaline shows cooperation: the nervous system stimulates the adrenal medulla, and the hormone speeds the heart and breathing and raises blood sugar."},
-  "x":{"ar":"أعضاء مش غدد أساسًا بتفرز هرمونات كمان: القلب، والكلى (الإريثروبويتين)، والمعدة والأمعاء، والنسيج الدهني.","en":"Organs that are not mainly glands also release hormones: the heart, kidneys (EPO), stomach and intestines, and adipose tissue."}}},
-
-{"id":"lymphatic","color":"#3dbf7a","name":{"ar":"الجهاز المناعي والليمفاوي","en":"Immune & lymphatic system"},
- "organs":["lymph_nodes","lymphatic_vessels","spleen","thymus","tonsils","bone_marrow","wbc","lymphocyte"],
- "cam":{"pos":[0,1.1,2.8],"target":[0,1.0,0]},
- "src":["ap-21-1","ap-18-4"],
- "intro":{
-  "e":{"ar":"الجهاز المناعي هو جيش جسمك اللي بيحارب الميكروبات، والجهاز الليمفاوي هو طرقه وقواعده.","en":"The immune system is your body's army against germs, and the lymphatic system is its roads and bases."},
-  "n":{"ar":"الجهاز الليمفاوي بيتكون من **الليمف** و**الأوعية الليمفاوية** و**الأعضاء الليمفاوية**: العقد الليمفاوية، والطحال، والغدة الزعترية، واللوزتين، ونخاع العظم الأحمر.\n**وظايفه:**\n- إرجاع السائل الزيادة من الأنسجة للدم.\n- امتصاص الدهون من الأمعاء.\n- الدفاع عن الجسم (المناعة).","en":"The lymphatic system consists of **lymph**, **lymphatic vessels** and **lymphoid organs**: lymph nodes, spleen, thymus, tonsils and red bone marrow.\n**Functions:**\n- Return excess tissue fluid to the blood.\n- Absorb fats from the intestine.\n- Defend the body (immunity)."},
-  "h":{"ar":"المناعة نوعين:\n- **فطرية (طبيعية):** سريعة وعامة، زي الجلد والخلايا الملتهمة والالتهاب.\n- **مكتسبة (متخصصة):** أبطأ لكنها بتتعرف على ميكروب معين وبتفتكره، وبتقوم بيها الخلايا الليمفاوية B وT.","en":"Immunity has two branches:\n- **Innate:** fast and general, such as skin, phagocytes and inflammation.\n- **Adaptive:** slower but targets a specific microbe and remembers it, carried out by B and T lymphocytes."},
-  "x":{"ar":"الخلايا B بتنضج في نخاع العظم وبتتحول لخلايا بلازمية بتفرز **أجسام مضادة**، والخلايا T بتنضج في الغدة الزعترية وبعضها بيقتل الخلايا المصابة وبعضها بينظم الرد المناعي.\nبعد العدوى أو التطعيم، **خلايا الذاكرة** بتخلي الرد التاني أسرع وأقوى.","en":"B cells mature in bone marrow and become plasma cells that secrete **antibodies**; T cells mature in the thymus, some killing infected cells and others directing the response.\nAfter infection or vaccination, **memory cells** make the next response faster and stronger."}},
- "tissues":{
-  "e":{"ar":"نسيج ليمفاوي مليان خلايا مناعة.","en":"Lymphoid tissue packed with immune cells."},
-  "n":{"ar":"- **نسيج ليمفاوي:** نسيج ضام شبكي مليان خلايا ليمفاوية، في العقد والطحال واللوز.\n- **الدم والليمف:** نسيج ضام سايل.\n- **البطانة:** بتبطن الأوعية الليمفاوية.","en":"- **Lymphoid tissue:** reticular connective tissue packed with lymphocytes, in nodes, spleen and tonsils.\n- **Blood and lymph:** fluid connective tissues.\n- **Endothelium:** lines lymphatic vessels."},
-  "h":{"ar":"الشعيرات الليمفاوية خلاياها متداخلة زي البلاط السايب، فالسائل بيدخل بسهولة ومبيرجعش.","en":"Lymphatic capillary cells overlap like loose tiles, so fluid enters easily but cannot flow back out."},
-  "x":{"ar":"في العقد الليمفاوية في مناطق خاصة (الحويصلات) الخلايا B بتتكاثر فيها وقت العدوى.","en":"Lymph nodes contain special regions (follicles) where B cells multiply during an infection."}},
- "cells":{
-  "e":{"ar":"كرات الدم البيضاء بأنواعها.","en":"The different white blood cells."},
-  "n":{"ar":"- **المتعادلة:** أكتر نوع، بتلتهم البكتيريا.\n- **وحيدة النواة:** بتتحول لخلايا ملتهمة كبيرة.\n- **الليمفاوية B وT وخلايا القتل الطبيعي.**\n- **الحامضية:** ضد الطفيليات وفي الحساسية.\n- **القاعدية:** بتفرز مواد في الالتهاب والحساسية.","en":"- **Neutrophils:** most common, engulf bacteria.\n- **Monocytes:** become large macrophages.\n- **Lymphocytes:** B cells, T cells and natural killer cells.\n- **Eosinophils:** fight parasites, active in allergy.\n- **Basophils:** release chemicals in inflammation and allergy."},
-  "h":{"ar":"المتعادلة بتمثل 50–70% من كرات الدم البيضاء، وعدد الكرات البيضاء كلها 5000–10,000 في الميكرولتر.","en":"Neutrophils make up 50–70% of white cells; the total is 5,000–10,000 per µL."},
-  "x":{"ar":"الأجسام المضادة بروتينات على شكل حرف Y بترتبط بجزء معين في الميكروب (الأنتيجين) وتعلّمه للتدمير.","en":"Antibodies are Y-shaped proteins that bind a specific part of a microbe (the antigen) and mark it for destruction."}},
- "relations":{
-  "e":{"ar":"الجهاز المناعي بيحمي كل الأجهزة.","en":"The immune system protects every system."},
-  "n":{"ar":"- **الدوري:** الليمف بيرجع للدم، وكرات الدم البيضاء بتلف في الدم.\n- **الهيكلي:** نخاع العظم بيكوّن خلايا المناعة.\n- **الهضمي:** امتصاص الدهون، وأنسجة ليمفاوية كتير في الأمعاء.\n- **الغطائي:** الجلد خط الدفاع الأول.\n- **التنفسي:** اللوز والخلايا الملتهمة في الرئة.","en":"- **Circulatory:** lymph returns to blood; white cells travel in blood.\n- **Skeletal:** bone marrow makes immune cells.\n- **Digestive:** fat absorption and lots of gut lymphoid tissue.\n- **Integumentary:** skin is the first line of defence.\n- **Respiratory:** tonsils and lung macrophages."},
-  "h":{"ar":"الحمى جزء من الرد المناعي: مواد بتفرزها خلايا المناعة بتأثر على مركز الحرارة في المخ.","en":"Fever is part of the immune response: substances from immune cells act on the brain's temperature centre."},
-  "x":{"ar":"الجهاز العصبي والهرموني بيأثروا على المناعة؛ مثلًا هرمونات التوتر لو استمرت فترة طويلة ممكن تضعف الرد المناعي.","en":"The nervous and endocrine systems influence immunity; for example, long-lasting stress hormones can weaken immune responses."}}},
-
-{"id":"integumentary","color":"#f2a07b","name":{"ar":"الجهاز الغطائي","en":"Integumentary system"},
- "organs":["skin"],
- "cam":{"pos":[0,1.0,2.9],"target":[0,0.9,0]},
- "src":["ap-5-1","ap-5-3"],
- "intro":{
-  "e":{"ar":"الجهاز الغطائي هو الجلد والشعر والضوافر: الدرع اللي بيحمي جسمك من برّه.","en":"The integumentary system is your skin, hair and nails: the shield that protects you from the outside."},
-  "n":{"ar":"بيتكون من **الجلد** وملحقاته: الشعر، والضوافر، والغدد العرقية والدهنية.\n**وظايفه:**\n- الحماية من الميكروبات والجفاف والأشعة فوق البنفسجية.\n- تنظيم الحرارة بالعرق وتغيير قطر الأوعية الدموية.\n- الإحساس باللمس والحرارة والألم.\n- تكوين فيتامين D بالشمس.","en":"It consists of the **skin** and its accessories: hair, nails, and sweat and oil glands.\n**Functions:**\n- Protection from microbes, water loss and UV radiation.\n- Temperature control by sweating and changing blood-vessel width.\n- Sensing touch, temperature and pain.\n- Making vitamin D in sunlight."},
-  "h":{"ar":"الجلد طبقتين:\n- **البشرة:** نسيج طلائي حرشفي مصفّف مافيهوش أوعية دموية، وخلاياها الخارجية ميتة ومليانة كيراتين.\n- **الأدمة:** نسيج ضام فيه أوعية دموية وأعصاب وبصيلات شعر وغدد.\nوتحتهم **طبقة تحت الجلد** فيها دهون بتعزل وتخزن طاقة.","en":"Skin has two layers:\n- **Epidermis:** stratified squamous epithelium without blood vessels; its outer cells are dead and full of keratin.\n- **Dermis:** connective tissue with blood vessels, nerves, hair follicles and glands.\nBeneath them, the **hypodermis** stores fat that insulates and holds energy."},
-  "x":{"ar":"البشرة بتتجدد باستمرار: الخلايا الكيراتينية بتتكون في الطبقة القاعدية وبتطلع لفوق في حوالي أسابيع لحد ما تتقشر.\nالميلانين بيتعمل في الخلايا الميلانينية وبيتنقل للخلايا الكيراتينية ويتجمع فوق النواة يحميها من الأشعة.","en":"The epidermis renews constantly: keratinocytes form in the basal layer and rise over weeks until they flake off.\nMelanin is made by melanocytes and passed to keratinocytes, where it gathers over the nucleus to shield it from UV."}},
- "tissues":{
-  "e":{"ar":"نسيج طلائي من برّه، ونسيج ضام من جوه.","en":"Epithelium outside and connective tissue inside."},
-  "n":{"ar":"- **نسيج طلائي حرشفي مصفّف متقرن:** البشرة.\n- **نسيج ضام مفكك وكثيف:** الأدمة (فيه كولاجين وألياف مرنة).\n- **نسيج دهني:** طبقة تحت الجلد.\n- **نسيج عضلي أملس:** عضلات صغيرة بتوقّف الشعر.\n- **نسيج عصبي:** نهايات عصبية ومستقبلات حسية.","en":"- **Keratinised stratified squamous epithelium:** the epidermis.\n- **Loose and dense connective tissue:** the dermis (collagen and elastic fibres).\n- **Adipose tissue:** the hypodermis.\n- **Smooth muscle:** tiny hair-raising muscles.\n- **Nervous tissue:** nerve endings and sensory receptors."},
-  "h":{"ar":"الكولاجين في الأدمة بيدّي قوة، والألياف المرنة بتدي مرونة؛ مع السن الاتنين بيقلوا فتظهر التجاعيد.","en":"Dermal collagen gives strength and elastic fibres give stretch; both decline with age, causing wrinkles."},
-  "x":{"ar":"البشرة مافيهاش أوعية دموية، فبتتغذى بالانتشار من الأدمة، عشان كده الجرح السطحي جدًا ما بينزفش.","en":"The epidermis has no blood vessels and is fed by diffusion from the dermis, so very shallow scrapes don't bleed."}},
- "cells":{
-  "e":{"ar":"خلايا كيراتينية بتحمي، وخلايا ميلانينية بتلوّن.","en":"Keratinocytes protect and melanocytes colour."},
-  "n":{"ar":"- **الخلايا الكيراتينية:** أكتر خلايا البشرة، بتعمل الكيراتين.\n- **الخلايا الميلانينية:** بتعمل صبغة الميلانين.\n- **خلايا الإحساس باللمس.**\n- **خلايا مناعية** في البشرة.\n- **الخلايا الليفية** في الأدمة.","en":"- **Keratinocytes:** most epidermal cells, make keratin.\n- **Melanocytes:** make melanin pigment.\n- **Touch-sensing cells.**\n- **Immune cells** in the epidermis.\n- **Fibroblasts** in the dermis."},
-  "h":{"ar":"لون الجلد بيعتمد على كمية الميلانين ونوعه، مش على عدد الخلايا الميلانينية.","en":"Skin colour depends on the amount and type of melanin, not on the number of melanocytes."},
-  "x":{"ar":"الخلايا المناعية في البشرة بتلتقط الميكروبات اللي بتخترق الجلد وتقدّمها لخلايا المناعة في العقد الليمفاوية.","en":"Epidermal immune cells capture microbes that breach the skin and present them to immune cells in lymph nodes."}},
- "relations":{
-  "e":{"ar":"الجلد بيحمي كل الجسم وبيساعد العظم بفيتامين D.","en":"Skin protects the whole body and helps bones with vitamin D."},
-  "n":{"ar":"- **المناعي:** الجلد خط الدفاع الأول.\n- **الهيكلي:** فيتامين D بيساعد امتصاص الكالسيوم.\n- **الدوري:** الأوعية في الأدمة بتتوسع أو تضيق لتنظيم الحرارة.\n- **العصبي:** مستقبلات الإحساس في الجلد.","en":"- **Immune:** skin is the first line of defence.\n- **Skeletal:** vitamin D aids calcium absorption.\n- **Circulatory:** dermal vessels widen or narrow to control temperature.\n- **Nervous:** sensory receptors in the skin."},
-  "h":{"ar":"لما الجسم يسخن، الأوعية في الجلد بتتوسع والعرق بيزيد، ولما يبرد الأوعية بتضيق للحفاظ على الحرارة.","en":"When hot, skin vessels widen and sweating increases; when cold, vessels narrow to conserve heat."},
-  "x":{"ar":"الجهاز العصبي الذاتي هو اللي بيتحكم في الغدد العرقية وقطر أوعية الجلد.","en":"The autonomic nervous system controls sweat glands and skin vessel width."}}},
-
-{"id":"reproductive","color":"#ec6fa8","name":{"ar":"الجهاز التناسلي","en":"Reproductive system"},
- "organs":["ovaries","fallopian_tubes","uterus","testes","vas_deferens","prostate","oocyte","sperm"],
- "cam":{"pos":[0,0.88,1.5],"target":[0,0.86,0]},
- "src":["ap-27-1","ap-27-2"],
- "intro":{
-  "e":{"ar":"الجهاز التناسلي هو اللي بيسمح بتكوين إنسان جديد. عند الأنثى بيعمل البويضات، وعند الذكر بيعمل الحيوانات المنوية.","en":"The reproductive system makes new life possible: the female system makes egg cells and the male system makes sperm."},
-  "n":{"ar":"**الوظيفة الأساسية:** تكوين الخلايا الجنسية (الجاميتات) وإفراز الهرمونات الجنسية.\n- **في الأنثى:** المبيضان (البويضات والإستروجين والبروجسترون)، وقناتا فالوب (مكان الإخصاب)، والرحم (مكان نمو الجنين).\n- **في الذكر:** الخصيتان (الحيوانات المنوية والتستوستيرون)، والقنوات الناقلة، والغدد الملحقة زي البروستاتا.","en":"**Main job:** make sex cells (gametes) and secrete sex hormones.\n- **Female:** ovaries (eggs, estrogen and progesterone), uterine tubes (site of fertilisation) and uterus (where the baby grows).\n- **Male:** testes (sperm and testosterone), the ducts that carry sperm, and accessory glands such as the prostate."},
-  "h":{"ar":"الجاميتات بتتكون بالانقسام الميوزي، فبيبقى فيها 23 كروموسوم بس. لما الحيوان المنوي يخصّب البويضة بيتكون **الزيجوت** فيه 46 كروموسوم.\nالهرمونات الجنسية بتتحكم في البلوغ والصفات الجنسية الثانوية.","en":"Gametes form by meiosis and carry only 23 chromosomes. When a sperm fertilises an egg, the **zygote** forms with 46 chromosomes.\nSex hormones control puberty and secondary sex characteristics."},
-  "x":{"ar":"الغدة النخامية بتفرز هرمونات بتحفز المبيضين والخصيتين، وهرمونات المبيض بتنظم الدورة الشهرية وتغيرات بطانة الرحم.\nالانقسام الميوزي في البويضة بيقف في مراحل معينة وبيكمل بعد دخول الحيوان المنوي.","en":"The pituitary releases hormones that stimulate the ovaries and testes; ovarian hormones regulate the menstrual cycle and changes in the uterine lining.\nMeiosis in the oocyte pauses at certain stages and completes only after a sperm enters."}},
- "tissues":{
-  "e":{"ar":"نسيج طلائي وعضلات ملساء ونسيج ضام.","en":"Epithelium, smooth muscle and connective tissue."},
-  "n":{"ar":"- **نسيج طلائي:** بيبطن قناة فالوب (عمادي مهدب) والأنابيب المنوية.\n- **عضلات ملساء:** في جدار الرحم والوعاء الناقل.\n- **نسيج ضام:** بيدعم الأعضاء.\n- **نسيج غدي:** في البروستاتا.","en":"- **Epithelium:** lines the uterine tubes (ciliated columnar) and seminiferous tubules.\n- **Smooth muscle:** in the uterine wall and ductus deferens.\n- **Connective tissue:** supports the organs.\n- **Glandular tissue:** in the prostate."},
-  "h":{"ar":"بطانة الرحم بتتغير كل دورة تحت تأثير الهرمونات.","en":"The uterine lining changes each cycle under hormonal control."},
-  "x":{"ar":"جدار الرحم العضلي من أقوى العضلات الملساء في الجسم، وده مهم وقت الولادة.","en":"The muscular uterine wall is among the body's strongest smooth muscle, important during birth."}},
- "cells":{
-  "e":{"ar":"البويضة والحيوان المنوي.","en":"Egg cells and sperm cells."},
-  "n":{"ar":"- **البويضة:** أكبر خلية في الجسم، مستديرة وفيها سيتوبلازم كتير.\n- **الحيوان المنوي:** صغير جدًا، ليه راس (فيها النواة) وقطعة وسطى (ميتوكوندريا) وذيل.\n- **خلايا بتفرز الهرمونات** في المبيض والخصية.","en":"- **Egg (oocyte):** the largest cell, round with abundant cytoplasm.\n- **Sperm:** tiny, with a head (nucleus), midpiece (mitochondria) and tail.\n- **Hormone-secreting cells** in the ovary and testis."},
-  "h":{"ar":"شكل كل خلية بيناسب وظيفتها: البويضة كبيرة لتغذية الجنين في الأول، والحيوان المنوي صغير وسريع.","en":"Each cell's shape fits its job: the egg is large to feed the early embryo; the sperm is small and mobile."},
-  "x":{"ar":"الكروموسوم الجنسي في الحيوان المنوي (X أو Y) هو اللي بيحدد جنس الجنين، لأن البويضة دايمًا فيها X.","en":"The sperm's sex chromosome (X or Y) determines the baby's sex, since the egg always carries an X."}},
- "relations":{
-  "e":{"ar":"الهرمونات بتتحكم في الجهاز التناسلي.","en":"Hormones control the reproductive system."},
-  "n":{"ar":"- **الغدد الصماء:** النخامية بتحفز المبيضين والخصيتين.\n- **العصبي:** تحت المهاد بيبدأ سلسلة الهرمونات.\n- **الدوري:** الدم بينقل الهرمونات، وبيغذي الجنين عن طريق المشيمة.\n- **البولي:** قناة مجرى البول مشتركة في الذكر.\n- **الهيكلي:** الحوض بيحمي الأعضاء التناسلية الداخلية.","en":"- **Endocrine:** the pituitary stimulates ovaries and testes.\n- **Nervous:** the hypothalamus starts the hormone cascade.\n- **Circulatory:** blood carries hormones and nourishes the fetus through the placenta.\n- **Urinary:** the urethra is shared in males.\n- **Skeletal:** the pelvis protects internal reproductive organs."},
-  "h":{"ar":"الهرمونات الجنسية بتأثر على العظام والعضلات، فمثلًا الإستروجين والتستوستيرون ليهم دور في نمو العظم وكثافته.","en":"Sex hormones affect bones and muscles; estrogen and testosterone help with bone growth and density."},
-  "x":{"ar":"أثناء الحمل كل أجهزة الأم بتتغير: حجم الدم بيزيد، والقلب والرئتين والكلى بيزوّدوا شغلهم.","en":"In pregnancy every maternal system adapts: blood volume rises and the heart, lungs and kidneys work harder."}}}
+ {
+  "id": "skeletal",
+  "color": "#c9a46a",
+  "name": {
+   "ar": "الجهاز الهيكلي",
+   "en": "Skeletal system"
+  },
+  "organs": [
+   "skull",
+   "vertebral_column",
+   "rib_cage",
+   "clavicle",
+   "scapula",
+   "pelvis",
+   "humerus",
+   "radius_ulna",
+   "hand_bones",
+   "femur",
+   "patella",
+   "tibia_fibula",
+   "foot_bones",
+   "bone_marrow"
+  ],
+  "cam": {
+   "pos": [
+    0,
+    1.0,
+    2.9
+   ],
+   "target": [
+    0,
+    0.9,
+    0
+   ]
+  },
+  "src": [
+   "ap-6-1",
+   "ap-7-1",
+   "ap-6-3"
+  ],
+  "intro": {
+   "e": {
+    "ar": "الهيكل العظمي هو 'السقالة' اللي شايلة جسمك. بيحمي أعضاءك المهمة زي المخ والقلب، وبيساعدك تتحرك مع العضلات.",
+    "en": "The skeleton is the scaffold that holds your body up. It protects important organs like the brain and heart and helps you move with your muscles."
+   },
+   "n": {
+    "ar": "الجهاز الهيكلي مكوّن من العظام والغضاريف والأربطة. الإنسان البالغ عنده 206 عظمة.\n**وظايفه:**\n- الدعم وإعطاء الجسم شكله.\n- حماية الأعضاء الداخلية (الجمجمة للمخ، والقفص الصدري للقلب والرئتين).\n- الحركة بالتعاون مع العضلات.\n- تخزين المعادن، خصوصًا الكالسيوم والفوسفور.\n- تكوين خلايا الدم في نخاع العظم الأحمر.\n- تخزين الدهون في النخاع الأصفر.",
+    "en": "The skeletal system is made of bones, cartilage and ligaments; an adult has 206 bones.\n**Functions:**\n- Support and body shape.\n- Protection of internal organs (skull for the brain, rib cage for heart and lungs).\n- Movement together with muscles.\n- Storage of minerals, especially calcium and phosphorus.\n- Making blood cells in red bone marrow.\n- Storing fat in yellow marrow."
+   },
+   "h": {
+    "ar": "الهيكل بيتقسم لـ**هيكل محوري** (الجمجمة والعمود الفقري والقفص الصدري) و**هيكل طرفي** (عظام الأطراف وحزامي الكتف والحوض).\nالأطفال عندهم عظام أكتر لأن بعض العظام بتلتحم مع بعض في الطفولة والمراهقة.\nالعظام بتتقسم حسب الشكل: طويلة (زي الفخذ)، وقصيرة (زي الرسغ)، ومسطحة (زي الجمجمة)، وغير منتظمة (زي الفقرات).",
+    "en": "The skeleton divides into the **axial skeleton** (skull, vertebral column, thoracic cage) and the **appendicular skeleton** (limb bones plus shoulder and pelvic girdles).\nChildren have more bones because some fuse during childhood and adolescence.\nBones are grouped by shape: long (femur), short (wrist bones), flat (skull) and irregular (vertebrae)."
+   },
+   "x": {
+    "ar": "العظم نسيج حي بيتجدد باستمرار: الخلايا البانية بتكوّن مادة عظمية جديدة، والهادمة بتكسر القديمة، والخلايا العظمية الناضجة بتتابع حالة المادة.\nالعظم الكثيف بيتكون من أوستيونات حوالين قنوات فيها أوعية دموية، والإسفنجي فيه صفائح رفيعة بينها نخاع أحمر.\nتكوين خلايا الدم (Hematopoiesis) بيحصل في النخاع الأحمر: كرات حمراء وبيضاء وصفائح.",
+    "en": "Bone is living tissue that constantly remodels: osteoblasts lay down new matrix, osteoclasts break old matrix down, and mature osteocytes monitor it.\nCompact bone is built of osteons around vascular canals; spongy bone has thin plates (trabeculae) with red marrow between them.\nHematopoiesis, making red cells, white cells and platelets, happens in red marrow."
+   }
+  },
+  "tissues": {
+   "e": {
+    "ar": "العظم والغضروف، وهم نوعين من النسيج الضام.",
+    "en": "Bone and cartilage, two kinds of connective tissue."
+   },
+   "n": {
+    "ar": "- **العظم:** نسيج ضام صلب، مادته بين الخلوية فيها أملاح كالسيوم وألياف كولاجين.\n- **الغضروف:** نسيج ضام مرن موجود في أطراف العظام والأنف والأذن والأقراص بين الفقرات.\n- **الأربطة:** نسيج ضام كثيف بيربط العظام ببعض عند المفاصل.",
+    "en": "- **Bone:** hard connective tissue whose matrix contains calcium salts and collagen.\n- **Cartilage:** flexible connective tissue at bone ends, the nose, ear and intervertebral discs.\n- **Ligaments:** dense connective tissue joining bones at joints."
+   },
+   "h": {
+    "ar": "العظم نوعين: **كثيف** من برّه (قوي ومقاوم للضغط) و**إسفنجي** من جوه (خفيف وفيه نخاع). الكولاجين بيدّي مرونة والأملاح بتدي صلابة؛ لو العظم فقد الأملاح يبقى طري، ولو فقد الكولاجين يبقى هش.",
+    "en": "Bone is **compact** outside (strong, resists compression) and **spongy** inside (light, holds marrow). Collagen gives flexibility and minerals give hardness: without minerals bone is rubbery; without collagen it is brittle."
+   },
+   "x": {
+    "ar": "الأوستيون هو الوحدة التركيبية للعظم الكثيف: صفائح دايرية حوالين قناة مركزية فيها أوعية وأعصاب، والخلايا العظمية في فجوات بينها متوصلة بقنوات دقيقة. الغضروف مافيهوش أوعية دموية، عشان كده التئامه بطيء.",
+    "en": "The osteon is compact bone's structural unit: circular lamellae around a central canal with vessels and nerves, with osteocytes in spaces linked by tiny channels. Cartilage has no blood vessels, so it heals slowly."
+   }
+  },
+  "cells": {
+   "e": {
+    "ar": "خلايا عظمية عايشة جوه العظم الصلب.",
+    "en": "Bone cells living inside hard bone."
+   },
+   "n": {
+    "ar": "- **الخلايا البانية:** بتكوّن مادة عظمية جديدة.\n- **الخلايا العظمية:** خلايا ناضجة بتحافظ على العظم.\n- **الخلايا الهادمة:** بتكسر العظم القديم.\n- **خلايا الغضروف:** موجودة جوه الغضروف.",
+    "en": "- **Osteoblasts:** build new bone matrix.\n- **Osteocytes:** mature cells that maintain bone.\n- **Osteoclasts:** break down old bone.\n- **Chondrocytes:** cartilage cells."
+   },
+   "h": {
+    "ar": "الخلية البانية لما تتحاصر جوه المادة اللي كوّنتها بتتحول لخلية عظمية. التوازن بين البناء والهدم بيحدد كثافة العظم.",
+    "en": "An osteoblast that becomes trapped in the matrix it made turns into an osteocyte. The balance of building and breakdown sets bone density."
+   },
+   "x": {
+    "ar": "الخلايا الجذعية في النخاع الأحمر هي أصل كل خلايا الدم، والخلايا الهادمة للعظم نفسها أصلها من الخلايا وحيدة النواة والخلايا الملتهمة.",
+    "en": "Stem cells in red marrow give rise to all blood cells; osteoclasts themselves develop from monocytes and macrophages."
+   }
+  },
+  "relations": {
+   "e": {
+    "ar": "العضلات بتشد العظام عشان تتحرك، والعظم بيعمل خلايا الدم.",
+    "en": "Muscles pull bones to move them, and bones make blood cells."
+   },
+   "n": {
+    "ar": "- **العضلي:** العضلات متثبتة في العظام بالأوتار وبتحركها.\n- **الدوري:** نخاع العظم بيكوّن خلايا الدم.\n- **العصبي:** الجمجمة والعمود الفقري بيحموا المخ والحبل الشوكي.\n- **الغدد الصماء:** هرمونات بتنظم نمو العظام ومستوى الكالسيوم.\n- **التنفسي:** القفص الصدري بيحمي الرئتين ويساعد في التنفس.",
+    "en": "- **Muscular:** muscles attach to bones by tendons and move them.\n- **Circulatory:** bone marrow makes blood cells.\n- **Nervous:** skull and spine protect the brain and spinal cord.\n- **Endocrine:** hormones control bone growth and calcium levels.\n- **Respiratory:** the rib cage protects the lungs and aids breathing."
+   },
+   "h": {
+    "ar": "العظم بيشتغل كبنك للكالسيوم: لما الكالسيوم في الدم يقل بيتسحب من العظم، والكالسيوم مهم لانقباض العضلات ونقل الإشارات العصبية وتجلط الدم.",
+    "en": "Bone acts as a calcium bank: when blood calcium falls, calcium is drawn from bone; calcium is vital for muscle contraction, nerve signalling and clotting."
+   },
+   "x": {
+    "ar": "الجلد بيكوّن فيتامين D بالشمس، وفيتامين D لازم لامتصاص الكالسيوم من الأمعاء، فالجهاز الغطائي والهضمي والهيكلي مرتبطين ببعض.",
+    "en": "Skin makes vitamin D in sunlight, and vitamin D is needed to absorb calcium from the gut, linking the integumentary, digestive and skeletal systems."
+   }
+  }
+ },
+ {
+  "id": "muscular",
+  "color": "#e0565b",
+  "name": {
+   "ar": "الجهاز العضلي",
+   "en": "Muscular system"
+  },
+  "organs": [
+   "pectoralis",
+   "deltoid",
+   "biceps",
+   "triceps",
+   "forearm_muscles",
+   "rectus_abdominis",
+   "trapezius",
+   "gluteus",
+   "quadriceps",
+   "hamstrings",
+   "gastrocnemius",
+   "diaphragm"
+  ],
+  "cam": {
+   "pos": [
+    0,
+    1.0,
+    2.9
+   ],
+   "target": [
+    0,
+    0.9,
+    0
+   ]
+  },
+  "src": [
+   "ap-10-1",
+   "ap-10-2",
+   "ap-4-4"
+  ],
+  "intro": {
+   "e": {
+    "ar": "العضلات هي الموتور اللي بيحرك جسمك. بتنقبض (تقصر) وتشد العظم.",
+    "en": "Muscles are the motors that move your body. They contract (shorten) and pull on bones."
+   },
+   "n": {
+    "ar": "الجهاز العضلي يشمل العضلات الهيكلية اللي بتحرك الجسم.\n**وظايفه:**\n- الحركة (المشي والكتابة والكلام).\n- الحفاظ على وقفة الجسم.\n- تثبيت المفاصل.\n- توليد الحرارة (زي الرعشة في البرد).\nفي الجسم 3 أنواع عضلات: هيكلية، وقلبية، وملساء.",
+    "en": "The muscular system includes the skeletal muscles that move the body.\n**Functions:**\n- Movement (walking, writing, speaking).\n- Maintaining posture.\n- Stabilising joints.\n- Producing heat (as in shivering).\nThe body has three muscle types: skeletal, cardiac and smooth."
+   },
+   "h": {
+    "ar": "العضلة بتشد بس ما بتزقّش، عشان كده العضلات بتشتغل في أزواج متضادة: لما ذات الرأسين تنقبض الكوع يتثني، ولما ثلاثية الرؤوس تنقبض يتفرد.\nالعضلة متصلة بالعظم عن طريق **وتر**، والمفصل بيكون نقطة الارتكاز.",
+    "en": "A muscle can only pull, never push, so muscles work in opposing pairs: the biceps bends the elbow and the triceps straightens it.\nMuscles attach to bone by a **tendon**, with the joint acting as the pivot."
+   },
+   "x": {
+    "ar": "العضلة الهيكلية مترتبة في مستويات: عضلة ← حزم ← ألياف (خلايا) ← لييفات ← ساركوميرات.\nالانقباض بيحصل بالخيوط المنزلقة: رؤوس الميوسين بتمسك الأكتين وتشده باستخدام طاقة الـATP، والكالسيوم هو اللي بيبدأ العملية.\nالإشارة بتيجي من خلية عصبية حركية عند الوصلة العصبية العضلية.",
+    "en": "Skeletal muscle is organised: muscle → fascicles → fibres (cells) → myofibrils → sarcomeres.\nContraction follows the sliding filament model: myosin heads grab actin and pull it using ATP, triggered by calcium.\nThe signal comes from a motor neuron at the neuromuscular junction."
+   }
+  },
+  "tissues": {
+   "e": {
+    "ar": "نسيج عضلي، وكمان نسيج ضام بيغلف العضلة ويوصلها بالعظم.",
+    "en": "Muscle tissue, plus connective tissue that wraps muscles and links them to bone."
+   },
+   "n": {
+    "ar": "- **عضلي هيكلي:** مخطط وإرادي.\n- **عضلي قلبي:** مخطط ولا إرادي، في القلب بس.\n- **عضلي أملس:** غير مخطط ولا إرادي، في جدران الأعضاء المجوفة والأوعية.\n- **نسيج ضام:** أغلفة العضلة والأوتار.",
+    "en": "- **Skeletal muscle:** striated and voluntary.\n- **Cardiac muscle:** striated and involuntary, only in the heart.\n- **Smooth muscle:** non-striated, involuntary, in hollow organ and vessel walls.\n- **Connective tissue:** muscle wrappings and tendons."
+   },
+   "h": {
+    "ar": "كل عضلة هيكلية متغلفة بطبقات نسيج ضام (حوالين العضلة كلها، وحوالين كل حزمة، وحوالين كل ليفة)، والطبقات دي بتتجمع في الأطراف وتعمل الوتر.",
+    "en": "Each skeletal muscle is wrapped in connective-tissue layers (around the whole muscle, each fascicle and each fibre) that merge at the ends to form the tendon."
+   },
+   "x": {
+    "ar": "العضلة فيها أوعية دموية كتير لتوصيل الأكسجين والجلوكوز، وأعصاب لكل وحدة حركية (خلية عصبية + الألياف اللي بتغذيها).",
+    "en": "Muscle is richly supplied with blood vessels for oxygen and glucose, and nerves for each motor unit (one motor neuron plus the fibres it supplies)."
+   }
+  },
+  "cells": {
+   "e": {
+    "ar": "خلايا عضلية طويلة اسمها ألياف عضلية.",
+    "en": "Long muscle cells called muscle fibres."
+   },
+   "n": {
+    "ar": "الليفة العضلية الهيكلية خلية طويلة جدًا أسطوانية، فيها أنوية كتير على أطرافها، ومليانة لييفات بتعمل التخطيط.",
+    "en": "A skeletal muscle fibre is a very long cylindrical cell with many peripheral nuclei, packed with myofibrils that create the stripes."
+   },
+   "h": {
+    "ar": "الليفة فيها ميتوكوندريا كتير لإنتاج الـATP، وشبكة إندوبلازمية ملساء متخصصة بتخزن الكالسيوم.",
+    "en": "The fibre has many mitochondria for ATP and a specialised smooth ER that stores calcium."
+   },
+   "x": {
+    "ar": "الساركومير هو المسافة بين خطين Z، وفيه خيوط أكتين رفيعة وميوسين سميكة متداخلة؛ لما الساركوميرات تقصر مع بعض العضلة كلها بتقصر.",
+    "en": "A sarcomere spans from one Z-line to the next, with thin actin and thick myosin filaments overlapping; when sarcomeres shorten together, the whole muscle shortens."
+   }
+  },
+  "relations": {
+   "e": {
+    "ar": "الأعصاب بتدي الأوامر للعضلات، والدم بيوصّل ليها الأكسجين.",
+    "en": "Nerves give muscles orders, and blood brings them oxygen."
+   },
+   "n": {
+    "ar": "- **الهيكلي:** العضلات بتحرك العظام.\n- **العصبي:** كل انقباض إرادي بيبدأ بإشارة عصبية.\n- **الدوري والتنفسي:** توصيل الأكسجين والغذا وشيل ثاني أكسيد الكربون.\n- **الهضمي:** الغذا مصدر الطاقة للعضلات.\n- **الغطائي:** العرق بيطرد الحرارة الزيادة اللي العضلات بتولدها.",
+    "en": "- **Skeletal:** muscles move bones.\n- **Nervous:** every voluntary contraction starts with a nerve signal.\n- **Circulatory & respiratory:** deliver oxygen and nutrients, remove CO₂.\n- **Digestive:** food supplies muscle energy.\n- **Integumentary:** sweat removes excess heat made by muscles."
+   },
+   "h": {
+    "ar": "الحجاب الحاجز عضلة هيكلية بس شغلها الأساسي في التنفس، والعضلات الملساء بتحرك الأكل في القناة الهضمية.",
+    "en": "The diaphragm is a skeletal muscle whose main job is breathing, and smooth muscle moves food along the gut."
+   },
+   "x": {
+    "ar": "وقت المجهود العنيف، العضلات ممكن تشتغل لفترة قصيرة من غير أكسجين كفاية (تنفس لاهوائي)، والقلب والرئتين بيزوّدوا شغلهم عشان يعوضوا.",
+    "en": "During intense effort, muscles can briefly work with too little oxygen (anaerobic respiration), and the heart and lungs speed up to compensate."
+   }
+  }
+ },
+ {
+  "id": "nervous",
+  "color": "#f5b82e",
+  "name": {
+   "ar": "الجهاز العصبي",
+   "en": "Nervous system"
+  },
+  "organs": [
+   "brain",
+   "brainstem",
+   "spinal_cord",
+   "nerves",
+   "eye"
+  ],
+  "cam": {
+   "pos": [
+    0,
+    1.25,
+    2.4
+   ],
+   "target": [
+    0,
+    1.15,
+    0
+   ]
+  },
+  "src": [
+   "ap-12-1",
+   "ap-12-2",
+   "ap-4-5"
+  ],
+  "intro": {
+   "e": {
+    "ar": "الجهاز العصبي هو شبكة الاتصالات في جسمك. المخ هو القائد، والأعصاب هي الأسلاك اللي بتنقل الرسايل بسرعة البرق.",
+    "en": "The nervous system is your body's communication network. The brain is the boss, and nerves are the wires carrying lightning-fast messages."
+   },
+   "n": {
+    "ar": "الجهاز العصبي بيتقسم لجزئين:\n- **الجهاز العصبي المركزي:** المخ والحبل الشوكي.\n- **الجهاز العصبي الطرفي:** كل الأعصاب اللي برّاهم.\n**وظايفه التلاتة:** الإحساس (استقبال المعلومات)، والتكامل (فهمها واتخاذ القرار)، والاستجابة (أوامر للعضلات والغدد).",
+    "en": "The nervous system has two parts:\n- **Central nervous system (CNS):** brain and spinal cord.\n- **Peripheral nervous system (PNS):** all nerves outside them.\n**Its three functions:** sensation (receiving information), integration (making sense of it and deciding) and response (commands to muscles and glands)."
+   },
+   "h": {
+    "ar": "الجهاز الطرفي فيه جزء **جسمي** (إرادي، بيتحكم في العضلات الهيكلية) وجزء **ذاتي** (لا إرادي، بيتحكم في القلب والعضلات الملساء والغدد).\nالمادة الرمادية فيها أجسام الخلايا العصبية، والبيضاء فيها محاور عليها ميلين.",
+    "en": "The PNS has a **somatic** part (voluntary, controls skeletal muscle) and an **autonomic** part (involuntary, controls heart, smooth muscle and glands).\nGrey matter holds neuron cell bodies; white matter holds myelinated axons."
+   },
+   "x": {
+    "ar": "الجهاز الذاتي بيتقسم لسمبثاوي (الكر والفر: يسرّع القلب ويوسّع حدقة العين) وباراسمبثاوي (الراحة والهضم).\nالإشارة العصبية جهد كهربائي بيمشي على المحور، وعند التشابك العصبي بتتحول لإشارة كيميائية (نواقل عصبية).",
+    "en": "The autonomic system splits into sympathetic (fight-or-flight: faster heart, wider pupils) and parasympathetic (rest-and-digest).\nA nerve impulse is an electrical signal along the axon, converted to a chemical signal (neurotransmitters) at the synapse."
+   }
+  },
+  "tissues": {
+   "e": {
+    "ar": "النسيج العصبي: خلايا عصبية وخلايا بتساعدها.",
+    "en": "Nervous tissue: nerve cells plus helper cells."
+   },
+   "n": {
+    "ar": "المكوّن الأساسي هو **النسيج العصبي**: عصبونات (الخلايا اللي بتنقل الإشارة) وخلايا دبقية (بتدعم وتحمي). ومعاهم نسيج ضام بيغلف الأعصاب والأغشية حوالين المخ.",
+    "en": "The main component is **nervous tissue**: neurons (which carry signals) and glial cells (which support and protect). Connective tissue wraps nerves and forms the membranes around the brain."
+   },
+   "h": {
+    "ar": "المخ والحبل الشوكي محميين بالعظم (الجمجمة والفقرات) وبأغشية اسمها السحايا وبسائل بيمتص الصدمات.",
+    "en": "The brain and spinal cord are protected by bone (skull, vertebrae), membranes called meninges, and shock-absorbing fluid."
+   },
+   "x": {
+    "ar": "في الجهاز المركزي خلايا دبقية بتعمل الميلين وأخرى بتنظف وتدافع، وفي الطرفي خلايا مختلفة بتعمل الميلين حوالين المحاور.",
+    "en": "In the CNS some glial cells form myelin and others clean up and defend; in the PNS different cells form myelin around axons."
+   }
+  },
+  "cells": {
+   "e": {
+    "ar": "الخلية العصبية ليها فروع تستقبل وسلك طويل يبعت.",
+    "en": "A nerve cell has branches to receive and a long wire to send."
+   },
+   "n": {
+    "ar": "**العصبون:** جسم خلية فيه النواة، وزوائد شجيرية بتستقبل الإشارات، ومحور طويل بيوصلها لخلية تانية أو لعضلة.\n**الخلايا الدبقية:** أصغر وأكتر عددًا، بتغذي وتحمي العصبونات.",
+    "en": "**Neuron:** a cell body with the nucleus, dendrites that receive signals, and a long axon that passes them on.\n**Glial cells:** smaller and more numerous; they nourish and protect neurons."
+   },
+   "h": {
+    "ar": "العصبونات بتتقسم حسب الوظيفة: حسية (من المستقبلات للمركز)، وحركية (من المركز للعضلات)، وموصّلة (بين الاتنين جوه المركز).",
+    "en": "Neurons are grouped by function: sensory (receptors to CNS), motor (CNS to muscles) and interneurons (connecting them within the CNS)."
+   },
+   "x": {
+    "ar": "معظم العصبونات الناضجة ما بتنقسمش، وده سبب إن إصابات المخ والحبل الشوكي صعب تتعالج.",
+    "en": "Most mature neurons do not divide, which is why brain and spinal cord injuries are hard to repair."
+   }
+  },
+  "relations": {
+   "e": {
+    "ar": "المخ بيتحكم في كل الأجهزة التانية.",
+    "en": "The brain controls all the other systems."
+   },
+   "n": {
+    "ar": "- **العضلي:** الأعصاب بتدي أوامر الحركة.\n- **الغدد الصماء:** تحت المهاد بيتحكم في الغدة النخامية.\n- **الدوري:** جذع المخ بيظبط ضربات القلب وضغط الدم.\n- **التنفسي:** جذع المخ بيتحكم في معدل التنفس.\n- **الدوري (للمخ):** المخ محتاج إمداد مستمر بالأكسجين والجلوكوز.",
+    "en": "- **Muscular:** nerves give movement commands.\n- **Endocrine:** the hypothalamus controls the pituitary.\n- **Circulatory:** the brainstem adjusts heart rate and blood pressure.\n- **Respiratory:** the brainstem sets breathing rate.\n- **Blood supply:** the brain needs constant oxygen and glucose."
+   },
+   "h": {
+    "ar": "الجهاز العصبي سريع وتأثيره قصير، والهرموني أبطأ وتأثيره أطول؛ الاتنين بيشتغلوا مع بعض للحفاظ على الاتزان الداخلي.",
+    "en": "The nervous system is fast and short-acting; the endocrine system is slower and longer-acting; together they maintain homeostasis."
+   },
+   "x": {
+    "ar": "الجهاز الذاتي بيتحكم في الهضم (حركة الأمعاء والإفرازات) والجهاز البولي (التبول) والجلد (العرق وقطر الأوعية).",
+    "en": "The autonomic system controls digestion (gut movement, secretions), urination and skin responses (sweating, vessel width)."
+   }
+  }
+ },
+ {
+  "id": "circulatory",
+  "color": "#e53950",
+  "name": {
+   "ar": "الجهاز الدوري",
+   "en": "Circulatory system"
+  },
+  "organs": [
+   "heart",
+   "aorta",
+   "arteries",
+   "capillaries",
+   "veins",
+   "vena_cava",
+   "pulmonary_artery",
+   "pulmonary_veins",
+   "blood",
+   "rbc",
+   "wbc",
+   "platelets",
+   "plasma"
+  ],
+  "cam": {
+   "pos": [
+    0,
+    1.15,
+    2.6
+   ],
+   "target": [
+    0,
+    1.0,
+    0
+   ]
+  },
+  "src": [
+   "ap-19-1",
+   "ap-20-1",
+   "ap-18-1"
+  ],
+  "intro": {
+   "e": {
+    "ar": "الجهاز الدوري زي شبكة طرق: القلب هو المضخة، والأوعية هي الطرق، والدم هو العربيات اللي شايلة الأكسجين والغذا.",
+    "en": "The circulatory system is like a road network: the heart is the pump, vessels are the roads and blood is the delivery truck."
+   },
+   "n": {
+    "ar": "بيتكون من **القلب** و**الأوعية الدموية** (شرايين وأوردة وشعيرات) و**الدم**.\n**وظايفه:** نقل الأكسجين والغذاء والهرمونات للخلايا، وشيل ثاني أكسيد الكربون والفضلات، والدفاع عن الجسم، وتوزيع الحرارة.\nفيه دورتين: **الصغرى (الرئوية)** من القلب للرئتين وراجع، و**الكبرى (الجهازية)** من القلب للجسم وراجع.",
+    "en": "It consists of the **heart**, **blood vessels** (arteries, veins, capillaries) and **blood**.\n**Functions:** carry oxygen, nutrients and hormones to cells; remove CO₂ and wastes; defend the body; spread heat.\nThere are two circuits: **pulmonary** (heart → lungs → heart) and **systemic** (heart → body → heart)."
+   },
+   "h": {
+    "ar": "الدم بيمر على القلب مرتين في كل دورة كاملة.\nالشرايين بتنقل الدم **بعيد** عن القلب والأوردة **ناحيته**، بغض النظر عن الأكسجين: الشريان الرئوي بينقل دم غير مؤكسج والأوردة الرئوية بتنقل دم مؤكسج.",
+    "en": "Blood passes through the heart twice in each full circuit.\nArteries carry blood **away** from the heart and veins **toward** it, regardless of oxygen: the pulmonary arteries carry deoxygenated blood and the pulmonary veins oxygenated blood."
+   },
+   "x": {
+    "ar": "الضغط بيقل تدريجيًا من الأورطي للشرايين الصغيرة للشعيرات للأوردة؛ الشرايين الصغيرة (الشرينات) هي اللي بتتحكم في المقاومة وتوزيع الدم.\nتبادل المواد بيحصل في الشعيرات بالانتشار والسريان الكلي الناتج عن فروق الضغط.",
+    "en": "Pressure falls steadily from the aorta through arterioles and capillaries to veins; arterioles control resistance and distribution.\nExchange in capillaries happens by diffusion and pressure-driven bulk flow."
+   }
+  },
+  "tissues": {
+   "e": {
+    "ar": "عضلة القلب، والدم (نسيج سايل)، وجدران الأوعية.",
+    "en": "Heart muscle, blood (a liquid tissue) and vessel walls."
+   },
+   "n": {
+    "ar": "- **النسيج العضلي القلبي** في جدار القلب.\n- **الدم:** نسيج ضام سايل.\n- **النسيج الطلائي (البطانة):** بيبطن القلب والأوعية.\n- **العضلي الأملس والضام المرن:** في جدران الشرايين والأوردة.",
+    "en": "- **Cardiac muscle** in the heart wall.\n- **Blood:** a fluid connective tissue.\n- **Epithelium (endothelium):** lines the heart and vessels.\n- **Smooth muscle and elastic connective tissue:** in artery and vein walls."
+   },
+   "h": {
+    "ar": "جدار الشريان والوريد فيه 3 طبقات: داخلية (بطانة)، ووسطى (عضلات ملساء وألياف مرنة، أسمك في الشرايين)، وخارجية (نسيج ضام). الشعيرات جدارها طبقة البطانة بس.",
+    "en": "Artery and vein walls have three layers: inner (endothelium), middle (smooth muscle and elastic fibres, thicker in arteries) and outer (connective tissue). Capillaries have only the endothelium."
+   },
+   "x": {
+    "ar": "الشرايين الكبيرة مرنة بتتمدد مع كل ضربة وترجع، فبتخلي السريان مستمر؛ الشرايين المتوسطة عضلية أكتر فبتتحكم في التوزيع.",
+    "en": "Large elastic arteries stretch with each beat and recoil, smoothing flow; muscular arteries control distribution."
+   }
+  },
+  "cells": {
+   "e": {
+    "ar": "كرات حمراء وبيضاء وصفائح، وخلايا عضلة القلب.",
+    "en": "Red cells, white cells, platelets and heart muscle cells."
+   },
+   "n": {
+    "ar": "- **كرات الدم الحمراء:** نقل الأكسجين (من غير نواة لما تنضج).\n- **كرات الدم البيضاء:** المناعة.\n- **الصفائح:** التجلط.\n- **خلايا عضلة القلب:** قصيرة متفرعة بنواة واحدة.\n- **خلايا البطانة:** خلايا مسطحة بتبطن الأوعية.",
+    "en": "- **Red blood cells:** carry oxygen (no nucleus when mature).\n- **White blood cells:** immunity.\n- **Platelets:** clotting.\n- **Cardiac muscle cells:** short, branched, single nucleus.\n- **Endothelial cells:** flat cells lining vessels."
+   },
+   "h": {
+    "ar": "كل خلايا الدم بتتكون في نخاع العظم الأحمر من خلايا جذعية.",
+    "en": "All blood cells develop from stem cells in red bone marrow."
+   },
+   "x": {
+    "ar": "القلب فيه خلايا متخصصة بتولّد الإشارة الكهربائية لوحدها (منظم ضربات القلب) وتوصلها لكل عضلة القلب.",
+    "en": "The heart contains specialised cells that generate electrical impulses on their own (the pacemaker) and conduct them through the muscle."
+   }
+  },
+  "relations": {
+   "e": {
+    "ar": "الدم بيوصل لكل الأجهزة، فهو مرتبط بيهم كلهم.",
+    "en": "Blood reaches every system, so it is linked to all of them."
+   },
+   "n": {
+    "ar": "- **التنفسي:** تبادل الأكسجين وثاني أكسيد الكربون في الرئتين.\n- **الهضمي:** امتصاص الغذاء للدم.\n- **البولي:** الكلى بتنضّف الدم.\n- **الغدد الصماء:** الدم بينقل الهرمونات.\n- **المناعي:** كرات الدم البيضاء.\n- **الهيكلي:** النخاع بيكوّن خلايا الدم.",
+    "en": "- **Respiratory:** O₂ and CO₂ exchange in the lungs.\n- **Digestive:** nutrients absorbed into blood.\n- **Urinary:** kidneys clean the blood.\n- **Endocrine:** blood carries hormones.\n- **Immune:** white blood cells.\n- **Skeletal:** marrow makes blood cells."
+   },
+   "h": {
+    "ar": "الجهاز العصبي والكلى بينظموا ضغط الدم: الأعصاب بتغيّر ضربات القلب وقطر الأوعية، والكلى بتغيّر كمية المية في الدم.",
+    "en": "The nervous system and kidneys regulate blood pressure: nerves change heart rate and vessel width; kidneys change blood volume."
+   },
+   "x": {
+    "ar": "الجهاز الليمفاوي بيرجّع للدم السائل اللي بيخرج من الشعيرات للأنسجة، ومن غيره السوائل كانت هتتجمع في الأنسجة (وذمة).",
+    "en": "The lymphatic system returns fluid that leaks from capillaries to the blood; without it, fluid would build up in tissues (oedema)."
+   }
+  }
+ },
+ {
+  "id": "respiratory",
+  "color": "#5aa9e6",
+  "name": {
+   "ar": "الجهاز التنفسي",
+   "en": "Respiratory system"
+  },
+  "organs": [
+   "nasal_cavity",
+   "larynx",
+   "trachea",
+   "bronchi",
+   "lungs",
+   "alveoli",
+   "diaphragm"
+  ],
+  "cam": {
+   "pos": [
+    0,
+    1.3,
+    2.0
+   ],
+   "target": [
+    0,
+    1.28,
+    0
+   ]
+  },
+  "src": [
+   "ap-22-1",
+   "ap-22-4"
+  ],
+  "intro": {
+   "e": {
+    "ar": "الجهاز التنفسي بيدخّل الأكسجين لجسمك ويطلّع ثاني أكسيد الكربون. كل نفس بتاخده بيروح للرئتين.",
+    "en": "The respiratory system brings oxygen in and sends carbon dioxide out. Every breath goes to your lungs."
+   },
+   "n": {
+    "ar": "**مسار الهوا:** الأنف ← البلعوم ← الحنجرة ← القصبة الهوائية ← الشعب الهوائية ← الشعيبات ← الحويصلات الهوائية.\n**وظيفته الأساسية:** تبادل الغازات؛ الأكسجين بيدخل الدم وثاني أكسيد الكربون بيخرج منه.\nكمان بيساعد في الكلام والشم وحماية الجسم من التراب والميكروبات.",
+    "en": "**Air pathway:** nose → pharynx → larynx → trachea → bronchi → bronchioles → alveoli.\n**Main job:** gas exchange: oxygen enters the blood and CO₂ leaves it.\nIt also helps with speech, smell and protection from dust and microbes."
+   },
+   "h": {
+    "ar": "الجهاز بيتقسم لـ**منطقة توصيل** (من الأنف للشعيبات الصغيرة: بتنقل الهوا وتدفيه وتنضفه) و**منطقة تنفسية** (الحويصلات: فيها التبادل).\nالشهيق بيحصل لما الحجاب الحاجز وعضلات الضلوع ينقبضوا فيكبر حجم الصدر ويقل الضغط جواه.",
+    "en": "It divides into a **conducting zone** (nose to small bronchioles: moves, warms and cleans air) and a **respiratory zone** (alveoli: exchange happens).\nBreathing in occurs when the diaphragm and rib muscles contract, enlarging the chest and lowering the pressure inside."
+   },
+   "x": {
+    "ar": "تبادل الغازات بيحصل بالانتشار عبر الغشاء التنفسي، من الضغط الجزئي الأعلى للأقل.\nمعظم الأكسجين بيتنقل مرتبط بالهيموجلوبين، وثاني أكسيد الكربون بيتنقل بطرق مختلفة منها أيونات البيكربونات في البلازما.",
+    "en": "Gas exchange is by diffusion across the respiratory membrane, from higher to lower partial pressure.\nMost O₂ travels bound to haemoglobin; CO₂ travels in several forms, including bicarbonate ions in plasma."
+   }
+  },
+  "tissues": {
+   "e": {
+    "ar": "نسيج طلائي مبطن المجاري، وغضاريف بتخليها مفتوحة.",
+    "en": "Epithelium lining the airways and cartilage keeping them open."
+   },
+   "n": {
+    "ar": "- **نسيج طلائي عمادي مهدب** فيه خلايا بتفرز مخاط: بيبطن الأنف والقصبة والشعب.\n- **نسيج طلائي حرشفي بسيط:** جدار الحويصلات الرفيع.\n- **غضروف:** حلقات القصبة والحنجرة.\n- **عضلات ملساء:** في جدار الشعيبات.",
+    "en": "- **Ciliated columnar epithelium** with mucus cells lines the nose, trachea and bronchi.\n- **Simple squamous epithelium:** the thin alveolar wall.\n- **Cartilage:** tracheal rings and larynx.\n- **Smooth muscle:** in bronchiole walls."
+   },
+   "h": {
+    "ar": "النسيج بيتغيّر على طول المجرى: كل ما نقرب للحويصلات، الطلائي بيرفع والغضروف بيقل لحد ما يختفي.",
+    "en": "Tissue changes along the airway: approaching the alveoli, epithelium thins and cartilage decreases until it disappears."
+   },
+   "x": {
+    "ar": "الغشاء التنفسي رفيع جدًا لأنه مكوّن من جدار الحويصلة + جدار الشعيرة وغشائهم القاعدي، وده بيسرّع الانتشار.",
+    "en": "The respiratory membrane is extremely thin, just alveolar wall plus capillary wall and their basement membrane, which speeds diffusion."
+   }
+  },
+  "cells": {
+   "e": {
+    "ar": "خلايا بأهداب بتكنس التراب، وخلايا رفيعة جدًا في الحويصلات.",
+    "en": "Cells with cilia that sweep dust, and very thin cells in the alveoli."
+   },
+   "n": {
+    "ar": "- **خلايا مهدبة:** بتحرك المخاط لفوق.\n- **خلايا كأسية:** بتفرز المخاط.\n- **خلايا الحويصلات المسطحة:** جدار التبادل.\n- **خلايا بتفرز السيرفاكتانت:** بتمنع الحويصلات تلزق.\n- **خلايا مناعية ملتهمة:** بتنضف الحويصلات.",
+    "en": "- **Ciliated cells:** move mucus upward.\n- **Goblet cells:** secrete mucus.\n- **Flat alveolar cells:** the exchange wall.\n- **Surfactant-secreting cells:** keep alveoli from collapsing.\n- **Macrophages:** clean the alveoli."
+   },
+   "h": {
+    "ar": "المخاط والأهداب مع بعض بيعملوا سلم متحرك بيطلّع الجزيئات الغريبة للبلعوم.",
+    "en": "Mucus and cilia together form an escalator that carries foreign particles up to the throat."
+   },
+   "x": {
+    "ar": "السيرفاكتانت مكوّن من فوسفوليبيدات وبروتينات، وبيقلل التوتر السطحي جوه الحويصلات فيسهّل إنها تتفتح مع كل شهيق.",
+    "en": "Surfactant is made of phospholipids and proteins; it lowers surface tension inside the alveoli, making them easier to inflate with each breath."
+   }
+  },
+  "relations": {
+   "e": {
+    "ar": "الرئتين بيدّوا الأكسجين للدم، والدم بيوديه لكل الجسم.",
+    "en": "Lungs give oxygen to blood, and blood takes it everywhere."
+   },
+   "n": {
+    "ar": "- **الدوري:** الشعيرات حوالين الحويصلات بتاخد الأكسجين وتسيب ثاني أكسيد الكربون.\n- **العضلي:** الحجاب الحاجز وعضلات الضلوع بيعملوا حركة التنفس.\n- **العصبي:** جذع المخ بيتحكم في معدل التنفس.\n- **الهيكلي:** القفص الصدري بيحمي الرئتين.",
+    "en": "- **Circulatory:** capillaries around the alveoli take up O₂ and release CO₂.\n- **Muscular:** the diaphragm and rib muscles drive breathing.\n- **Nervous:** the brainstem sets breathing rate.\n- **Skeletal:** the rib cage protects the lungs."
+   },
+   "h": {
+    "ar": "التنفس بيساعد في ضبط حمضية الدم: لما ثاني أكسيد الكربون يزيد الدم بيبقى أحمض، فالمخ بيزوّد معدل التنفس.",
+    "en": "Breathing helps control blood acidity: rising CO₂ makes blood more acidic, so the brain increases breathing rate."
+   },
+   "x": {
+    "ar": "الكلى والرئتين بيشتغلوا مع بعض لضبط الـpH؛ الرئتين بسرعة عن طريق ثاني أكسيد الكربون، والكلى ببطء عن طريق البيكربونات.",
+    "en": "Kidneys and lungs work together on pH: lungs quickly through CO₂, kidneys slowly through bicarbonate."
+   }
+  }
+ },
+ {
+  "id": "digestive",
+  "color": "#f08a3c",
+  "name": {
+   "ar": "الجهاز الهضمي",
+   "en": "Digestive system"
+  },
+  "organs": [
+   "mouth",
+   "esophagus",
+   "stomach",
+   "liver",
+   "gallbladder",
+   "pancreas",
+   "small_intestine",
+   "large_intestine"
+  ],
+  "cam": {
+   "pos": [
+    0,
+    1.1,
+    2.1
+   ],
+   "target": [
+    0,
+    1.05,
+    0
+   ]
+  },
+  "src": [
+   "ap-23-1",
+   "ap-23-5"
+  ],
+  "intro": {
+   "e": {
+    "ar": "الجهاز الهضمي بيكسّر الأكل لحتت صغيرة جدًا عشان جسمك يقدر ياخدها ويستفيد منها.",
+    "en": "The digestive system breaks food into tiny pieces your body can absorb and use."
+   },
+   "n": {
+    "ar": "بيتكون من:\n- **القناة الهضمية:** الفم ← البلعوم ← المريء ← المعدة ← الأمعاء الدقيقة ← الأمعاء الغليظة.\n- **أعضاء ملحقة:** السنان واللسان والغدد اللعابية والكبد والحوصلة المرارية والبنكرياس.\n**عملياته:** التناول، والدفع، والهضم الميكانيكي، والهضم الكيميائي، والامتصاص، والإخراج.",
+    "en": "It consists of:\n- **The alimentary canal:** mouth → pharynx → oesophagus → stomach → small intestine → large intestine.\n- **Accessory organs:** teeth, tongue, salivary glands, liver, gallbladder and pancreas.\n**Processes:** ingestion, propulsion, mechanical digestion, chemical digestion, absorption and defecation."
+   },
+   "h": {
+    "ar": "الهضم الميكانيكي (المضغ وعجن المعدة) بيصغّر الأكل، والكيميائي (الإنزيمات) بيكسّر الجزيئات الكبيرة: النشويات لسكريات، والبروتينات لأحماض أمينية، والدهون لأحماض دهنية وجلسرول.\nمعظم الامتصاص بيحصل في الأمعاء الدقيقة.",
+    "en": "Mechanical digestion (chewing, stomach churning) makes food smaller; chemical digestion (enzymes) breaks big molecules: starch to sugars, proteins to amino acids, fats to fatty acids and glycerol.\nMost absorption happens in the small intestine."
+   },
+   "x": {
+    "ar": "الأكل بيتحرك بالحركة الدودية (انقباضات موجية للعضلات الملساء). الجهاز العصبي الذاتي والهرمونات بينظموا الإفرازات والحركة.\nالدم اللي جاي من الأمعاء بيروح للكبد الأول عن طريق الوريد البابي الكبدي، فالكبد بيعالج المواد الممتصة قبل ما توصل لباقي الجسم.",
+    "en": "Food moves by peristalsis (waves of smooth-muscle contraction). The autonomic nervous system and hormones regulate secretion and motility.\nBlood from the intestines goes first to the liver via the hepatic portal vein, so the liver processes absorbed nutrients before they reach the rest of the body."
+   }
+  },
+  "tissues": {
+   "e": {
+    "ar": "نسيج طلائي مبطن القناة، وعضلات بتحرك الأكل.",
+    "en": "Epithelium lining the tract and muscles that move food."
+   },
+   "n": {
+    "ar": "جدار القناة الهضمية فيه 4 طبقات:\n- **المخاطية:** نسيج طلائي (حرشفي مصفّف في الفم والمريء، وعمادي في المعدة والأمعاء).\n- **تحت المخاطية:** نسيج ضام فيه أوعية وأعصاب.\n- **العضلية:** عضلات ملساء غالبًا.\n- **الخارجية:** نسيج ضام.",
+    "en": "The gut wall has four layers:\n- **Mucosa:** epithelium (stratified squamous in mouth and oesophagus, columnar in stomach and intestine).\n- **Submucosa:** connective tissue with vessels and nerves.\n- **Muscularis:** mostly smooth muscle.\n- **Outer layer:** connective tissue."
+   },
+   "h": {
+    "ar": "نوع النسيج الطلائي بيناسب الوظيفة: المصفّف بيستحمل احتكاك الأكل الخشن، والعمادي بيفرز ويمتص.",
+    "en": "The epithelium matches the job: stratified resists rough food; columnar secretes and absorbs."
+   },
+   "x": {
+    "ar": "الطبقة العضلية فيها طبقة دايرية وطبقة طولية، وتعاونهم بيعمل الحركة الدودية والخلط.",
+    "en": "The muscularis has circular and longitudinal layers whose teamwork produces peristalsis and mixing."
+   }
+  },
+  "cells": {
+   "e": {
+    "ar": "خلايا بتمتص الغذا، وخلايا بتفرز عصارات.",
+    "en": "Cells that absorb food and cells that make juices."
+   },
+   "n": {
+    "ar": "- **خلايا عمادية ماصة** عليها زغيبات في الأمعاء.\n- **خلايا كأسية** بتفرز مخاط.\n- **خلايا غدد المعدة** بتفرز الحمض والإنزيمات.\n- **الخلايا الكبدية** في الكبد.\n- **خلايا البنكرياس** بتفرز الإنزيمات والهرمونات.",
+    "en": "- **Absorptive columnar cells** with microvilli in the intestine.\n- **Goblet cells** secrete mucus.\n- **Gastric gland cells** secrete acid and enzymes.\n- **Hepatocytes** in the liver.\n- **Pancreatic cells** secrete enzymes and hormones."
+   },
+   "h": {
+    "ar": "خلايا بطانة الأمعاء بتتجدد بسرعة جدًا لأنها بتتعرض لاحتكاك ومواد كيميائية كتير.",
+    "en": "Intestinal lining cells renew very quickly because they face much friction and chemical exposure."
+   },
+   "x": {
+    "ar": "الزغيبات بتكوّن 'الحافة الفرشاتية' وعليها إنزيمات بتكمّل هضم السكريات والبروتينات قبل الامتصاص.",
+    "en": "Microvilli form the 'brush border', which carries enzymes that finish digesting sugars and proteins before absorption."
+   }
+  },
+  "relations": {
+   "e": {
+    "ar": "الأكل اللي بيتهضم بيروح للدم ويوصل لكل خلية.",
+    "en": "Digested food enters the blood and reaches every cell."
+   },
+   "n": {
+    "ar": "- **الدوري:** المواد الممتصة بتنتقل في الدم.\n- **الليمفاوي:** الدهون بتتمتص في الأوعية الليمفاوية.\n- **الغدد الصماء:** البنكرياس بيفرز الإنسولين.\n- **العصبي:** بيتحكم في الإفرازات والحركة.\n- **البولي:** الكلى بتطلّع فضلات الأيض.",
+    "en": "- **Circulatory:** absorbed nutrients travel in blood.\n- **Lymphatic:** fats are absorbed into lymphatic vessels.\n- **Endocrine:** the pancreas releases insulin.\n- **Nervous:** controls secretion and movement.\n- **Urinary:** kidneys remove metabolic wastes."
+   },
+   "h": {
+    "ar": "الكبد بيحوّل الأمونيا السامة (من تكسير البروتينات) ليوريا، والكلى بتطلّعها في البول.",
+    "en": "The liver turns toxic ammonia (from protein breakdown) into urea, which the kidneys excrete."
+   },
+   "x": {
+    "ar": "الأمعاء فيها كمية كبيرة من الأنسجة الليمفاوية، فهي من أهم خطوط الدفاع المناعي.",
+    "en": "The gut contains a large amount of lymphoid tissue, making it a major line of immune defence."
+   }
+  }
+ },
+ {
+  "id": "urinary",
+  "color": "#e8c13a",
+  "name": {
+   "ar": "الجهاز البولي",
+   "en": "Urinary system"
+  },
+  "organs": [
+   "kidneys",
+   "ureters",
+   "bladder",
+   "urethra"
+  ],
+  "cam": {
+   "pos": [
+    0.1,
+    0.98,
+    -1.9
+   ],
+   "target": [
+    0,
+    0.97,
+    0
+   ]
+  },
+  "src": [
+   "ap-25-3"
+  ],
+  "intro": {
+   "e": {
+    "ar": "الجهاز البولي زي فلتر بينضّف الدم من الفضلات ويطلّعها في البول.",
+    "en": "The urinary system is a filter that cleans waste from your blood and removes it as urine."
+   },
+   "n": {
+    "ar": "بيتكون من **الكليتين** و**الحالبين** و**المثانة البولية** و**قناة مجرى البول**.\n**وظايفه:**\n- ترشيح الدم وإخراج الفضلات زي اليوريا.\n- تنظيم كمية المية والأملاح في الجسم.\n- المساعدة في تنظيم ضغط الدم وحمضيته.\n- إفراز هرمون بيحفز تكوين كرات الدم الحمراء.",
+    "en": "It consists of the **kidneys**, **ureters**, **urinary bladder** and **urethra**.\n**Functions:**\n- Filter blood and remove wastes such as urea.\n- Regulate water and salt balance.\n- Help regulate blood pressure and acidity.\n- Release a hormone that stimulates red blood cell production."
+   },
+   "h": {
+    "ar": "الكلية فيها قشرة من برّه ونخاع من جوه، وفي كل كلية حوالي 1.3 مليون **نفرون**، وهو وحدة الترشيح.\nالنفرون بيرشّح البلازما في الكبيبة، وبعدين الأنابيب بترجّع للدم المية والجلوكوز والأملاح المفيدة، والباقي بيبقى بول.",
+    "en": "The kidney has an outer cortex and inner medulla, and each contains about 1.3 million **nephrons**, the filtering units.\nA nephron filters plasma at the glomerulus; its tubules then return water, glucose and useful salts to the blood, and the rest becomes urine."
+   },
+   "x": {
+    "ar": "عمليات تكوين البول: الترشيح في الكبيبة، وإعادة الامتصاص في الأنابيب، والإفراز (إضافة مواد من الدم للبول). هرمونات زي الهرمون المضاد لإدرار البول بتحدد كمية المية اللي بترجع للدم.\nالكلية بتفرز الإريثروبويتين لما الأكسجين في الدم يقل، فيزيد تكوين الكرات الحمراء.",
+    "en": "Urine forms by filtration at the glomerulus, reabsorption in the tubules and secretion (adding substances from blood). Hormones such as antidiuretic hormone set how much water returns to the blood.\nThe kidney releases erythropoietin when blood oxygen is low, boosting red cell production."
+   }
+  },
+  "tissues": {
+   "e": {
+    "ar": "نسيج طلائي في الكلية، وعضلات في المثانة.",
+    "en": "Epithelium in the kidney and muscle in the bladder."
+   },
+   "n": {
+    "ar": "- **نسيج طلائي مكعب بسيط** في أنابيب الكلية (بيمتص ويفرز).\n- **نسيج طلائي حرشفي بسيط** في الكبيبة (بيرشّح).\n- **نسيج طلائي انتقالي** في الحالب والمثانة (بيتمدد).\n- **عضلات ملساء** في جدران الحالب والمثانة.",
+    "en": "- **Simple cuboidal epithelium** in kidney tubules (absorbs and secretes).\n- **Simple squamous epithelium** in the glomerular capsule (filters).\n- **Transitional epithelium** in ureters and bladder (stretches).\n- **Smooth muscle** in ureter and bladder walls."
+   },
+   "h": {
+    "ar": "النسيج الانتقالي خلاياه بتتفرد لما المثانة تتملي وبتتكور لما تفضى.",
+    "en": "Transitional cells flatten as the bladder fills and round up when it empties."
+   },
+   "x": {
+    "ar": "الخلايا المكعبة في الأنابيب عليها زغيبات وفيها ميتوكوندريا كتير لأن إعادة الامتصاص بتحتاج طاقة.",
+    "en": "Tubule cuboidal cells have microvilli and many mitochondria because reabsorption needs energy."
+   }
+  },
+  "cells": {
+   "e": {
+    "ar": "خلايا بتفرز وتمتص في أنابيب الكلية.",
+    "en": "Cells that absorb and secrete in kidney tubules."
+   },
+   "n": {
+    "ar": "- **خلايا الأنابيب المكعبة:** بترجّع المواد المفيدة للدم.\n- **خلايا الكبيبة المتخصصة:** بتعمل فلتر دقيق.\n- **خلايا العضلات الملساء:** في المثانة.\n- **خلايا النسيج الانتقالي:** بطانة المثانة.",
+    "en": "- **Cuboidal tubule cells:** return useful substances to blood.\n- **Specialised glomerular cells:** form a fine filter.\n- **Smooth muscle cells:** in the bladder.\n- **Transitional epithelial cells:** line the bladder."
+   },
+   "h": {
+    "ar": "الفلتر في الكبيبة بيسمح بمرور المية والجزيئات الصغيرة ويمنع البروتينات الكبيرة وخلايا الدم.",
+    "en": "The glomerular filter lets water and small molecules through but holds back large proteins and blood cells."
+   },
+   "x": {
+    "ar": "ظهور بروتين أو دم في البول ممكن يدل على مشكلة في فلتر الكبيبة.",
+    "en": "Protein or blood in urine can signal a problem with the glomerular filter."
+   }
+  },
+  "relations": {
+   "e": {
+    "ar": "الكلى بتنضف الدم اللي جاي من القلب.",
+    "en": "The kidneys clean blood sent by the heart."
+   },
+   "n": {
+    "ar": "- **الدوري:** الكلى بتستقبل كمية كبيرة من الدم وبتنضفه وبتنظم ضغطه.\n- **الغدد الصماء:** هرمونات بتتحكم في إعادة امتصاص المية والأملاح.\n- **الهيكلي:** الكلى بتنشّط فيتامين D اللي بيساعد امتصاص الكالسيوم.\n- **التنفسي:** الاتنين بيظبطوا حمضية الدم.",
+    "en": "- **Circulatory:** kidneys receive a large blood flow, clean it and regulate pressure.\n- **Endocrine:** hormones control water and salt reabsorption.\n- **Skeletal:** kidneys activate vitamin D, aiding calcium absorption.\n- **Respiratory:** both regulate blood acidity."
+   },
+   "h": {
+    "ar": "الكبد بيعمل اليوريا والكلى بتطلّعها، فالجهاز الهضمي والبولي بيتعاونوا في التخلص من النيتروجين الزيادة.",
+    "en": "The liver makes urea and the kidneys excrete it, so digestive and urinary systems cooperate in removing excess nitrogen."
+   },
+   "x": {
+    "ar": "الكلى بتفرز الإريثروبويتين فبتربط الجهاز البولي بتكوين الدم في نخاع العظم.",
+    "en": "By releasing EPO, the kidneys link the urinary system to blood formation in bone marrow."
+   }
+  }
+ },
+ {
+  "id": "endocrine",
+  "color": "#a66cff",
+  "name": {
+   "ar": "جهاز الغدد الصماء",
+   "en": "Endocrine system"
+  },
+  "organs": [
+   "pituitary",
+   "pineal",
+   "thyroid",
+   "adrenal",
+   "pancreatic_islets",
+   "pancreas",
+   "ovaries",
+   "testes",
+   "thymus"
+  ],
+  "cam": {
+   "pos": [
+    0,
+    1.25,
+    2.5
+   ],
+   "target": [
+    0,
+    1.2,
+    0
+   ]
+  },
+  "src": [
+   "ap-17-1",
+   "ap-17-3"
+  ],
+  "intro": {
+   "e": {
+    "ar": "الغدد الصماء بتبعت رسايل كيميائية اسمها الهرمونات في الدم، عشان تنظم النمو والطاقة والمزاج.",
+    "en": "Endocrine glands send chemical messages called hormones through the blood to control growth, energy and mood."
+   },
+   "n": {
+    "ar": "جهاز الغدد الصماء مجموعة غدد بتفرز **هرمونات** في الدم مباشرة (من غير قنوات).\n**أهم الغدد:** النخامية، والصنوبرية، والدرقية، وجارات الدرقية، والكظرية، وجزر لانجرهانز في البنكرياس، والمبيضين أو الخصيتين، والغدة الزعترية.\nالهرمون بيوصل لكل الجسم لكن بيأثر بس على الخلايا اللي عندها مستقبلات ليه.",
+    "en": "The endocrine system is a set of glands that release **hormones** directly into the blood (no ducts).\n**Main glands:** pituitary, pineal, thyroid, parathyroids, adrenals, pancreatic islets, ovaries or testes, and thymus.\nA hormone reaches the whole body but affects only cells with receptors for it."
+   },
+   "h": {
+    "ar": "الاتصال الهرموني أبطأ من العصبي لكن تأثيره أطول. معظم الهرمونات بيتظبط إفرازها بالتغذية الراجعة السلبية: لما مستوى الهرمون أو أثره يزيد، الإفراز بيقل.",
+    "en": "Hormonal signalling is slower than nervous signalling but lasts longer. Most hormones are controlled by negative feedback: when a hormone or its effect rises, secretion falls."
+   },
+   "x": {
+    "ar": "تحت المهاد في المخ بيتحكم في الغدة النخامية، والنخامية بتتحكم في غدد تانية زي الدرقية والكظرية والتناسلية، وده بيعمل سلسلة تحكم متدرجة.\nالهرمونات أنواع كيميائية مختلفة: بعضها بروتيني (زي الإنسولين) وبعضها ستيرويدي (زي التستوستيرون).",
+    "en": "The hypothalamus controls the pituitary, which in turn controls glands such as the thyroid, adrenals and gonads: a cascade of control.\nHormones differ chemically: some are proteins/peptides (insulin), others steroids (testosterone)."
+   }
+  },
+  "tissues": {
+   "e": {
+    "ar": "نسيج طلائي غدي بيعمل الهرمونات.",
+    "en": "Glandular epithelium that makes hormones."
+   },
+   "n": {
+    "ar": "الغدد الصماء معظمها **نسيج طلائي غدي** متجمع حوالين شعيرات دموية كتير عشان الهرمونات تدخل الدم بسهولة، ومعاه نسيج ضام بيدعمه.",
+    "en": "Most endocrine glands are **glandular epithelium** clustered around many capillaries so hormones enter blood easily, supported by connective tissue."
+   },
+   "h": {
+    "ar": "الفرق بين الغدد الصماء والقنوية: الصماء بتفرز في الدم، والقنوية بتفرز في قنوات (زي الغدد اللعابية والعرقية). البنكرياس فيه النوعين.",
+    "en": "Endocrine glands release into blood; exocrine glands release into ducts (salivary, sweat). The pancreas has both."
+   },
+   "x": {
+    "ar": "الفص الخلفي للنخامية في الحقيقة نسيج عصبي: بيخزن هرمونات بتعملها خلايا عصبية في تحت المهاد.",
+    "en": "The posterior pituitary is actually neural tissue: it stores hormones made by neurons of the hypothalamus."
+   }
+  },
+  "cells": {
+   "e": {
+    "ar": "خلايا متخصصة كل نوع بيعمل هرمون معين.",
+    "en": "Specialised cells, each kind making a certain hormone."
+   },
+   "n": {
+    "ar": "- **خلايا الغدة الدرقية المكعبة:** بتعمل هرمونات الدرقية.\n- **خلايا بيتا في جزر لانجرهانز:** بتعمل الإنسولين.\n- **خلايا ألفا:** بتعمل الجلوكاجون.\n- **خلايا نخاع الكظرية:** بتعمل الأدرينالين.",
+    "en": "- **Thyroid follicular cells:** make thyroid hormones.\n- **Beta cells of the islets:** make insulin.\n- **Alpha cells:** make glucagon.\n- **Adrenal medulla cells:** make adrenaline."
+   },
+   "h": {
+    "ar": "الخلايا المستهدفة عندها مستقبلات بروتينية متخصصة للهرمون زي القفل والمفتاح.",
+    "en": "Target cells carry specific protein receptors for each hormone, like a lock and key."
+   },
+   "x": {
+    "ar": "الهرمونات البروتينية بترتبط بمستقبلات على سطح الخلية، والستيرويدية بتعدّي الغشاء وترتبط بمستقبلات جوه الخلية وتأثر على الجينات.",
+    "en": "Protein hormones bind surface receptors; steroid hormones cross the membrane, bind receptors inside and influence genes."
+   }
+  },
+  "relations": {
+   "e": {
+    "ar": "الهرمونات بتأثر على كل الأجهزة تقريبًا.",
+    "en": "Hormones affect almost every system."
+   },
+   "n": {
+    "ar": "- **العصبي:** تحت المهاد بيربط الاتنين.\n- **الدوري:** الدم بينقل الهرمونات.\n- **الهضمي:** الإنسولين والجلوكاجون بيظبطوا السكر.\n- **التناسلي:** هرمونات المبيض والخصية.\n- **الهيكلي:** هرمونات النمو والكالسيوم.",
+    "en": "- **Nervous:** the hypothalamus links the two.\n- **Circulatory:** blood carries hormones.\n- **Digestive:** insulin and glucagon control sugar.\n- **Reproductive:** ovarian and testicular hormones.\n- **Skeletal:** growth and calcium hormones."
+   },
+   "h": {
+    "ar": "الأدرينالين مثال على التعاون: الجهاز العصبي بيحفز نخاع الكظرية، والهرمون بيسرّع القلب والتنفس ويرفع السكر.",
+    "en": "Adrenaline shows cooperation: the nervous system stimulates the adrenal medulla, and the hormone speeds the heart and breathing and raises blood sugar."
+   },
+   "x": {
+    "ar": "أعضاء مش غدد أساسًا بتفرز هرمونات كمان: القلب، والكلى (الإريثروبويتين)، والمعدة والأمعاء، والنسيج الدهني.",
+    "en": "Organs that are not mainly glands also release hormones: the heart, kidneys (EPO), stomach and intestines, and adipose tissue."
+   }
+  }
+ },
+ {
+  "id": "lymphatic",
+  "color": "#3dbf7a",
+  "name": {
+   "ar": "الجهاز المناعي والليمفاوي",
+   "en": "Immune & lymphatic system"
+  },
+  "organs": [
+   "lymph_nodes",
+   "lymphatic_vessels",
+   "spleen",
+   "thymus",
+   "tonsils",
+   "bone_marrow",
+   "wbc",
+   "lymphocyte"
+  ],
+  "cam": {
+   "pos": [
+    0,
+    1.1,
+    2.8
+   ],
+   "target": [
+    0,
+    1.0,
+    0
+   ]
+  },
+  "src": [
+   "ap-21-1",
+   "ap-18-4"
+  ],
+  "intro": {
+   "e": {
+    "ar": "الجهاز المناعي هو جيش جسمك اللي بيحارب الميكروبات، والجهاز الليمفاوي هو طرقه وقواعده.",
+    "en": "The immune system is your body's army against germs, and the lymphatic system is its roads and bases."
+   },
+   "n": {
+    "ar": "الجهاز الليمفاوي بيتكون من **الليمف** و**الأوعية الليمفاوية** و**الأعضاء الليمفاوية**: العقد الليمفاوية، والطحال، والغدة الزعترية، واللوزتين، ونخاع العظم الأحمر.\n**وظايفه:**\n- إرجاع السائل الزيادة من الأنسجة للدم.\n- امتصاص الدهون من الأمعاء.\n- الدفاع عن الجسم (المناعة).",
+    "en": "The lymphatic system consists of **lymph**, **lymphatic vessels** and **lymphoid organs**: lymph nodes, spleen, thymus, tonsils and red bone marrow.\n**Functions:**\n- Return excess tissue fluid to the blood.\n- Absorb fats from the intestine.\n- Defend the body (immunity)."
+   },
+   "h": {
+    "ar": "المناعة نوعين:\n- **فطرية (طبيعية):** سريعة وعامة، زي الجلد والخلايا الملتهمة والالتهاب.\n- **مكتسبة (متخصصة):** أبطأ لكنها بتتعرف على ميكروب معين وبتفتكره، وبتقوم بيها الخلايا الليمفاوية B وT.",
+    "en": "Immunity has two branches:\n- **Innate:** fast and general, such as skin, phagocytes and inflammation.\n- **Adaptive:** slower but targets a specific microbe and remembers it, carried out by B and T lymphocytes."
+   },
+   "x": {
+    "ar": "الخلايا B بتنضج في نخاع العظم وبتتحول لخلايا بلازمية بتفرز **أجسام مضادة**، والخلايا T بتنضج في الغدة الزعترية وبعضها بيقتل الخلايا المصابة وبعضها بينظم الرد المناعي.\nبعد العدوى أو التطعيم، **خلايا الذاكرة** بتخلي الرد التاني أسرع وأقوى.",
+    "en": "B cells mature in bone marrow and become plasma cells that secrete **antibodies**; T cells mature in the thymus, some killing infected cells and others directing the response.\nAfter infection or vaccination, **memory cells** make the next response faster and stronger."
+   }
+  },
+  "tissues": {
+   "e": {
+    "ar": "نسيج ليمفاوي مليان خلايا مناعة.",
+    "en": "Lymphoid tissue packed with immune cells."
+   },
+   "n": {
+    "ar": "- **نسيج ليمفاوي:** نسيج ضام شبكي مليان خلايا ليمفاوية، في العقد والطحال واللوز.\n- **الدم والليمف:** نسيج ضام سايل.\n- **البطانة:** بتبطن الأوعية الليمفاوية.",
+    "en": "- **Lymphoid tissue:** reticular connective tissue packed with lymphocytes, in nodes, spleen and tonsils.\n- **Blood and lymph:** fluid connective tissues.\n- **Endothelium:** lines lymphatic vessels."
+   },
+   "h": {
+    "ar": "الشعيرات الليمفاوية خلاياها متداخلة زي البلاط السايب، فالسائل بيدخل بسهولة ومبيرجعش.",
+    "en": "Lymphatic capillary cells overlap like loose tiles, so fluid enters easily but cannot flow back out."
+   },
+   "x": {
+    "ar": "في العقد الليمفاوية في مناطق خاصة (الحويصلات) الخلايا B بتتكاثر فيها وقت العدوى.",
+    "en": "Lymph nodes contain special regions (follicles) where B cells multiply during an infection."
+   }
+  },
+  "cells": {
+   "e": {
+    "ar": "كرات الدم البيضاء بأنواعها.",
+    "en": "The different white blood cells."
+   },
+   "n": {
+    "ar": "- **المتعادلة:** أكتر نوع، بتلتهم البكتيريا.\n- **وحيدة النواة:** بتتحول لخلايا ملتهمة كبيرة.\n- **الليمفاوية B وT وخلايا القتل الطبيعي.**\n- **الحامضية:** ضد الطفيليات وفي الحساسية.\n- **القاعدية:** بتفرز مواد في الالتهاب والحساسية.",
+    "en": "- **Neutrophils:** most common, engulf bacteria.\n- **Monocytes:** become large macrophages.\n- **Lymphocytes:** B cells, T cells and natural killer cells.\n- **Eosinophils:** fight parasites, active in allergy.\n- **Basophils:** release chemicals in inflammation and allergy."
+   },
+   "h": {
+    "ar": "المتعادلة بتمثل 50–70% من كرات الدم البيضاء، وعدد الكرات البيضاء كلها 5000–10,000 في الميكرولتر.",
+    "en": "Neutrophils make up 50–70% of white cells; the total is 5,000–10,000 per µL."
+   },
+   "x": {
+    "ar": "الأجسام المضادة بروتينات على شكل حرف Y بترتبط بجزء معين في الميكروب (الأنتيجين) وتعلّمه للتدمير.",
+    "en": "Antibodies are Y-shaped proteins that bind a specific part of a microbe (the antigen) and mark it for destruction."
+   }
+  },
+  "relations": {
+   "e": {
+    "ar": "الجهاز المناعي بيحمي كل الأجهزة.",
+    "en": "The immune system protects every system."
+   },
+   "n": {
+    "ar": "- **الدوري:** الليمف بيرجع للدم، وكرات الدم البيضاء بتلف في الدم.\n- **الهيكلي:** نخاع العظم بيكوّن خلايا المناعة.\n- **الهضمي:** امتصاص الدهون، وأنسجة ليمفاوية كتير في الأمعاء.\n- **الغطائي:** الجلد خط الدفاع الأول.\n- **التنفسي:** اللوز والخلايا الملتهمة في الرئة.",
+    "en": "- **Circulatory:** lymph returns to blood; white cells travel in blood.\n- **Skeletal:** bone marrow makes immune cells.\n- **Digestive:** fat absorption and lots of gut lymphoid tissue.\n- **Integumentary:** skin is the first line of defence.\n- **Respiratory:** tonsils and lung macrophages."
+   },
+   "h": {
+    "ar": "الحمى جزء من الرد المناعي: مواد بتفرزها خلايا المناعة بتأثر على مركز الحرارة في المخ.",
+    "en": "Fever is part of the immune response: substances from immune cells act on the brain's temperature centre."
+   },
+   "x": {
+    "ar": "الجهاز المناعي والهيكلي أصلهم مشترك: كل خلايا المناعة بتتكوّن في نخاع العظم الأحمر، وحتى الخلايا الهادمة للعظم أصلها من الخلايا وحيدة النواة والخلايا الملتهمة.",
+    "en": "The immune and skeletal systems share origins: all immune cells form in red bone marrow, and even bone-dissolving osteoclasts develop from monocytes and macrophages."
+   }
+  }
+ },
+ {
+  "id": "integumentary",
+  "color": "#f2a07b",
+  "name": {
+   "ar": "الجهاز الغطائي",
+   "en": "Integumentary system"
+  },
+  "organs": [
+   "skin"
+  ],
+  "cam": {
+   "pos": [
+    0,
+    1.0,
+    2.9
+   ],
+   "target": [
+    0,
+    0.9,
+    0
+   ]
+  },
+  "src": [
+   "ap-5-1",
+   "ap-5-3"
+  ],
+  "intro": {
+   "e": {
+    "ar": "الجهاز الغطائي هو الجلد والشعر والضوافر: الدرع اللي بيحمي جسمك من برّه.",
+    "en": "The integumentary system is your skin, hair and nails: the shield that protects you from the outside."
+   },
+   "n": {
+    "ar": "بيتكون من **الجلد** وملحقاته: الشعر، والضوافر، والغدد العرقية والدهنية.\n**وظايفه:**\n- الحماية من الميكروبات والجفاف والأشعة فوق البنفسجية.\n- تنظيم الحرارة بالعرق وتغيير قطر الأوعية الدموية.\n- الإحساس باللمس والحرارة والألم.\n- تكوين فيتامين D بالشمس.",
+    "en": "It consists of the **skin** and its accessories: hair, nails, and sweat and oil glands.\n**Functions:**\n- Protection from microbes, water loss and UV radiation.\n- Temperature control by sweating and changing blood-vessel width.\n- Sensing touch, temperature and pain.\n- Making vitamin D in sunlight."
+   },
+   "h": {
+    "ar": "الجلد طبقتين:\n- **البشرة:** نسيج طلائي حرشفي مصفّف مافيهوش أوعية دموية، وخلاياها الخارجية ميتة ومليانة كيراتين.\n- **الأدمة:** نسيج ضام فيه أوعية دموية وأعصاب وبصيلات شعر وغدد.\nوتحتهم **طبقة تحت الجلد** فيها دهون بتعزل وتخزن طاقة.",
+    "en": "Skin has two layers:\n- **Epidermis:** stratified squamous epithelium without blood vessels; its outer cells are dead and full of keratin.\n- **Dermis:** connective tissue with blood vessels, nerves, hair follicles and glands.\nBeneath them, the **hypodermis** stores fat that insulates and holds energy."
+   },
+   "x": {
+    "ar": "البشرة بتتجدد باستمرار: الخلايا الكيراتينية بتتكون في الطبقة القاعدية وبتطلع لفوق لحد ما تتقشر.\nالميلانين بيتعمل في الخلايا الميلانينية في الطبقة القاعدية، وبيتنقل للخلايا الكيراتينية في حويصلات، وبيحمي الـDNA بتاعها من ضرر الأشعة فوق البنفسجية. التعرض للشمس بيزوّد تكوينه، وده اللي بيعمل السمار.",
+    "en": "The epidermis renews constantly: keratinocytes form in the basal layer and move upward until they flake off.\nMelanin is made by melanocytes in the basal layer and passed to keratinocytes in vesicles, where it protects their DNA from UV damage. Sun exposure increases its production, which causes a tan."
+   }
+  },
+  "tissues": {
+   "e": {
+    "ar": "نسيج طلائي من برّه، ونسيج ضام من جوه.",
+    "en": "Epithelium outside and connective tissue inside."
+   },
+   "n": {
+    "ar": "- **نسيج طلائي حرشفي مصفّف متقرن:** البشرة.\n- **نسيج ضام مفكك وكثيف:** الأدمة (فيه كولاجين وألياف مرنة).\n- **نسيج دهني:** طبقة تحت الجلد.\n- **نسيج عضلي أملس:** عضلات صغيرة بتوقّف الشعر.\n- **نسيج عصبي:** نهايات عصبية ومستقبلات حسية.",
+    "en": "- **Keratinised stratified squamous epithelium:** the epidermis.\n- **Loose and dense connective tissue:** the dermis (collagen and elastic fibres).\n- **Adipose tissue:** the hypodermis.\n- **Smooth muscle:** tiny hair-raising muscles.\n- **Nervous tissue:** nerve endings and sensory receptors."
+   },
+   "h": {
+    "ar": "الكولاجين في الأدمة بيدّي قوة، والألياف المرنة بتدي مرونة؛ مع السن الاتنين بيقلوا فتظهر التجاعيد.",
+    "en": "Dermal collagen gives strength and elastic fibres give stretch; both decline with age, causing wrinkles."
+   },
+   "x": {
+    "ar": "البشرة مافيهاش أوعية دموية، فبتتغذى بالانتشار من الأدمة، عشان كده الجرح السطحي جدًا ما بينزفش.",
+    "en": "The epidermis has no blood vessels and is fed by diffusion from the dermis, so very shallow scrapes don't bleed."
+   }
+  },
+  "cells": {
+   "e": {
+    "ar": "خلايا كيراتينية بتحمي، وخلايا ميلانينية بتلوّن.",
+    "en": "Keratinocytes protect and melanocytes colour."
+   },
+   "n": {
+    "ar": "- **الخلايا الكيراتينية:** أكتر خلايا البشرة، بتعمل الكيراتين.\n- **الخلايا الميلانينية:** بتعمل صبغة الميلانين.\n- **خلايا الإحساس باللمس.**\n- **خلايا مناعية** في البشرة.\n- **الخلايا الليفية** في الأدمة.",
+    "en": "- **Keratinocytes:** most epidermal cells, make keratin.\n- **Melanocytes:** make melanin pigment.\n- **Touch-sensing cells.**\n- **Immune cells** in the epidermis.\n- **Fibroblasts** in the dermis."
+   },
+   "h": {
+    "ar": "لون الجلد بيعتمد أساسًا على كمية الميلانين اللي الخلايا الميلانينية بتعملها وبتنقلها للخلايا الكيراتينية، وكمان على نوعه: نوع أسود وبني ونوع مايل للأحمر.",
+    "en": "Skin colour depends mainly on how much melanin melanocytes produce and pass to keratinocytes, and on its type: black-brown or reddish."
+   },
+   "x": {
+    "ar": "الخلايا المناعية في البشرة بتلتقط الميكروبات اللي بتخترق الجلد وتقدّمها لخلايا المناعة في العقد الليمفاوية.",
+    "en": "Epidermal immune cells capture microbes that breach the skin and present them to immune cells in lymph nodes."
+   }
+  },
+  "relations": {
+   "e": {
+    "ar": "الجلد بيحمي كل الجسم وبيساعد العظم بفيتامين D.",
+    "en": "Skin protects the whole body and helps bones with vitamin D."
+   },
+   "n": {
+    "ar": "- **المناعي:** الجلد خط الدفاع الأول.\n- **الهيكلي:** فيتامين D بيساعد امتصاص الكالسيوم.\n- **الدوري:** الأوعية في الأدمة بتتوسع أو تضيق لتنظيم الحرارة.\n- **العصبي:** مستقبلات الإحساس في الجلد.",
+    "en": "- **Immune:** skin is the first line of defence.\n- **Skeletal:** vitamin D aids calcium absorption.\n- **Circulatory:** dermal vessels widen or narrow to control temperature.\n- **Nervous:** sensory receptors in the skin."
+   },
+   "h": {
+    "ar": "لما الجسم يسخن، الأوعية في الجلد بتتوسع والعرق بيزيد، ولما يبرد الأوعية بتضيق للحفاظ على الحرارة.",
+    "en": "When hot, skin vessels widen and sweating increases; when cold, vessels narrow to conserve heat."
+   },
+   "x": {
+    "ar": "الجهاز العصبي الذاتي هو اللي بيتحكم في الغدد العرقية وقطر أوعية الجلد.",
+    "en": "The autonomic nervous system controls sweat glands and skin vessel width."
+   }
+  }
+ },
+ {
+  "id": "reproductive",
+  "color": "#ec6fa8",
+  "name": {
+   "ar": "الجهاز التناسلي",
+   "en": "Reproductive system"
+  },
+  "organs": [
+   "ovaries",
+   "fallopian_tubes",
+   "uterus",
+   "testes",
+   "vas_deferens",
+   "prostate",
+   "oocyte",
+   "sperm"
+  ],
+  "cam": {
+   "pos": [
+    0,
+    0.88,
+    1.5
+   ],
+   "target": [
+    0,
+    0.86,
+    0
+   ]
+  },
+  "src": [
+   "ap-27-1",
+   "ap-27-2"
+  ],
+  "intro": {
+   "e": {
+    "ar": "الجهاز التناسلي هو اللي بيسمح بتكوين إنسان جديد. عند الأنثى بيعمل البويضات، وعند الذكر بيعمل الحيوانات المنوية.",
+    "en": "The reproductive system makes new life possible: the female system makes egg cells and the male system makes sperm."
+   },
+   "n": {
+    "ar": "**الوظيفة الأساسية:** تكوين الخلايا الجنسية (الجاميتات) وإفراز الهرمونات الجنسية.\n- **في الأنثى:** المبيضان (البويضات والإستروجين والبروجسترون)، وقناتا فالوب (مكان الإخصاب)، والرحم (مكان نمو الجنين).\n- **في الذكر:** الخصيتان (الحيوانات المنوية والتستوستيرون)، والقنوات الناقلة، والغدد الملحقة زي البروستاتا.",
+    "en": "**Main job:** make sex cells (gametes) and secrete sex hormones.\n- **Female:** ovaries (eggs, estrogen and progesterone), uterine tubes (site of fertilisation) and uterus (where the baby grows).\n- **Male:** testes (sperm and testosterone), the ducts that carry sperm, and accessory glands such as the prostate."
+   },
+   "h": {
+    "ar": "الجاميتات بتتكون بالانقسام الميوزي، فبيبقى فيها 23 كروموسوم بس. لما الحيوان المنوي يخصّب البويضة بيتكون **الزيجوت** فيه 46 كروموسوم.\nالهرمونات الجنسية بتتحكم في البلوغ والصفات الجنسية الثانوية.",
+    "en": "Gametes form by meiosis and carry only 23 chromosomes. When a sperm fertilises an egg, the **zygote** forms with 46 chromosomes.\nSex hormones control puberty and secondary sex characteristics."
+   },
+   "x": {
+    "ar": "الغدة النخامية بتفرز هرمونات بتحفز المبيضين والخصيتين، وهرمونات المبيض بتنظم الدورة الشهرية وتغيرات بطانة الرحم.\nالانقسام الميوزي في البويضة بيقف في مراحل معينة وبيكمل بعد دخول الحيوان المنوي.",
+    "en": "The pituitary releases hormones that stimulate the ovaries and testes; ovarian hormones regulate the menstrual cycle and changes in the uterine lining.\nMeiosis in the oocyte pauses at certain stages and completes only after a sperm enters."
+   }
+  },
+  "tissues": {
+   "e": {
+    "ar": "نسيج طلائي وعضلات ملساء ونسيج ضام.",
+    "en": "Epithelium, smooth muscle and connective tissue."
+   },
+   "n": {
+    "ar": "- **نسيج طلائي:** بيبطن قناة فالوب (عمادي مهدب) والأنابيب المنوية.\n- **عضلات ملساء:** في جدار الرحم والوعاء الناقل.\n- **نسيج ضام:** بيدعم الأعضاء.\n- **نسيج غدي:** في البروستاتا.",
+    "en": "- **Epithelium:** lines the uterine tubes (ciliated columnar) and seminiferous tubules.\n- **Smooth muscle:** in the uterine wall and ductus deferens.\n- **Connective tissue:** supports the organs.\n- **Glandular tissue:** in the prostate."
+   },
+   "h": {
+    "ar": "بطانة الرحم بتتغير كل دورة تحت تأثير الهرمونات.",
+    "en": "The uterine lining changes each cycle under hormonal control."
+   },
+   "x": {
+    "ar": "جدار الرحم 3 طبقات: البطانة الداخلية اللي بتتغير كل دورة، وطبقة وسطى سميكة من العضلات الملساء مسؤولة عن انقباضات الرحم، وطبقة خارجية رفيعة.",
+    "en": "The uterine wall has three layers: an inner lining that changes each cycle, a thick middle layer of smooth muscle responsible for uterine contractions, and a thin outer layer."
+   }
+  },
+  "cells": {
+   "e": {
+    "ar": "البويضة والحيوان المنوي.",
+    "en": "Egg cells and sperm cells."
+   },
+   "n": {
+    "ar": "- **البويضة:** أكبر خلية في الجسم، مستديرة وفيها سيتوبلازم كتير.\n- **الحيوان المنوي:** صغير جدًا، ليه راس (فيها النواة) وقطعة وسطى (ميتوكوندريا) وذيل.\n- **خلايا بتفرز الهرمونات** في المبيض والخصية.",
+    "en": "- **Egg (oocyte):** the largest cell, round with abundant cytoplasm.\n- **Sperm:** tiny, with a head (nucleus), midpiece (mitochondria) and tail.\n- **Hormone-secreting cells** in the ovary and testis."
+   },
+   "h": {
+    "ar": "شكل كل خلية بيناسب وظيفتها: البويضة كبيرة لتغذية الجنين في الأول، والحيوان المنوي صغير وسريع.",
+    "en": "Each cell's shape fits its job: the egg is large to feed the early embryo; the sperm is small and mobile."
+   },
+   "x": {
+    "ar": "الكروموسوم الجنسي في الحيوان المنوي (X أو Y) هو اللي بيحدد جنس الجنين، لأن البويضة دايمًا فيها X.",
+    "en": "The sperm's sex chromosome (X or Y) determines the baby's sex, since the egg always carries an X."
+   }
+  },
+  "relations": {
+   "e": {
+    "ar": "الهرمونات بتتحكم في الجهاز التناسلي.",
+    "en": "Hormones control the reproductive system."
+   },
+   "n": {
+    "ar": "- **الغدد الصماء:** النخامية بتحفز المبيضين والخصيتين.\n- **العصبي:** تحت المهاد بيبدأ سلسلة الهرمونات.\n- **الدوري:** الدم بينقل الهرمونات، وبيغذي الجنين عن طريق المشيمة.\n- **البولي:** قناة مجرى البول مشتركة في الذكر.\n- **الهيكلي:** الحوض بيحمي الأعضاء التناسلية الداخلية.",
+    "en": "- **Endocrine:** the pituitary stimulates ovaries and testes.\n- **Nervous:** the hypothalamus starts the hormone cascade.\n- **Circulatory:** blood carries hormones and nourishes the fetus through the placenta.\n- **Urinary:** the urethra is shared in males.\n- **Skeletal:** the pelvis protects internal reproductive organs."
+   },
+   "h": {
+    "ar": "الهرمونات الجنسية بتأثر على العظام والعضلات، فمثلًا الإستروجين والتستوستيرون ليهم دور في نمو العظم وكثافته.",
+    "en": "Sex hormones affect bones and muscles; estrogen and testosterone help with bone growth and density."
+   },
+   "x": {
+    "ar": "أثناء الحمل كل أجهزة الأم بتتغير: حجم الدم بيزيد، والقلب والرئتين والكلى بيزوّدوا شغلهم.",
+    "en": "In pregnancy every maternal system adapts: blood volume rises and the heart, lungs and kidneys work harder."
+   }
+  }
+ }
 ]
